@@ -800,6 +800,7 @@ public class WorkLoad extends WorkLoadDescription implements ReliabilityParamete
   public static void findCorrectLine(Description flowDescription, String flowName) {
 	  for (String currentFlow : flowDescription) {
 		  int whitespaceIndex = currentFlow.indexOf("\s");
+		  // create substring from start of string to first whitespace to get the flow name
 		  String flowSubString = currentFlow.substring(0, whitespaceIndex);
 		  if (flowName.equals(flowSubString)) {
 			  System.out.println(currentFlow);
@@ -809,12 +810,13 @@ public class WorkLoad extends WorkLoadDescription implements ReliabilityParamete
   }
 
   public static void main(String[] args) {
-		WorkLoad newWorkLoad = new WorkLoad(0.9, 0.99, "StressTest.txt");
-		System.out.println(newWorkLoad.getName());
-		newWorkLoad.setFlowsInDMorder();
-		ArrayList<String> flowNames = newWorkLoad.getFlowNamesInPriorityOrder();
-		for (int i = 0; i < flowNames.size(); i++) {
-			findCorrectLine(newWorkLoad.visualization(), flowNames.get(i));
+	  WorkLoad newWorkLoad = new WorkLoad(0.9, 0.99, "StressTest.txt");
+	  System.out.println(newWorkLoad.getName());
+	  newWorkLoad.setFlowsInDMorder();
+	  ArrayList<String> flowNames = newWorkLoad.getFlowNamesInPriorityOrder();
+	  // iterate through flow names to find the corresponding workload description
+	  for (int i = 0; i < flowNames.size(); i++) {
+		  findCorrectLine(newWorkLoad.visualization(), flowNames.get(i));
 		}
-	}
+  }
 }
