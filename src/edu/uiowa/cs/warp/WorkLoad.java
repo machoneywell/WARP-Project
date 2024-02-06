@@ -796,4 +796,25 @@ public class WorkLoad extends WorkLoadDescription implements ReliabilityParamete
     }
     return maxLength;
   }
+  
+  public static void findCorrectLine(Description flowDescription, String flowName) {
+	  for (String currentFlow : flowDescription) {
+		  int whitespaceIndex = currentFlow.indexOf("\s");
+		  String flowSubString = currentFlow.substring(0, whitespaceIndex);
+		  if (flowName.equals(flowSubString)) {
+			  System.out.println(currentFlow);
+			  break;
+		  }
+	  }
+  }
+
+  public static void main(String[] args) {
+		WorkLoad newWorkLoad = new WorkLoad(0.9, 0.99, "StressTest.txt");
+		System.out.println(newWorkLoad.getName());
+		newWorkLoad.setFlowsInDMorder();
+		ArrayList<String> flowNames = newWorkLoad.getFlowNamesInPriorityOrder();
+		for (int i = 0; i < flowNames.size(); i++) {
+			findCorrectLine(newWorkLoad.visualization(), flowNames.get(i));
+		}
+	}
 }
