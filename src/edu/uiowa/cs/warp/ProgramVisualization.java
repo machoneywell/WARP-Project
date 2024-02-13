@@ -4,6 +4,10 @@
 package edu.uiowa.cs.warp;
 
 /**
+ * Represents a visualization of a WARP program, including its source code, schedule, and deadlines.
+ * This visualization includes details about the program's scheduler, this being faults, packet reception rate, end-to-end delay, 
+ * 		and number of channels.
+ * 
  * @author sgoddard
  * @version 1.5
  * 
@@ -15,6 +19,11 @@ public class ProgramVisualization extends VisualizationObject {
   private Program program;
   private Boolean deadlinesMet;
 
+  /**
+   * Constructs a ProgramVisualization object.
+   *
+   * @param warp The WarpInterface object representing the WARP program.
+   */
   ProgramVisualization(WarpInterface warp) {
     super(new FileManager(), warp, SOURCE_SUFFIX);
     this.program = warp.toProgram();
@@ -22,11 +31,21 @@ public class ProgramVisualization extends VisualizationObject {
     this.deadlinesMet = warp.deadlinesMet();
   }
 
+  /**
+   * Displays the visualization of the program.
+   *
+   * @return A GuiVisualization object representing the visualization.
+   */
   @Override
   public GuiVisualization displayVisualization() {
     return new GuiVisualization(createTitle(), createColumnHeader(), createVisualizationData());
   }
 
+  /**
+   * Creates the header for the visualization.
+   *
+   * @return A Description object representing the header.
+   */
   @Override
   protected Description createHeader() {
     Description header = new Description();
@@ -44,6 +63,11 @@ public class ProgramVisualization extends VisualizationObject {
     return header;
   }
 
+  /**
+   * Creates the footer for the visualization.
+   *
+   * @return A Description object representing the footer.
+   */
   @Override
   protected Description createFooter() {
     Description footer = new Description();
@@ -58,7 +82,11 @@ public class ProgramVisualization extends VisualizationObject {
     return footer;
   }
 
-
+  /**
+   * Creates the column header for the visualization.
+   *
+   * @return An array of strings representing the column headers.
+   */
   @Override
   protected String[] createColumnHeader() {
     var orderedNodes = program.toWorkLoad().getNodeNamesOrderedAlphabetically();
@@ -71,6 +99,11 @@ public class ProgramVisualization extends VisualizationObject {
     return columnNames;
   }
 
+  /**
+   * Creates the data for the visualization.
+   *
+   * @return A two-dimensional array of strings representing the visualization data.
+   */
   @Override
   protected String[][] createVisualizationData() {
     if (visualizationData == null) {
@@ -88,6 +121,11 @@ public class ProgramVisualization extends VisualizationObject {
     return visualizationData;
   }
 
+  /**
+   * Creates the title for the visualization.
+   *
+   * @return A string representing the title.
+   */
   private String createTitle() {
     return String.format("WARP program for graph %s\n", program.getName());
   }

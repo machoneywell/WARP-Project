@@ -1,4 +1,4 @@
-/**
+	/**
  * 
  */
 package edu.uiowa.cs.warp;
@@ -47,6 +47,14 @@ public class WorkLoad extends WorkLoadDescription implements ReliabilityParamete
   private ArrayList<String> flowNamesInPriorityOrder = new ArrayList<>();
   // private FileManager fm;
 
+  
+  /**
+   * Constructs a WorkLoad instance
+   *
+   * @param m minimum packet reception rate.
+   * @param e2e end to end reliability
+   * @param inputFileName name of input file	
+   */
   WorkLoad(Double m, Double e2e, String inputFileName) {
     super(inputFileName);
     setDefaultParameters();
@@ -59,6 +67,14 @@ public class WorkLoad extends WorkLoadDescription implements ReliabilityParamete
     WorkLoadListener.buildNodesAndFlows(this);
   }
 
+  /**
+   * Constructs a WorkLoad instance
+   *
+   * @param m minimum packet reception rate.
+   * @param e2e end to end reliability
+   * @param inputFileName name of input file
+   * @param numFaults number of tolerable faults	
+   */
   WorkLoad(Integer numFaults, Double m, Double e2e, String inputFileName) {
     super(inputFileName);
     setDefaultParameters();
@@ -219,6 +235,8 @@ public class WorkLoad extends WorkLoadDescription implements ReliabilityParamete
   }
 
   /**
+   * Sets the flow names in their original order.
+   * 
    * @param flowNamesInOriginalOrder the flowNamesInOriginalOrder to set
    */
   public void setFlowNamesInOriginalOrder(ArrayList<String> flowNamesInOriginalOrder) {
@@ -306,7 +324,13 @@ public class WorkLoad extends WorkLoadDescription implements ReliabilityParamete
     flowNode.linkTxAndTotalCost.add(DEFAULT_TX_NUM);
   }
 
-
+  /**
+   * Retrieves the priority of a specified node within a given flow.
+   *
+   * @param flowName The name of the flow in which the node's priority is to be determined.
+   * @param nodeName The name of the node for which the priority is sought within the specified flow.
+   * @return The priority of the specified node in the given flow, or zero if the node is not found.
+   */
   public Integer getFlowPriority(String flowName, String nodeName) {
     var priority = 0;
     var flow = getFlow(flowName);
@@ -321,6 +345,12 @@ public class WorkLoad extends WorkLoadDescription implements ReliabilityParamete
     return priority;
   }
 
+  /**
+   * Sets the priority of a specified flow.
+   *
+   * @param flowName The name of the flow for which the priority is to be set.
+   * @param priority The new priority value to be assigned to the specified flow.
+   */
   public void setFlowPriority(String flowName, Integer priority) {
     var flowNode = getFlow(flowName);
     flowNode.setPriority(priority);
@@ -346,6 +376,12 @@ public class WorkLoad extends WorkLoadDescription implements ReliabilityParamete
     return flowNode.index;
   }
 
+  /**
+   * Retrieves the priority of a specified flow.
+   *
+   * @param flowName The name of the flow for which the priority is to be retrieved.
+   * @return The priority of the specified flow, or null if the flow is not found.
+   */
   public Integer getFlowPriority(String flowName) {
     var flowNode = getFlow(flowName);
     return flowNode.getPriority();
@@ -356,6 +392,12 @@ public class WorkLoad extends WorkLoadDescription implements ReliabilityParamete
     return flowNode.getPeriod();
   }
 
+  /**
+   * Retrieves the deadline of a specified flow.
+   *
+   * @param flowName The name of the flow for which the deadline is to be retrieved.
+   * @return The deadline of the specified flow, or null if the flow is not found.
+   */
   public Integer getFlowDeadline(String flowName) {
     var flowNode = getFlow(flowName);
     return flowNode.getDeadline();
@@ -371,6 +413,10 @@ public class WorkLoad extends WorkLoadDescription implements ReliabilityParamete
     return flowNode.numTxPerLink;
   }
 
+  /**
+   * Sets the flows in priority order by first sorting by index, then sorting by primary key. 
+   * Creates an array list with the names in requested order.
+   */
   public void setFlowsInPriorityOrder() {
     // create a list of Flow objects from the FlowMap using the stream interface.
     List<Flow> unsortedFlows = flows.values().stream().collect(Collectors.toList());
@@ -386,6 +432,10 @@ public class WorkLoad extends WorkLoadDescription implements ReliabilityParamete
     sortedFlows.forEach((node) -> flowNamesInPriorityOrder.add(node.getName()));
   }
 
+  /**
+   * sorts the flows in deadline monotonic order.
+   * creates an array list of the names in that order.
+   */
   public void setFlowsInDMorder() {
     /* create a list of Flow objects from the FlowMap using the stream interface. */
     List<Flow> unsortedFlows = flows.values().stream().collect(Collectors.toList());
@@ -403,6 +453,10 @@ public class WorkLoad extends WorkLoadDescription implements ReliabilityParamete
     sortedFlows.forEach((node) -> flowNamesInPriorityOrder.add(node.getName()));
   }
 
+  /**
+   * sorts the flows in rate monotonic order.
+   * creates an array list of the names in that order.
+   */
   public void setFlowsInRMorder() {
     // create a list of Flow objects from the FlowMap using the stream interface.
     List<Flow> unsortedFlows = flows.values().stream().collect(Collectors.toList());
@@ -731,6 +785,12 @@ public class WorkLoad extends WorkLoadDescription implements ReliabilityParamete
     return index;
   }
 
+  /**
+   * gets the nodes in the flow in the given order
+   *
+   * @param flowName The name of the flow to get nodes
+   * @return An array of strings containing the names of the nodes
+   */
   public String[] getNodesInFlow(String flowName) {
     // get the flow node for requested Flow and then loop through the
     // nodes in the flow to create an array of the node names in
@@ -796,27 +856,43 @@ public class WorkLoad extends WorkLoadDescription implements ReliabilityParamete
     }
     return maxLength;
   }
-  
-  public static void findCorrectLine(Description flowDescription, String flowName) {
-	  for (String currentFlow : flowDescription) {
-		  int whitespaceIndex = currentFlow.indexOf("\s");
-		  // create substring from start of string to first whitespace to get the flow name
-		  String flowSubString = currentFlow.substring(0, whitespaceIndex);
-		  if (flowName.equals(flowSubString)) {
-			  System.out.println(currentFlow);
-			  break;
-		  }
-	  }
-  }
 
-  public static void main(String[] args) {
-	  WorkLoad newWorkLoad = new WorkLoad(0.9, 0.99, "StressTest.txt");
-	  System.out.println(newWorkLoad.getName());
-	  newWorkLoad.setFlowsInDMorder();
-	  ArrayList<String> flowNames = newWorkLoad.getFlowNamesInPriorityOrder();
-	  // iterate through flow names to find the corresponding workload description
-	  for (int i = 0; i < flowNames.size(); i++) {
-		  findCorrectLine(newWorkLoad.visualization(), flowNames.get(i));
-		}
+  public static void main (String[] args) 
+  {
+  	WorkLoad workload = new WorkLoad(0.9, 0.99, "StressTest.txt");	
+ 	String name = workload.getName();
+  	ArrayList<String> order = null;
+  	String[] nodes = null;
+  	
+  	//create the arraylist of ordered flows
+  	workload.setFlowsInDMorder();
+  	order = workload.getFlowNamesInPriorityOrder();
+  	
+  	//print out name of file
+ 	System.out.println(name);
+ 	//iterate thru each flow
+  	for (String flowName : order) {
+  		//fill in the nodes array with the nodes for the flow
+  		nodes = workload.getNodesInFlow(flowName);
+  		//print out the info for the flow in line
+        System.out.print(flowName + " " + "(" + workload.getFlowPriority(flowName)+ ", " + 
+  		workload.getFlowPeriod(flowName) +", " + workload.getFlowDeadline(flowName) + ", " + 
+        workload.getFlowPhase(flowName) + ") : ");
+        
+        
+        //print out the nodes with -> in between the first and last nodes
+        for(int i = 0; i < nodes.length; i++) {
+        	System.out.print(nodes[i]);
+        	if(i+1 != nodes.length) {
+        		System.out.print(" -> ");
+        	}
+        	//go to next line for next flow
+        	else {
+        		System.out.println();
+        	}
+        }
+    }
   }
+  
 }
+

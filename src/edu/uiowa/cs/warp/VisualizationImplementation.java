@@ -6,6 +6,8 @@ package edu.uiowa.cs.warp;
 import java.io.File;
 
 /**
+ * implements the visualization aspects of the WARP system
+ * 
  * @author sgoddard
  * @version 1.5
  */
@@ -22,7 +24,14 @@ public class VisualizationImplementation implements Visualization {
   private WorkLoad workLoad = null;
   private VisualizationObject visualizationObject;
 
-
+  /**
+   * creates a VisualizationImplementation instance for visualizations based on user
+   * choice. outputs to directory
+   *
+   * @param warp The WARP interface to visualize
+   * @param outputDirectory The directory to output files 
+   * @param choice The specific system choice
+   */
   public VisualizationImplementation(WarpInterface warp, String outputDirectory,
       SystemChoices choice) {
     this.fm = new FileManager();
@@ -32,7 +41,15 @@ public class VisualizationImplementation implements Visualization {
     visualizationObject = null;
     createVisualization(choice);
   }
-
+  
+  /**
+   * creates a VisualizationImplementation instance for visualizations based on user
+   * choice. outputs to directory
+   *
+   * @param workLoad The workload to visualize
+   * @param outputDirectory The directory to output files 
+   * @param choice The specific system choice
+   */
   public VisualizationImplementation(WorkLoad workLoad, String outputDirectory,
       WorkLoadChoices choice) {
     this.fm = new FileManager();
@@ -43,6 +60,7 @@ public class VisualizationImplementation implements Visualization {
     createVisualization(choice);
   }
 
+  //displays the visualization
   @Override
   public void toDisplay() {
     // System.out.println(displayContent.toString());
@@ -52,16 +70,27 @@ public class VisualizationImplementation implements Visualization {
     }
   }
 
+  //saves the visualization to a file
   @Override
   public void toFile() {
     fm.writeFile(fileName, fileContent.toString());
   }
 
+  /**
+   * returns a string version of the visualization
+   *
+   * @return A string version of the visualization
+   */
   @Override
   public String toString() {
     return visualization.toString();
   }
 
+  /**
+   * Creates a visualization based on the choice
+   *
+   * @param choice the SystemChoice of visualization to create.
+   */
   private void createVisualization(SystemChoices choice) {
     switch (choice) { // select the requested visualization
       case SOURCE:
@@ -104,6 +133,11 @@ public class VisualizationImplementation implements Visualization {
     }
   }
 
+  /**
+   * Creates a visualization based on the choice
+   *
+   * @param choice the WorkLoadChoice of visualization to create.
+   */
   private void createVisualization(WorkLoadChoices choice) {
     switch (choice) { // select the requested visualization
       case COMUNICATION_GRAPH:
@@ -125,6 +159,11 @@ public class VisualizationImplementation implements Visualization {
     }
   }
 
+  /**
+   * Creates the visualization and file content and file name
+   *
+   * @param obj The object for which visualization to create
+   */
   private <T extends VisualizationObject> void createVisualization(T obj) {
     visualization = obj.visualization();
     fileContent = obj.fileVisualization();
@@ -133,6 +172,12 @@ public class VisualizationImplementation implements Visualization {
     visualizationObject = obj;
   }
 
+  /**
+   * creates a template for file names. and directory
+   *
+   * @param outputDirectory The directory to output files
+   * @return The template string for file names
+   */
   private String createFileNameTemplate(String outputDirectory) {
     String fileNameTemplate;
     var workingDirectory = fm.getBaseDirectory();

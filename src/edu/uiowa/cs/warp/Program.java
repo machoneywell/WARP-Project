@@ -63,6 +63,11 @@ public class Program implements SystemAttributes {
     this.deadlineMisses = new Description();
   }
 
+  /**
+   * Converts the current instance to a WorkLoad object.
+   *
+   * @return The WorkLoad object representing the current instance's workload.
+   */
   public WorkLoad toWorkLoad() {
     return workLoad;
   }
@@ -1142,6 +1147,11 @@ public class Program implements SystemAttributes {
     scheduleBuilt = schedule;
   }
 
+  /**
+   * Retrieves the program schedule that has been built.
+   *
+   * @return The ProgramSchedule object representing the program schedule built.
+   */
   public ProgramSchedule getSchedule() {
     return scheduleBuilt;
   }
@@ -1202,6 +1212,12 @@ public class Program implements SystemAttributes {
     return workLoad.getNumFaults();
   }
 
+  /**
+   * Generates a HashMap where each node name is associated with its index
+   * when the node names are ordered alphabetically.
+   *
+   * @return A HashMap<String, Integer> containing the mapping of node names to their indices.    
+   */
   public HashMap<String, Integer> getNodeMapIndex() {
     var orderedNodes = workLoad.getNodeNamesOrderedAlphabetically(); // create an array of node
                                                                      // names

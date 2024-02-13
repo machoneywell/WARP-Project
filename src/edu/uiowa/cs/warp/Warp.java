@@ -18,6 +18,10 @@
  * topologies. Testbed experiments show that WARP reduces the time to add new flows by 5 times over
  * a state-of-the-art centralized control plane and guarantees the real-time and reliability of all
  * flows.
+ *
+ * @author sgoddard
+ * @version 1.7
+ *
  */
 
 package edu.uiowa.cs.warp;
@@ -31,17 +35,9 @@ import edu.uiowa.cs.warp.SystemAttributes.ScheduleChoices;
 import edu.uiowa.cs.warp.Visualization.SystemChoices;
 import edu.uiowa.cs.warp.Visualization.WorkLoadChoices;
 
-
-
-/**
- * @author sgoddard
- * @version 1.7
- *
- */
 public class Warp {
-
-  private static final Integer NUM_CHANNELS = 16; // default number of wireless channels available
-                                                  // for scheduling (command line option)
+	// Default number of wireless channels available for network scheduling
+  private static final Integer NUM_CHANNELS = 16; 
   private static final Double MIN_LQ = 0.9; // default minimum Link Quality in system (command line
                                             // option)
   private static final Double E2E = 0.99; // default end-to-end reliability for all flows (command
@@ -73,7 +69,11 @@ public class Warp {
   private static String inputFile; // inputFile from which the graph workload is read
   private static ScheduleChoices schedulerSelected; // Scheduler requested
 
-
+  /**
+   * Main function for WARP system. Initializes the workload from the file and starts the visualization of the program.
+   *
+   * @param args for configuring system parameters and output preferences.
+   */
   public static void main(String[] args) {
     // parse command-line options and set WARP system parameters
     setWarpParameters(args);
@@ -134,6 +134,12 @@ public class Warp {
 
   }
 
+  /**
+   * Visualizes the network workload.
+   *
+   * @param workLoad The workload object representing network flows.
+   * @param choice The specific aspect to visualize.
+   */
   private static void visualize(WorkLoad workLoad, WorkLoadChoices choice) {
     var viz =
         VisualizationFactory.createWorkLoadVisualization(workLoad, outputSubDirectory, choice);
@@ -148,6 +154,12 @@ public class Warp {
     }
   }
 
+  /**
+   * visualizes the network workload.
+   *
+   * @param warp The WARP interface.
+   * @param choice The specific aspect or metric to visualize.
+   */
   private static void visualize(WarpInterface warp, SystemChoices choice) {
     var viz = VisualizationFactory.createProgramVisualization(warp, outputSubDirectory, choice);
     if (viz != null) {
@@ -158,13 +170,23 @@ public class Warp {
       }
     }
   }
-
+  
+  /**
+   * Verifies the performance
+   *
+   * @param warp The WARP interface to be verified.
+   */
   private static void verifyPerformanceRequirements(WarpInterface warp) {
     verifyDeadlines(warp);
     verifyReliabilities(warp);
     verifyNoChannelConflicts(warp);
   }
 
+  /**
+   * Verifies the reliability of network flows
+   *
+   * @param warp WARP interface to be verified.
+   */
   private static void verifyReliabilities(WarpInterface warp) {
     if (schedulerSelected != ScheduleChoices.RTHART) {
       /* RealTime HART doesn't adhere to reliability targets */
@@ -181,6 +203,11 @@ public class Warp {
     }
   }
 
+  /**
+   * checks if flows meet their deadlines
+   *
+   * @param warp WARP interface to be checked
+   */
   private static void verifyDeadlines(WarpInterface warp) {
     if (!warp.deadlinesMet()) {
       System.err.printf("\n\tERROR: Not all flows meet their deadlines under %s scheduling.\n",
@@ -191,11 +218,16 @@ public class Warp {
           schedulerSelected.toString());
     }
   }
-
+  
+  /**
+   * checks if there are channel conflicts
+   *
+   * @param warp WARP interface to be checked
+   */
   private static void verifyNoChannelConflicts(WarpInterface warp) {
     if (warp.toChannelAnalysis().isChannelConflict()) {
       System.err
-          .printf("\n\tERROR: Channel conficts exists. See Channel Visualization for details.\n");
+      	.printf("\n\tERROR: Channel conficts exists. See Channel Visualization for details.\n");
       if (!caRequested) { // only need to create the visualization if not already requested
         visualize(warp, SystemChoices.CHANNEL);
       }
@@ -204,6 +236,11 @@ public class Warp {
     }
   }
 
+  /**
+   * sets parameters for the WARP system
+   *
+   * @param args The arguments for configuration.
+   */
   private static void setWarpParameters(String[] args) { // move command line parsing into this
                                                          // function--need to set up globals?
 
@@ -337,6 +374,9 @@ public class Warp {
     }
   }
 
+  /**
+   * Prints the parameters
+   */
   private static void printWarpParameters() { // print all system configuration parameters
     // Print out each of the system configuration values
     System.out.println("WARP system configuration values:");
