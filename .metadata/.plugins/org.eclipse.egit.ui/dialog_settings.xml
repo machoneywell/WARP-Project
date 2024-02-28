@@ -6,6 +6,7 @@
 		<item value="bitbucket.org"/>
 	</list>
 	<list key="RepositorySelectionPage.UsedUris">
+		<item value="file:///Users/macayla/git/cs2820-mhoneywell"/>
 		<item value="https://research-git.uiowa.edu/mhoneywell/cs2820-mhoneywell"/>
 	</list>
 	<section name="GitImportWizard">
