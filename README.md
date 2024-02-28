@@ -1,31 +1,33 @@
 # CS2820 Spring 2024 WARP Project Code
+This code base will be used for the University of Iowa CS 2820 Introduction to Software Development course. The code was developed by Steve Goddard for the WARP sensor network research project. It was first written in Swift and rewritten in Java. It was then rewritten again in an object-oriented programming style. It was a quick hack, and it needs a lot of cleanup and refactoring. A perfect code base to teach the value of software development fundamentals!
 
-## HW2 Contributions:
-Found no errors in the code
+We found no errors in the program.
+
+## HW3 Contributions:
 
 ### Karan:
-1. Develop JavaDoc comments for the missing summary comment and comment all attributes and all methods in Warp.java.
-2. Develop JavaDoc comments for the missing summary comment and comment all attributes and all methods in ChannelAnalysis.java.
-3. Develop JavaDoc comments for the missing summary comment and comment all attributes and all methods in VisualizationImplementation.java.
-4. Develop JavaDoc comments for the following methods in WorkLoad.java
-   - a. All constructors
-   - b. setFlowsInDMorder()
-   - c. getFlowNamesInPriorityOrder()
-   - d. setFlowsInRMorder()
-   - e. getNodesInFlow()
-5. Record each partner’s tasks completed in README.md file
+1. Develop and execute JUnit tests for the following methods in WorkLoad.java
+  - setFlowsInDMOrder()
+  - getFlowNamesInPriorityOrder()
+  - getNodeChannel()
+  - setFlowNamesInOriginalOrder()
+  - setFlowsInPriorityOrder()
+  - getMinPeriod()
+  - getFlowDeadline()
+  - getNodeNamesOrderedAlphabetically()
 
 ### Macayla:
-1. Develop JavaDoc comments for the missing summary comment and comment all attributes and all methods in Channels.java.
-2. Develop JavaDoc comments for the missing summary comment and comment all attributes and all methods in ProgramVisualization.java.
-3. Develop JavaDoc comments for the following methods in WorkLoad.java
-   - f. setFlowNamesInOriginalOrder()
-   - g. setFlowsInPriorityOrder()
-   - h. getFlowPriority()
-   - i. setFlowPriority()
-   - j. getFlowDeadline()
-4. Develop JavaDoc comments for the following methods in Program.java
-   - a. getSchedule()
-   - b. getNodeMapIndex()
-   - c. toWorkLoad()
-5. Generated JavaDoc files
+1. Created test folder
+2. Develop and execute JUnit tests for the following methods in WorkLoad.java
+  - maxFlowLength()
+  - getNodesInFlow()
+3. Develop and execute JUnit tests for the following methods in Channels.java
+  - getChannelSet()
+  - addNewChannelSet()
+  - isEmpty()
+  - removeChannel()
+  - addChannel()
+  - getNumChannels()
+4. Recorded tasks in README file
+
+Karan Singh sp24 Software Development folder
