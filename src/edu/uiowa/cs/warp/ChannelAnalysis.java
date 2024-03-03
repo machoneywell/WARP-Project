@@ -10,9 +10,6 @@ package edu.uiowa.cs.warp;
 
 public class ChannelAnalysis {
 
-  /**
-   * The Program instance for which the channel analysis is to be performed.
-   */
   private Program program;
   
   /**
@@ -48,6 +45,15 @@ public class ChannelAnalysis {
     this.programTable = program.getSchedule();
     conflictExists = false;
   }
+  
+  /**
+   * The Program instance for which the channel analysis is to be performed.
+   */
+// TODO implement this operation
+public ProgramSchedule getChannelAnalysisTable() {
+   // TODO implement this operation
+   throw new UnsupportedOperationException("not implemented");
+}
 
   /**
    * Checks if there is any conflict in the channel schedule
