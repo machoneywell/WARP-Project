@@ -4,7 +4,14 @@
     <eAnnotations xmi:id="_EOpn4NkHEe62JKYDT7qmHQ" source="http://ns.yatta.de/umllab">
       <contents xmi:type="ecore:EAnnotation" xmi:id="_EOqO8NkHEe62JKYDT7qmHQ" source="codegen">
         <details xmi:id="_EOqO8dkHEe62JKYDT7qmHQ" key="codegenDirectory" value="/cs2820-spring24/src"/>
-        <details xmi:id="_Gpw_cNkHEe62JKYDT7qmHQ" key="AssociatedSourceCode" value="/cs2820-spring24/src/edu/uiowa/cs/warp/AbstractMap.java;1424622298/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Activation.java;1809359660/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Activations.java;820905503/1;/cs2820-spring24/src/edu/uiowa/cs/warp/BasicPoset.java;2224306677/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ChannelAnalysis.java;2204375765/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ChannelVisualization.java;2819052397/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Channels.java;75291231/1;/cs2820-spring24/src/edu/uiowa/cs/warp/CodeFragment.java;1317884368/1;/cs2820-spring24/src/edu/uiowa/cs/warp/CombinedActivation.java;2029188156/1;/cs2820-spring24/src/edu/uiowa/cs/warp/CommunicationGraph.java;1885349989/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ConnectivityPoset.java;79606901/1;/cs2820-spring24/src/edu/uiowa/cs/warp/DeadlineComparator.java;2664873414/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Description.java;1965213309/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Edge.java;3709953189/1;/cs2820-spring24/src/edu/uiowa/cs/warp/FileManager.java;27414850/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Flow.java;1255836731/1;/cs2820-spring24/src/edu/uiowa/cs/warp/FlowMap.java;4084289374/1;/cs2820-spring24/src/edu/uiowa/cs/warp/FlowNodeToActivationMap.java;1064623610/1;/cs2820-spring24/src/edu/uiowa/cs/warp/GraphViz.java;2298633738/1;/cs2820-spring24/src/edu/uiowa/cs/warp/GraphVizListener.java;1295846020/1;/cs2820-spring24/src/edu/uiowa/cs/warp/GuiVisualization.java;176383205/1;/cs2820-spring24/src/edu/uiowa/cs/warp/InputGraphFile.java;1686457629/1;/cs2820-spring24/src/edu/uiowa/cs/warp/InstructionTimeSlot.java;888741420/1;/cs2820-spring24/src/edu/uiowa/cs/warp/LatencyAnalysis.java;2597620126/1;/cs2820-spring24/src/edu/uiowa/cs/warp/LatencyVisualization.java;3779818677/1;/cs2820-spring24/src/edu/uiowa/cs/warp/LatestReleaseTimeComparator.java;459276445/1;/cs2820-spring24/src/edu/uiowa/cs/warp/MaxPhaseComparator.java;1826505669/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Node.java;1981269113/1;/cs2820-spring24/src/edu/uiowa/cs/warp/NodeMap.java;1346116292/1;/cs2820-spring24/src/edu/uiowa/cs/warp/NonPreemptiveSchedule.java;1765515208/1;/cs2820-spring24/src/edu/uiowa/cs/warp/NotImplentedVisualization.java;4124722036/1;/cs2820-spring24/src/edu/uiowa/cs/warp/PeriodComparator.java;3701604498/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Poset.java;1044364042/1;/cs2820-spring24/src/edu/uiowa/cs/warp/PreemptiveSchedule.java;4276577887/1;/cs2820-spring24/src/edu/uiowa/cs/warp/PriorityComparator.java;3500031587/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ProgramSchedule.java;1201325015/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ProgramVisualization.java;1275626213/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ReleaseTimeComparator.java;76739592/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ReleaseTimeQueue.java;2628899863/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ReliabilityAnalysis.java;1568853889/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ReliabilityParameters.java;1809110799/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ReliabilityRow.java;1058057599/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ReliabilityTable.java;2292645629/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ReliabilityVisualization.java;929334119/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ReportVisualization.java;392587375/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Row.java;2072540828/1;/cs2820-spring24/src/edu/uiowa/cs/warp/SchedulableObjectQueue.java;2628500970/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ScheduleTable.java;820659454/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ScheduleTime.java;3343049115/1;/cs2820-spring24/src/edu/uiowa/cs/warp/SimulatorInput.java;3110368559/1;/cs2820-spring24/src/edu/uiowa/cs/warp/SortedPeriodQueue.java;2370839513/1;/cs2820-spring24/src/edu/uiowa/cs/warp/SystemAttributes.java;3931163786/1;/cs2820-spring24/src/edu/uiowa/cs/warp/SystemFactory.java;1232525323/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Table.java;27306893/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Visualization.java;3371724965/1;/cs2820-spring24/src/edu/uiowa/cs/warp/VisualizationFactory.java;1441226277/1;/cs2820-spring24/src/edu/uiowa/cs/warp/VisualizationObject.java;1377291719/1;/cs2820-spring24/src/edu/uiowa/cs/warp/WarpPoset.java;346020847/1;/cs2820-spring24/src/edu/uiowa/cs/warp/WarpInterface.java;485526877/1;/cs2820-spring24/src/edu/uiowa/cs/warp/WarpDSL.java;790761677/1;/cs2820-spring24/src/edu/uiowa/cs/warp/WarpSystem.java;1549849953/1;/cs2820-spring24/src/edu/uiowa/cs/warp/WorkLoad.java;1290602502/1;/cs2820-spring24/src/edu/uiowa/cs/warp/WorkLoadDescription.java;2405246373/1;/cs2820-spring24/src/edu/uiowa/cs/warp/WorkLoadListener.java;3074030464/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Warp.java;3265147909/1;/cs2820-spring24/src/edu/uiowa/cs/warp/VisualizationImplementation.java;4165589774/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Schedule.java;240224972/1;/cs2820-spring24/src/edu/uiowa/cs/warp/SchedulableObject.java;987848086/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Program.java;3070994294/1;/cs2820-spring24/test/edu/uiowa/cs/warp/ChannelsTest.java;1303066403/1;/cs2820-spring24/test/edu/uiowa/cs/warp/WorkLoadTest.java;2078830079/1;"/>
+        <details xmi:id="_Gpw_cNkHEe62JKYDT7qmHQ" key="AssociatedSourceCode" value="/cs2820-spring24/src/edu/uiowa/cs/warp/AbstractMap.java;1424622298/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Activation.java;1809359660/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Activations.java;820905503/1;/cs2820-spring24/src/edu/uiowa/cs/warp/BasicPoset.java;2224306677/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ChannelAnalysis.java;1002796994/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ChannelVisualization.java;2819052397/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Channels.java;75291231/1;/cs2820-spring24/src/edu/uiowa/cs/warp/CodeFragment.java;1317884368/1;/cs2820-spring24/src/edu/uiowa/cs/warp/CombinedActivation.java;2029188156/1;/cs2820-spring24/src/edu/uiowa/cs/warp/CommunicationGraph.java;1885349989/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ConnectivityPoset.java;79606901/1;/cs2820-spring24/src/edu/uiowa/cs/warp/DeadlineComparator.java;2664873414/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Description.java;1965213309/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Edge.java;3709953189/1;/cs2820-spring24/src/edu/uiowa/cs/warp/FileManager.java;27414850/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Flow.java;1255836731/1;/cs2820-spring24/src/edu/uiowa/cs/warp/FlowMap.java;4084289374/1;/cs2820-spring24/src/edu/uiowa/cs/warp/FlowNodeToActivationMap.java;1064623610/1;/cs2820-spring24/src/edu/uiowa/cs/warp/GraphViz.java;2298633738/1;/cs2820-spring24/src/edu/uiowa/cs/warp/GraphVizListener.java;1295846020/1;/cs2820-spring24/src/edu/uiowa/cs/warp/GuiVisualization.java;176383205/1;/cs2820-spring24/src/edu/uiowa/cs/warp/InputGraphFile.java;1686457629/1;/cs2820-spring24/src/edu/uiowa/cs/warp/InstructionTimeSlot.java;888741420/1;/cs2820-spring24/src/edu/uiowa/cs/warp/LatencyAnalysis.java;2597620126/1;/cs2820-spring24/src/edu/uiowa/cs/warp/LatencyVisualization.java;3779818677/1;/cs2820-spring24/src/edu/uiowa/cs/warp/LatestReleaseTimeComparator.java;459276445/1;/cs2820-spring24/src/edu/uiowa/cs/warp/MaxPhaseComparator.java;1826505669/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Node.java;1981269113/1;/cs2820-spring24/src/edu/uiowa/cs/warp/NodeMap.java;1346116292/1;/cs2820-spring24/src/edu/uiowa/cs/warp/NonPreemptiveSchedule.java;1765515208/1;/cs2820-spring24/src/edu/uiowa/cs/warp/NotImplentedVisualization.java;4124722036/1;/cs2820-spring24/src/edu/uiowa/cs/warp/PeriodComparator.java;3701604498/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Poset.java;1044364042/1;/cs2820-spring24/src/edu/uiowa/cs/warp/PreemptiveSchedule.java;4276577887/1;/cs2820-spring24/src/edu/uiowa/cs/warp/PriorityComparator.java;3500031587/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ProgramSchedule.java;1201325015/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ProgramVisualization.java;1275626213/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ReleaseTimeComparator.java;76739592/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ReleaseTimeQueue.java;2628899863/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ReliabilityAnalysis.java;1568853889/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ReliabilityParameters.java;1809110799/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ReliabilityRow.java;1058057599/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ReliabilityTable.java;2292645629/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ReliabilityVisualization.java;929334119/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ReportVisualization.java;392587375/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Row.java;2072540828/1;/cs2820-spring24/src/edu/uiowa/cs/warp/SchedulableObjectQueue.java;2628500970/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ScheduleTable.java;820659454/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ScheduleTime.java;3343049115/1;/cs2820-spring24/src/edu/uiowa/cs/warp/SimulatorInput.java;3110368559/1;/cs2820-spring24/src/edu/uiowa/cs/warp/SortedPeriodQueue.java;2370839513/1;/cs2820-spring24/src/edu/uiowa/cs/warp/SystemAttributes.java;3931163786/1;/cs2820-spring24/src/edu/uiowa/cs/warp/SystemFactory.java;1232525323/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Table.java;27306893/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Visualization.java;3371724965/1;/cs2820-spring24/src/edu/uiowa/cs/warp/VisualizationFactory.java;1441226277/1;/cs2820-spring24/src/edu/uiowa/cs/warp/VisualizationObject.java;1377291719/1;/cs2820-spring24/src/edu/uiowa/cs/warp/WarpPoset.java;346020847/1;/cs2820-spring24/src/edu/uiowa/cs/warp/WarpInterface.java;485526877/1;/cs2820-spring24/src/edu/uiowa/cs/warp/WarpDSL.java;790761677/1;/cs2820-spring24/src/edu/uiowa/cs/warp/WarpSystem.java;1549849953/1;/cs2820-spring24/src/edu/uiowa/cs/warp/WorkLoad.java;1290602502/1;/cs2820-spring24/src/edu/uiowa/cs/warp/WorkLoadDescription.java;2405246373/1;/cs2820-spring24/src/edu/uiowa/cs/warp/WorkLoadListener.java;3074030464/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Warp.java;3265147909/1;/cs2820-spring24/src/edu/uiowa/cs/warp/VisualizationImplementation.java;4165589774/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Schedule.java;240224972/1;/cs2820-spring24/src/edu/uiowa/cs/warp/SchedulableObject.java;987848086/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Program.java;819761084/1;/cs2820-spring24/test/edu/uiowa/cs/warp/ChannelsTest.java;1303066403/1;/cs2820-spring24/test/edu/uiowa/cs/warp/WorkLoadTest.java;2078830079/1;"/>
+      </contents>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_6c2NUOvjEe6clOp_Juj9Kw" source="preferences">
+        <contents xmi:type="ecore:EAnnotation" xmi:id="_6c20YOvjEe6clOp_Juj9Kw" source="com.yattasolutions.codegen.reverse">
+          <details xmi:id="_6c20YevjEe6clOp_Juj9Kw" key="com.yattasolutions.codegen.reverse.roundtrip.ReverseEngineerNewFiles" value="true"/>
+          <details xmi:id="_6c20YuvjEe6clOp_Juj9Kw" key="com.yattasolutions.codegen.reverse.roundtrip.RemoveDeletedFiles" value="true"/>
+          <details xmi:id="_6c20Y-vjEe6clOp_Juj9Kw" key="com.yattasolutions.codegen.reverse.roundtrip.ReverseEngineerChangedFiles" value="true"/>
+        </contents>
       </contents>
     </eAnnotations>
     <elementImport xmi:id="_E_kHcNkHEe62JKYDT7qmHQ">
@@ -749,7 +756,7 @@ local connectivity.
               </ownedOperation>
             </packagedElement>
             <packagedElement xmi:type="uml:Class" xmi:id="_FD3YoNkHEe62JKYDT7qmHQ" name="ChannelAnalysis">
-              <ownedComment xmi:id="_FUq0wtkHEe62JKYDT7qmHQ">
+              <ownedComment xmi:id="_68GVIOvjEe6clOp_Juj9Kw">
                 <body>Provides analysis functionalities for checking channel conflicts within a given program schedule.
 This class facilitates the evaluation of program schedules to determine if any channel conflicts exist.
 It supports analyzing program schedules obtained from both a WarpInterface instance and directly from a Program instance.
@@ -764,16 +771,18 @@ It supports analyzing program schedules obtained from both a WarpInterface insta
               </ownedAttribute>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FT709dkHEe62JKYDT7qmHQ" name="ChannelAnalysis" specification="_FPzi4NkHEe62JKYDT7qmHQ">
                 <ownedParameter xmi:id="_FT709tkHEe62JKYDT7qmHQ" name="warp" type="_FFyrQNkHEe62JKYDT7qmHQ"/>
-                <ownedParameter xmi:id="_FT7099kHEe62JKYDT7qmHQ" type="_FD3YoNkHEe62JKYDT7qmHQ" direction="return"/>
+                <ownedParameter xmi:id="_FT7099kHEe62JKYDT7qmHQ" type="_FD3YoNkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
+                </ownedParameter>
                 <language>java</language>
-                <body>this.program = warp.toProgram();
- this.programTable = program.getSchedule();
- conflictExists = false;
+                <body>this(warp.toProgram());
   </body>
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FT70-NkHEe62JKYDT7qmHQ" name="ChannelAnalysis" specification="_FPzi5dkHEe62JKYDT7qmHQ">
                 <ownedParameter xmi:id="_FT70-dkHEe62JKYDT7qmHQ" name="program" type="_FG76wNkHEe62JKYDT7qmHQ"/>
-                <ownedParameter xmi:id="_FT70-tkHEe62JKYDT7qmHQ" type="_FD3YoNkHEe62JKYDT7qmHQ" direction="return"/>
+                <ownedParameter xmi:id="_FT70-tkHEe62JKYDT7qmHQ" type="_FD3YoNkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
+                </ownedParameter>
                 <language>java</language>
                 <body>this.program = program;
  this.programTable = program.getSchedule();
@@ -782,6 +791,7 @@ It supports analyzing program schedules obtained from both a WarpInterface insta
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FT70-9kHEe62JKYDT7qmHQ" name="isChannelConflict" specification="_FD3_sNkHEe62JKYDT7qmHQ">
                 <ownedParameter xmi:id="_FT70_NkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
                 </ownedParameter>
                 <language>java</language>
@@ -789,7 +799,7 @@ It supports analyzing program schedules obtained from both a WarpInterface insta
   </body>
               </ownedBehavior>
               <ownedOperation xmi:id="_FD3_sNkHEe62JKYDT7qmHQ" name="isChannelConflict" method="_FT70-9kHEe62JKYDT7qmHQ">
-                <ownedComment xmi:id="_FUq0xdkHEe62JKYDT7qmHQ">
+                <ownedComment xmi:id="_68G8MuvjEe6clOp_Juj9Kw">
                   <body>Checks if there is any conflict in the channel schedule
    * 
    * @return Returns true if there is a conflict; otherwise, false</body>
@@ -802,9 +812,9 @@ It supports analyzing program schedules obtained from both a WarpInterface insta
                 <eAnnotations xmi:id="_FPzi4tkHEe62JKYDT7qmHQ" source="http://www.eclipse.org/uml2/2.0.0/UML">
                   <details xmi:id="_FPzi49kHEe62JKYDT7qmHQ" key="create"/>
                 </eAnnotations>
-                <ownedComment xmi:id="_FUq0w9kHEe62JKYDT7qmHQ">
+                <ownedComment xmi:id="_68GVIevjEe6clOp_Juj9Kw">
                   <body>Creates a ChannelAnalysis instance using a WarpInterface.
-   * Initializes the program and programTable attributes based on the WarpInterface input.
+   * Initializes the program and programTable attributes based on the WarpInterface input by calling the second constructor.
    * 
    * @param warp The WarpInterface instance from which the program and its schedule are derived.</body>
                 </ownedComment>
@@ -815,7 +825,7 @@ It supports analyzing program schedules obtained from both a WarpInterface insta
                 <eAnnotations xmi:id="_FPzi59kHEe62JKYDT7qmHQ" source="http://www.eclipse.org/uml2/2.0.0/UML">
                   <details xmi:id="_FPzi6NkHEe62JKYDT7qmHQ" key="create"/>
                 </eAnnotations>
-                <ownedComment xmi:id="_FUq0xNkHEe62JKYDT7qmHQ">
+                <ownedComment xmi:id="_68G8MOvjEe6clOp_Juj9Kw">
                   <body>Creates a ChannelAnalysis instance using a Program.
    * Initializes the program and programTable attributes from the provided Program instance.
    * 
@@ -823,6 +833,12 @@ It supports analyzing program schedules obtained from both a WarpInterface insta
                 </ownedComment>
                 <ownedParameter xmi:id="_FPzi5tkHEe62JKYDT7qmHQ" name="program" type="_FG76wNkHEe62JKYDT7qmHQ"/>
                 <ownedParameter xmi:id="_FPzi6dkHEe62JKYDT7qmHQ" type="_FD3YoNkHEe62JKYDT7qmHQ" direction="return"/>
+              </ownedOperation>
+              <ownedOperation xmi:id="_67ml4OvjEe6clOp_Juj9Kw" name="getChannelAnalysisTable">
+                <ownedComment xmi:id="_68G8MevjEe6clOp_Juj9Kw">
+                  <body>The Program instance for which the channel analysis is to be performed.</body>
+                </ownedComment>
+                <ownedParameter xmi:id="_67nM8OvjEe6clOp_Juj9Kw" type="_FFKZINkHEe62JKYDT7qmHQ" direction="return"/>
               </ownedOperation>
             </packagedElement>
             <packagedElement xmi:type="uml:Class" xmi:id="_FD4mwNkHEe62JKYDT7qmHQ" name="ChannelVisualization">
@@ -11277,7 +11293,7 @@ reports deadline misses.
               </ownedOperation>
             </packagedElement>
             <packagedElement xmi:type="uml:Class" xmi:id="_FG76wNkHEe62JKYDT7qmHQ" name="Program">
-              <ownedComment xmi:id="_FUz-sNkHEe62JKYDT7qmHQ">
+              <ownedComment xmi:id="_68G8M-vjEe6clOp_Juj9Kw">
                 <body>@author sgoddard
  *</body>
               </ownedComment>
@@ -11339,7 +11355,9 @@ reports deadline misses.
                 <ownedParameter xmi:id="_FUiR49kHEe62JKYDT7qmHQ" name="reportLatency">
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
                 </ownedParameter>
-                <ownedParameter xmi:id="_FUiR5NkHEe62JKYDT7qmHQ" type="_FG76wNkHEe62JKYDT7qmHQ" direction="return"/>
+                <ownedParameter xmi:id="_FUiR5NkHEe62JKYDT7qmHQ" type="_FG76wNkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
+                </ownedParameter>
                 <language>java</language>
                 <body>setDefaultParameters(workLoad, nChannels, verbose, reportLatency);
  buildProgram(choice);
@@ -11351,7 +11369,9 @@ reports deadline misses.
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
                 </ownedParameter>
                 <ownedParameter xmi:id="_FUiR6NkHEe62JKYDT7qmHQ" name="choice" type="_FSRBANkHEe62JKYDT7qmHQ"/>
-                <ownedParameter xmi:id="_FUiR6dkHEe62JKYDT7qmHQ" type="_FG76wNkHEe62JKYDT7qmHQ" direction="return"/>
+                <ownedParameter xmi:id="_FUiR6dkHEe62JKYDT7qmHQ" type="_FG76wNkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
+                </ownedParameter>
                 <language>java</language>
                 <body>setDefaultParameters(workLoad, nChannels, false, false);
  buildProgram(choice);
@@ -11386,7 +11406,9 @@ reports deadline misses.
   </body>
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUiR79kHEe62JKYDT7qmHQ" name="toWorkLoad" specification="_FG9v8NkHEe62JKYDT7qmHQ">
-                <ownedParameter xmi:id="_FUiR8NkHEe62JKYDT7qmHQ" type="_FGGNQNkHEe62JKYDT7qmHQ" direction="return"/>
+                <ownedParameter xmi:id="_FUiR8NkHEe62JKYDT7qmHQ" type="_FGGNQNkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
+                </ownedParameter>
                 <language>java</language>
                 <body>return workLoad;
   </body>
@@ -12041,6 +12063,7 @@ reports deadline misses.
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <ownedParameter xmi:id="_FUiR9tkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <language>java</language>
@@ -12057,6 +12080,7 @@ reports deadline misses.
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <ownedParameter xmi:id="_FUiR-dkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <language>java</language>
@@ -12082,6 +12106,7 @@ reports deadline misses.
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <ownedParameter xmi:id="_FUi49dkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <language>java</language>
@@ -12102,6 +12127,7 @@ reports deadline misses.
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <ownedParameter xmi:id="_FUi4-9kHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <language>java</language>
@@ -12122,6 +12148,7 @@ reports deadline misses.
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <ownedParameter xmi:id="_FUi5AdkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <language>java</language>
@@ -12133,6 +12160,7 @@ reports deadline misses.
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <ownedParameter xmi:id="_FUi5BNkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <language>java</language>
@@ -12181,6 +12209,7 @@ reports deadline misses.
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
                 </ownedParameter>
                 <ownedParameter xmi:id="_FUi5FNkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
                 </ownedParameter>
                 <language>java</language>
@@ -12388,6 +12417,7 @@ reports deadline misses.
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
                 </ownedParameter>
                 <ownedParameter xmi:id="_FUi5GdkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
                 </ownedParameter>
                 <language>java</language>
@@ -12419,87 +12449,41 @@ reports deadline misses.
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
                 </ownedParameter>
                 <ownedParameter xmi:id="_FUjgBtkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <language>java</language>
-                <body>var newChannel = UNKNOWN; // indicates no channel was available. The caller will need to check
-                           // this result
+                <body>final String UNKNOWN = &quot;UNKNOWN&quot;; // Indicates no channel was available
 
- // create an instance of the Warp DSL class for parsing instructions
- var dsl = new WarpDSL();
- InstructionTimeSlot priorInstructionTimeSlot;
+	  // Retrieve channels available at the current time slot
+	  Set&lt;String> channels = channelsAvailable.getChannelSet(currentTime);
 
- var channels = channelsAvailable.getChannelSet(currentTime);
- if (currentTime > 0) { // get the prior schedule time slot to see what channels were used in
-                        // that slot, which have to be avoided here
-   Integer priorTime = currentTime - 1;
-   priorInstructionTimeSlot = schedule.get(priorTime); // get a copy of the prior time slot
-   var srcPriorInstruction = priorInstructionTimeSlot.get(srcNodeIndex);
-   var snkPriorInstruction = priorInstructionTimeSlot.get(snkNodeIndex);
+	  // Check prior time slot to avoid channels used by src and snk nodes
+	  if (currentTime > 0) {
+		  Integer priorTime = currentTime - 1;
+		  InstructionTimeSlot priorInstructionTimeSlot = schedule.get(priorTime);
 
-   // extract the channels used by the src and snk nodes in the prior time slot and store them in
-   // an array
-   var instructionParametersArrayList = dsl.getInstructionParameters(srcPriorInstruction); // get
-                                                                                           // the
-                                                                                           // parameters
-                                                                                           // from
-                                                                                           // the
-                                                                                           // instruction
-                                                                                           // in
-                                                                                           // the
-                                                                                           // src
-                                                                                           // node's
-                                                                                           // prior
-                                                                                           // time
-                                                                                           // slot
-   for (int i = 0; i &lt; instructionParametersArrayList.size(); i++) {
-     var instructionParameters = instructionParametersArrayList.get(i); // get a copy of the
-                                                                        // paramaters
-     channels.remove(instructionParameters.getChannel());
-   }
-   instructionParametersArrayList = dsl.getInstructionParameters(snkPriorInstruction); // get the
-                                                                                       // parameters
-                                                                                       // from
-                                                                                       // the
-                                                                                       // instruction
-                                                                                       // in the
-                                                                                       // snk
-                                                                                       // node's
-                                                                                       // prior
-                                                                                       // time
-                                                                                       // slot
-   for (int i = 0; i &lt; instructionParametersArrayList.size(); i++) {
-     var instructionParameters = instructionParametersArrayList.get(i); // get a copy of the
-                                                                        // paramaters
-     channels.remove(instructionParameters.getChannel());
-   }
- }
- Integer channel = workLoad.getNodeChannel(nodeName); // get the last used channel for the node
- channel++; // increment the channel because we don't use the same channel in consecutive time
-            // slots for the same node
- if (channel >= getNumChannels()) { // valid range is 0..NumChannels-1. Reset when channel hits
-                                    // max
-   channel = 0;
- }
- var channelFound = false;
- while (!channelFound &amp;&amp; !channels.isEmpty()) { // loop until a channel is found or we run out of
-                                                // channels to assign
-   var channelString = String.valueOf(channel);
-   var channelRemoved = channels.remove(channelString);
-   if (channelRemoved) {
-     // newChannel has the channel
-     newChannel = channelString;
-     channelFound = true;
-   } else {
-     // try another channel
-     channel += 1;
-     if (channel >= getNumChannels()) { // valid range is 0..NumChannels-1. Reset when channel
-                                        // hits max
-       channel = 0;
-     }
-   }
- }
- return newChannel; // returns UNKNOWN to indicate no channel found. This should never happen.
+		  // Remove channels used by src and snk nodes in the prior time slot
+		  removeChannelsUsedInPriorTimeSlot(priorInstructionTimeSlot, srcNodeIndex, snkNodeIndex, channels);
+	  }
+
+	  // Get the last used channel for the node and increment it
+	  Integer channel = workLoad.getNodeChannel(nodeName) + 1;
+	  int numChannels = getNumChannels();
+
+	  // Ensure the channel is within the valid range
+	  channel = channel % numChannels;
+
+	  // Find the next available channel
+	  while (!channels.isEmpty()) {
+		  String channelString = String.valueOf(channel);
+		  if (channels.remove(channelString)) {
+			  return channelString;
+		  }
+		  channel = (channel + 1) % numChannels;
+	  }
+
+	  return UNKNOWN; // Returns UNKNOWN to indicate no channel found
   </body>
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUjgB9kHEe62JKYDT7qmHQ" name="selectPriority" specification="_FHBaUNkHEe62JKYDT7qmHQ">
@@ -12608,13 +12592,16 @@ reports deadline misses.
   </body>
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUjgD9kHEe62JKYDT7qmHQ" name="getSchedule" specification="_FHBaVNkHEe62JKYDT7qmHQ">
-                <ownedParameter xmi:id="_FUjgENkHEe62JKYDT7qmHQ" type="_FFKZINkHEe62JKYDT7qmHQ" direction="return"/>
+                <ownedParameter xmi:id="_FUjgENkHEe62JKYDT7qmHQ" type="_FFKZINkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
+                </ownedParameter>
                 <language>java</language>
                 <body>return scheduleBuilt;
   </body>
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUjgEdkHEe62JKYDT7qmHQ" name="getSchedulerName" specification="_FHCBYNkHEe62JKYDT7qmHQ">
                 <ownedParameter xmi:id="_FUjgEtkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <language>java</language>
@@ -12623,6 +12610,7 @@ reports deadline misses.
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUkHENkHEe62JKYDT7qmHQ" name="getSchChoice" specification="_FHCBZdkHEe62JKYDT7qmHQ">
                 <ownedParameter xmi:id="_FUkHEdkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <language>java</language>
@@ -12631,6 +12619,7 @@ reports deadline misses.
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUkHEtkHEe62JKYDT7qmHQ" name="getNumChannels" specification="_FHCocNkHEe62JKYDT7qmHQ">
                 <ownedParameter xmi:id="_FUkHE9kHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
                 </ownedParameter>
                 <language>java</language>
@@ -12639,6 +12628,7 @@ reports deadline misses.
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUkHFNkHEe62JKYDT7qmHQ" name="getNumTransmissions" specification="_FHCoddkHEe62JKYDT7qmHQ">
                 <ownedParameter xmi:id="_FUkHFdkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
                 </ownedParameter>
                 <language>java</language>
@@ -12647,6 +12637,7 @@ reports deadline misses.
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUkHFtkHEe62JKYDT7qmHQ" name="getRealTimeHartFlag" specification="_FHDPg9kHEe62JKYDT7qmHQ">
                 <ownedParameter xmi:id="_FUkHF9kHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
                 </ownedParameter>
                 <language>java</language>
@@ -12662,19 +12653,24 @@ reports deadline misses.
   </body>
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUkHGtkHEe62JKYDT7qmHQ" name="getMinPacketReceptionRate" specification="_FHDPh9kHEe62JKYDT7qmHQ">
-                <ownedParameter xmi:id="_FUkHG9kHEe62JKYDT7qmHQ" type="_FSH3ENkHEe62JKYDT7qmHQ" direction="return"/>
+                <ownedParameter xmi:id="_FUkHG9kHEe62JKYDT7qmHQ" type="_FSH3ENkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
+                </ownedParameter>
                 <language>java</language>
                 <body>return workLoad.getMinPacketReceptionRate();
   </body>
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUkHHNkHEe62JKYDT7qmHQ" name="getE2e" specification="_FHD2k9kHEe62JKYDT7qmHQ">
-                <ownedParameter xmi:id="_FUkHHdkHEe62JKYDT7qmHQ" type="_FSH3ENkHEe62JKYDT7qmHQ" direction="return"/>
+                <ownedParameter xmi:id="_FUkHHdkHEe62JKYDT7qmHQ" type="_FSH3ENkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
+                </ownedParameter>
                 <language>java</language>
                 <body>return workLoad.getE2e();
   </body>
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUkHHtkHEe62JKYDT7qmHQ" name="getName" specification="_FHD2l9kHEe62JKYDT7qmHQ">
                 <ownedParameter xmi:id="_FUkHH9kHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <language>java</language>
@@ -12683,6 +12679,7 @@ reports deadline misses.
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUkHINkHEe62JKYDT7qmHQ" name="getOptimizationFlag" specification="_FHEdpNkHEe62JKYDT7qmHQ">
                 <ownedParameter xmi:id="_FUkHIdkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
                 </ownedParameter>
                 <language>java</language>
@@ -12690,13 +12687,16 @@ reports deadline misses.
   </body>
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUkuINkHEe62JKYDT7qmHQ" name="deadlineMisses" specification="_FHFEsNkHEe62JKYDT7qmHQ">
-                <ownedParameter xmi:id="_FUkuIdkHEe62JKYDT7qmHQ" type="_FEOlANkHEe62JKYDT7qmHQ" direction="return"/>
+                <ownedParameter xmi:id="_FUkuIdkHEe62JKYDT7qmHQ" type="_FEOlANkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
+                </ownedParameter>
                 <language>java</language>
                 <body>return deadlineMisses;
   </body>
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUkuItkHEe62JKYDT7qmHQ" name="getNumFaults" specification="_FHFEsdkHEe62JKYDT7qmHQ">
                 <ownedParameter xmi:id="_FUkuI9kHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
                 </ownedParameter>
                 <language>java</language>
@@ -12704,7 +12704,9 @@ reports deadline misses.
   </body>
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUkuJNkHEe62JKYDT7qmHQ" name="getNodeMapIndex" specification="_FHFEttkHEe62JKYDT7qmHQ">
-                <ownedParameter xmi:id="_FUkuJdkHEe62JKYDT7qmHQ" type="_FPqY8NkHEe62JKYDT7qmHQ" direction="return"/>
+                <ownedParameter xmi:id="_FUkuJdkHEe62JKYDT7qmHQ" type="_FPqY8NkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
+                </ownedParameter>
                 <language>java</language>
                 <body>var orderedNodes = workLoad.getNodeNamesOrderedAlphabetically(); // create an array of node
                                                                   // names
@@ -12720,8 +12722,31 @@ reports deadline misses.
  return nodeIndexMap;
   </body>
               </ownedBehavior>
+              <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_68FHAOvjEe6clOp_Juj9Kw" name="removeChannelsUsedInPriorTimeSlot" specification="_67_AYOvjEe6clOp_Juj9Kw">
+                <ownedParameter xmi:id="_68FHAevjEe6clOp_Juj9Kw" name="priorInstructionTimeSlot" type="_FEttMNkHEe62JKYDT7qmHQ"/>
+                <ownedParameter xmi:id="_68FHAuvjEe6clOp_Juj9Kw" name="srcNodeIndex">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+                </ownedParameter>
+                <ownedParameter xmi:id="_68FHA-vjEe6clOp_Juj9Kw" name="snkNodeIndex">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+                </ownedParameter>
+                <ownedParameter xmi:id="_68FHBOvjEe6clOp_Juj9Kw" name="channels" type="_FPs1M9kHEe62JKYDT7qmHQ"/>
+                <language>java</language>
+                <body>// Create an instance of the Warp DSL class for parsing instructions
+	  WarpDSL dsl = new WarpDSL();
+
+	  // Remove channels used by the src and snk nodes in the prior time slot
+	  for (Integer nodeIndex : Arrays.asList(srcNodeIndex, snkNodeIndex)) {
+		  String instruction = priorInstructionTimeSlot.get(nodeIndex);
+		  List&lt;InstructionParameters> instructionParametersList = dsl.getInstructionParameters(instruction);
+		  for (InstructionParameters instructionParameters : instructionParametersList) {
+			  channels.remove(instructionParameters.getChannel());
+		  }
+	  }
+  </body>
+              </ownedBehavior>
               <ownedOperation xmi:id="_FG9v8NkHEe62JKYDT7qmHQ" name="toWorkLoad" method="_FUiR79kHEe62JKYDT7qmHQ">
-                <ownedComment xmi:id="_FUz-sdkHEe62JKYDT7qmHQ">
+                <ownedComment xmi:id="_68G8NOvjEe6clOp_Juj9Kw">
                   <body>Converts the current instance to a WorkLoad object.
    *
    * @return The WorkLoad object representing the current instance's workload.</body>
@@ -12809,7 +12834,7 @@ reports deadline misses.
               <ownedOperation xmi:id="_FHBaUtkHEe62JKYDT7qmHQ" name="selectDM" method="_FUjgCdkHEe62JKYDT7qmHQ"/>
               <ownedOperation xmi:id="_FHBaU9kHEe62JKYDT7qmHQ" name="selectRtHART" method="_FUjgCtkHEe62JKYDT7qmHQ"/>
               <ownedOperation xmi:id="_FHBaVNkHEe62JKYDT7qmHQ" name="getSchedule" method="_FUjgD9kHEe62JKYDT7qmHQ">
-                <ownedComment xmi:id="_FUz-stkHEe62JKYDT7qmHQ">
+                <ownedComment xmi:id="_68HjQOvjEe6clOp_Juj9Kw">
                   <body>Retrieves the program schedule that has been built.
    *
    * @return The ProgramSchedule object representing the program schedule built.</body>
@@ -12871,7 +12896,7 @@ reports deadline misses.
                 </ownedParameter>
               </ownedOperation>
               <ownedOperation xmi:id="_FHFEttkHEe62JKYDT7qmHQ" name="getNodeMapIndex" method="_FUkuJNkHEe62JKYDT7qmHQ">
-                <ownedComment xmi:id="_FUz-s9kHEe62JKYDT7qmHQ">
+                <ownedComment xmi:id="_68HjQevjEe6clOp_Juj9Kw">
                   <body>Generates a HashMap where each node name is associated with its index
    * when the node names are ordered alphabetically.
    *
@@ -12945,6 +12970,16 @@ reports deadline misses.
                 </ownedParameter>
               </ownedOperation>
               <ownedOperation xmi:id="_FRaFZdkHEe62JKYDT7qmHQ" name="findNextAvailableChannel" visibility="private" method="_FUjgANkHEe62JKYDT7qmHQ">
+                <ownedComment xmi:id="_68G8NevjEe6clOp_Juj9Kw">
+                  <body>Finds the next available channel for a given node in the program schedule.
+   *
+   * @param schedule       The program schedule containing instructions for each time slot.
+   * @param nodeName       The name of the node for which the next available channel is to be found.
+   * @param currentTime    The current time slot.
+   * @param srcNodeIndex   The index of the source node.
+   * @param snkNodeIndex   The index of the sink node.
+   * @return               The next available channel for the given node, or &quot;UNKNOWN&quot; if no channel is available.</body>
+                </ownedComment>
                 <ownedParameter xmi:id="_FRaFZtkHEe62JKYDT7qmHQ" name="schedule" type="_FFKZINkHEe62JKYDT7qmHQ"/>
                 <ownedParameter xmi:id="_FRascNkHEe62JKYDT7qmHQ" name="nodeName">
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
@@ -12998,6 +13033,24 @@ reports deadline misses.
               </ownedOperation>
               <ownedOperation xmi:id="_FShftdkHEe62JKYDT7qmHQ" name="setScheduleSelected" visibility="private" method="_FUjgC9kHEe62JKYDT7qmHQ">
                 <ownedParameter xmi:id="_FSiGwNkHEe62JKYDT7qmHQ" name="choice" type="_FSRBANkHEe62JKYDT7qmHQ"/>
+              </ownedOperation>
+              <ownedOperation xmi:id="_67_AYOvjEe6clOp_Juj9Kw" name="removeChannelsUsedInPriorTimeSlot" visibility="private" method="_68FHAOvjEe6clOp_Juj9Kw">
+                <ownedComment xmi:id="_68G8NuvjEe6clOp_Juj9Kw">
+                  <body>Removes channels used by the source and sink nodes in the prior time slot.
+   *
+   * @param priorInstructionTimeSlot The instruction time slot of the prior time slot.
+   * @param srcNodeIndex             The index of the source node.
+   * @param snkNodeIndex             The index of the sink node.
+   * @param channels                 Set of channels available at the current time slot.</body>
+                </ownedComment>
+                <ownedParameter xmi:id="_67_AYevjEe6clOp_Juj9Kw" name="priorInstructionTimeSlot" type="_FEttMNkHEe62JKYDT7qmHQ"/>
+                <ownedParameter xmi:id="_67_AYuvjEe6clOp_Juj9Kw" name="srcNodeIndex">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+                </ownedParameter>
+                <ownedParameter xmi:id="_67_AY-vjEe6clOp_Juj9Kw" name="snkNodeIndex">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+                </ownedParameter>
+                <ownedParameter xmi:id="_67_AZOvjEe6clOp_Juj9Kw" name="channels" type="_FPs1M9kHEe62JKYDT7qmHQ"/>
               </ownedOperation>
             </packagedElement>
             <packagedElement xmi:type="uml:Class" xmi:id="_FHJWINkHEe62JKYDT7qmHQ" name="ChannelsTest" visibility="package">
@@ -14498,4 +14551,5 @@ reports deadline misses.
   <UMLLabProfile:Patch xmi:id="_Gp0CwNkHEe62JKYDT7qmHQ" base_Element="_FFizodkHEe62JKYDT7qmHQ" patchText="@@ -109,18 +109,16 @@&#xA; eChoices&#xA;-()&#xA;  %7B%0A%09    &#xA;" conflicting="false"/>
   <UMLLabProfile:Patch xmi:id="_Gp0p0NkHEe62JKYDT7qmHQ" base_Element="_FFo6QNkHEe62JKYDT7qmHQ" patchText="@@ -134,26 +134,24 @@&#xA; ystemChoices&#xA;-()&#xA;  %7B%0A    SOURC&#xA;@@ -269,18 +269,16 @@&#xA; dChoices&#xA;-()&#xA;  %7B%0A    I&#xA;" conflicting="false"/>
   <UMLLabProfile:Patch xmi:id="_Gp138NkHEe62JKYDT7qmHQ" base_Element="_FGcykNkHEe62JKYDT7qmHQ" patchText="@@ -3639,22 +3639,25 @@&#xA; elected%0A&#xA;-public&#xA;+  private&#xA;  static &#xA;" conflicting="false"/>
+  <UMLLabProfile:Generics xmi:id="_68AOgOvjEe6clOp_Juj9Kw" genericsValue="String" base_Element="_67_AZOvjEe6clOp_Juj9Kw"/>
 </xmi:XMI>
