@@ -24,14 +24,12 @@ public class ChannelAnalysis {
 
   /**
    * Creates a ChannelAnalysis instance using a WarpInterface.
-   * Initializes the program and programTable attributes based on the WarpInterface input.
+   * Initializes the program and programTable attributes based on the WarpInterface input by calling the second constructor.
    * 
    * @param warp The WarpInterface instance from which the program and its schedule are derived.
    */
   ChannelAnalysis(WarpInterface warp) {
-    this.program = warp.toProgram();
-    this.programTable = program.getSchedule();
-    conflictExists = false;
+    this(warp.toProgram());
   }
 
   /**
