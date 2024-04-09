@@ -7,27 +7,27 @@
 - The Plan document and Sequence Diagram are both in a folder named 'Sprint1'.<br>
 - Everything was completed for this Sprint.<br>
 
-# Anthony Tasks:
+## Anthony Tasks:
 <ol>
 <li>Design and Project Plan Document</li>
 <li>JUnit Tests</li>
 <li>Check style guide compliance</li>
 </ol>
 
-# Macayla Tasks:
+## Macayla Tasks:
 <ol>
 <li>Design and Project Plan Document</li>
 <li>JavaDoc comments</li>
 <li>Update README</li>
 </ol>
 
-# Ashfaaq Tasks:
+## Ashfaaq Tasks:
 <ol>
 <li>UML Sequence Diagram</li>
 <li>Create new methods for ChannelVisualization class</li>
 </ol>
 
-# Dylan Tasks:
+## Dylan Tasks:
 <ol>
 <li>UML Sequence Diagram</li>
 <li>Create new methods for ChannelVisualization class</li>
