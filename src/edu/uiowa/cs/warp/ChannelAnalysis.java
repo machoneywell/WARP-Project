@@ -1,4 +1,7 @@
 package edu.uiowa.cs.warp;
+
+import java.util.HashSet;
+
 /**
  * Provides analysis functionalities for checking channel conflicts within a given program schedule.
  * This class facilitates the evaluation of program schedules to determine if any channel conflicts exist.
@@ -38,27 +41,50 @@ public class ChannelAnalysis {
    * 
    * @param program The Program instance to get the schedule.
    */
-  ChannelAnalysis(Program program) {
-    this.program = program;
-    this.programTable = program.getSchedule();
-    conflictExists = false;
+  public ChannelAnalysis(Program program) {
+      this.program = program;
+      this.programTable = program.getSchedule();
+      this.conflictExists = false;
+      analyzeConflicts();
   }
-  
-  /**
-   * The Program instance for which the channel analysis is to be performed.
-   */
-// TODO implement this operation
-public ProgramSchedule getChannelAnalysisTable() {
-   // TODO implement this operation
-   throw new UnsupportedOperationException("not implemented");
-}
 
   /**
-   * Checks if there is any conflict in the channel schedule
+   * Analyzes the channel schedule to detect any conflicts.
+   */
+  private void analyzeConflicts() {
+      int numRows = programTable.getNumRows();
+      int numColumns = programTable.getNumColumns();
+      // Use a set to track channel usage at each time slot
+      for (int col = 0; col < numColumns; col++) {
+          HashSet<String> channelsUsed = new HashSet<>();
+          for (int row = 0; row < numRows; row++) {
+              String channel = programTable.get(row, col);
+              if (channel != null) {
+                  if (!channelsUsed.add(channel)) {
+                      // If the channel could not be added, it means it was already present, hence a conflict
+                      conflictExists = true;
+                      return;
+                  }
+              }
+          }
+      }
+  }
+
+  /**
+   * Checks if there is any conflict in the channel schedule.
    * 
-   * @return Returns true if there is a conflict; otherwise, false
+   * @return Returns true if there is a conflict; otherwise, false.
    */
   public Boolean isChannelConflict() {
-    return conflictExists;
+      return conflictExists;
+  }
+
+  /**
+   * Gets the channel analysis table for the program.
+   * 
+   * @return The ProgramSchedule instance for the channel analysis.
+   */
+  public ProgramSchedule getChannelAnalysisTable() {
+      return this.programTable;
   }
 }
