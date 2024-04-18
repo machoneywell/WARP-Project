@@ -32,12 +32,30 @@ public class ChannelVisualization extends VisualizationObject {
     /**
      * Generates the full content for the visualization and writes it to a file.
      */
-    public void generateAndWriteVisualization() {
+    public void generateVisualization() {
         String baseFileName = "Channel-Visualization";
         String fileName = createFile(baseFileName);  // Use createFile from VisualizationObject
         String fullFilePath = getFileManager().getBaseDirectory() + "/" + fileName;
 
-        Description fileContent = fileVisualization();  // Use fileVisualization to get full content
+        Description fileContent = new Description();
+        
+        // Add header information
+        fileContent.addAll(createHeader());
+
+        // Add column headers
+        String[] headers = createColumnHeader();
+        fileContent.add(String.join("\t", headers));
+
+        // Add data rows
+        String[][] data = createVisualizationData();
+        for (String[] row : data) {
+            fileContent.add(String.join("\t", row));
+        }
+
+        // Add footer
+        fileContent.addAll(createFooter());
+
+        // Write the compiled content to a file
         getFileManager().writeFile(fullFilePath, fileContent.toString());
     }
 
