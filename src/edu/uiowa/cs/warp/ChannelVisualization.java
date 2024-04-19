@@ -31,6 +31,7 @@ public class ChannelVisualization extends VisualizationObject {
 
     /**
      * Generates the full content for the visualization and writes it to a file.
+     * The visualization includes header information, column headers, data rows, and a conflict status.
      */
     public void generateVisualization() {
         String baseFileName = "Channel-Visualization";
