@@ -1,10 +1,12 @@
 # CS2820 Spring 2024 WARP Project
 
-## Sprint 1
+## Sprint 2
 - We updated this README to show all of the tasks for the project and who will do them.<br>
-- We created the Design and Project Plan document which explains our plans for how we completed this Sprint and our plans and tasks for the rest of the project.<br>
-- We also created the UML Sequence Diagram which shows all of the classes/methods we will have and how they interact.<br>
-- The Plan document and Sequence Diagram are both in a folder named 'Sprint1'.<br>
+- We updated the Design and Project Plan document which explains our plans for how we completed this Sprint and our plans and tasks for Sprint 3.<br>
+- We updated the UML Sequence Diagram which shows all of the classes/methods we will have and how they interact.<br>
+- We created new methods in ChannelVisualization and ChannelAnalysis.<br>
+- We created JUnit tests for the new methods created.<br>
+- The Plan document and Sequence Diagram are both in a folder named 'Sprint2'.<br>
 - Everything was completed for this Sprint.<br>
 
 ### Anthony Tasks:
