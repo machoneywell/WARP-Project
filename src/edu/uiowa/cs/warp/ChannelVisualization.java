@@ -30,7 +30,7 @@ public class ChannelVisualization extends VisualizationObject {
     }
 
     /**
-     * Generates the full content for the visualization and writes it to a file.
+     * s the full content for the visualization and writes it to a file.
      */
     public void createVisualization() {
         String baseFileName = "Channel-Visualization";
@@ -114,7 +114,7 @@ public class ChannelVisualization extends VisualizationObject {
     @Override
     protected Description createFooter() {
         Description footer = new Description();
-        footer.add("Conflict Status: " + (ca.conflictReport() ? "Conflicts exist" : "No conflicts"));
+        footer.add("Conflict Status: " + (ca.hasConflicts() ? "Conflicts exist" : "No conflicts"));
         return footer;
     }
     
