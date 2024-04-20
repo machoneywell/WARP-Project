@@ -4,6 +4,8 @@
 package edu.uiowa.cs.warp;
 
 import java.io.File;
+import java.util.HashSet;
+import java.util.Map;
 
 /**
  * implements the visualization aspects of the WARP system
@@ -113,14 +115,28 @@ public class VisualizationImplementation implements Visualization {
         break;
 
       case CHANNEL:
-        // TODO Implement Channel Analysis Visualization
-        createVisualization(new ChannelVisualization(warp));
-        break;
+    	    ChannelVisualization channelViz = new ChannelVisualization(fm, warp);
+    	    channelViz.createVisualization();
+    	    break;
         
       case CONFLICT_REPORT:
-    	  createVisualization(new ReportVisualization(fm, warp,
-    	            new ChannelAnalysis(warp).conflictReport(), "Conflict"));
-    	        break;
+    	    ChannelAnalysis channelAnalysis = new ChannelAnalysis(warp);
+    	    if (channelAnalysis.hasConflicts()) {
+    	        Map<Integer, HashSet<String>> details = channelAnalysis.getConflictDetails();
+    	        Description conflictDescription = new Description();
+    	        conflictDescription.add("Conflict Details:");
+    	        details.forEach((timeSlot, channels) -> {
+    	            conflictDescription.add("Time Slot " + timeSlot + ": Conflicts in channels " + channels);
+    	        });
+    	        ReportVisualization conflictReport = new ReportVisualization(fm, warp, conflictDescription, "Channel Conflict");
+    	        conflictReport.createVisualizationData();
+    	    } else {
+    	        Description noConflictDescription = new Description();
+    	        noConflictDescription.add("No conflicts detected in the channel schedule.");
+    	        ReportVisualization noConflictReport = new ReportVisualization(fm, warp, noConflictDescription, "Channel Conflict");
+    	        noConflictReport.createVisualizationData();
+    	    }
+    	    break;
     	  
 
       case LATENCY_REPORT:
