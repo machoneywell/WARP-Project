@@ -10,7 +10,7 @@ package edu.uiowa.cs.warp;
 public interface Visualization {
 
   public enum SystemChoices {
-    SOURCE, RELIABILITIES, SIMULATOR_INPUT, LATENCY, LATENCY_REPORT, DEADLINE_REPORT, CHANNEL
+    SOURCE, RELIABILITIES, SIMULATOR_INPUT, LATENCY, LATENCY_REPORT, DEADLINE_REPORT, CONFLICT_REPORT, CHANNEL
   }
 
   public enum WorkLoadChoices {
