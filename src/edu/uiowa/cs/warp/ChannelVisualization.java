@@ -31,9 +31,8 @@ public class ChannelVisualization extends VisualizationObject {
 
     /**
      * Generates the full content for the visualization and writes it to a file.
-     * The visualization includes header information, column headers, data rows, and a conflict status.
      */
-    public void generateVisualization() {
+    public void createVisualization() {
         String baseFileName = "Channel-Visualization";
         String fileName = createFile(baseFileName);  // Use createFile from VisualizationObject
         String fullFilePath = getFileManager().getBaseDirectory() + "/" + fileName;
@@ -115,7 +114,9 @@ public class ChannelVisualization extends VisualizationObject {
     @Override
     protected Description createFooter() {
         Description footer = new Description();
-        footer.add("Conflict Status: " + (ca.isChannelConflict() ? "Conflicts exist" : "No conflicts"));
+        footer.add("Conflict Status: " + (ca.conflictReport() ? "Conflicts exist" : "No conflicts"));
         return footer;
     }
+    
+    
 }

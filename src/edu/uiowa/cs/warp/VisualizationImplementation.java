@@ -116,6 +116,12 @@ public class VisualizationImplementation implements Visualization {
         // TODO Implement Channel Analysis Visualization
         createVisualization(new ChannelVisualization(warp));
         break;
+        
+      case CONFLICT_REPORT:
+    	  createVisualization(new ReportVisualization(fm, warp,
+    	            new ChannelAnalysis(warp).conflictReport(), "Conflict"));
+    	        break;
+    	  
 
       case LATENCY_REPORT:
         createVisualization(new ReportVisualization(fm, warp,

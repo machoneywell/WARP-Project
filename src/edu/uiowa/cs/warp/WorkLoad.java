@@ -864,34 +864,28 @@ public class WorkLoad extends WorkLoadDescription implements ReliabilityParamete
   	ArrayList<String> order = null;
   	String[] nodes = null;
   	
-  	//create the arraylist of ordered flows
-  	workload.setFlowsInDMorder();
-  	order = workload.getFlowNamesInPriorityOrder();
+	/*
+	 * //create the arraylist of ordered flows workload.setFlowsInDMorder(); order =
+	 * workload.getFlowNamesInPriorityOrder();
+	 * 
+	 * //print out name of file System.out.println(name); //iterate thru each flow
+	 * for (String flowName : order) { //fill in the nodes array with the nodes for
+	 * the flow nodes = workload.getNodesInFlow(flowName); //print out the info for
+	 * the flow in line System.out.print(flowName + " " + "(" +
+	 * workload.getFlowPriority(flowName)+ ", " + workload.getFlowPeriod(flowName)
+	 * +", " + workload.getFlowDeadline(flowName) + ", " +
+	 * workload.getFlowPhase(flowName) + ") : ");
+	 * 
+	 * 
+	 * //print out the nodes with -> in between the first and last nodes for(int i =
+	 * 0; i < nodes.length; i++) { System.out.print(nodes[i]); if(i+1 !=
+	 * nodes.length) { System.out.print(" -> "); } //go to next line for next flow
+	 * else { System.out.println(); } } }
+	 */
   	
-  	//print out name of file
- 	System.out.println(name);
- 	//iterate thru each flow
-  	for (String flowName : order) {
-  		//fill in the nodes array with the nodes for the flow
-  		nodes = workload.getNodesInFlow(flowName);
-  		//print out the info for the flow in line
-        System.out.print(flowName + " " + "(" + workload.getFlowPriority(flowName)+ ", " + 
-  		workload.getFlowPeriod(flowName) +", " + workload.getFlowDeadline(flowName) + ", " + 
-        workload.getFlowPhase(flowName) + ") : ");
-        
-        
-        //print out the nodes with -> in between the first and last nodes
-        for(int i = 0; i < nodes.length; i++) {
-        	System.out.print(nodes[i]);
-        	if(i+1 != nodes.length) {
-        		System.out.print(" -> ");
-        	}
-        	//go to next line for next flow
-        	else {
-        		System.out.println();
-        	}
-        }
-    }
+  	
+  	
+  	
   }
   
 }

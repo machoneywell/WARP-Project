@@ -75,7 +75,7 @@ public class ChannelAnalysis {
    * 
    * @return Returns true if there is a conflict; otherwise, false.
    */
-  public Boolean isChannelConflict() {
+  public Boolean conflictReport() {
       return conflictExists;
   }
 
