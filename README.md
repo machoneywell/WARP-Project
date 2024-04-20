@@ -25,8 +25,10 @@
 
 ### Ashfaaq Tasks:
 <ol>
-<li>UML Sequence Diagram</li>
-<li>Create new methods for ChannelVisualization class</li>
+<li>UML Sequence Diagram updates including all classes involved with the program and new methods in ChannelVisualization</li>
+<li>Created new methods for ChannelVisualization class, including createHeader(), createFooter(), createVisualization(), createVisualizationData(), createColumnHeader()</li>
+<li>Edited class VisualizationImplementation to properly implement the CASE CHANNEL and CONFLICT_REPORT</li>
+<li>Edited class ChannelAnalysis to properly return whether there are conflicts to ChannelVisualization by creating methods: analyzeConflicts(), getConflictDetails()</li>
 </ol>
 
 ### Dylan Tasks:
