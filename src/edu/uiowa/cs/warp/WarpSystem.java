@@ -132,6 +132,34 @@ public class WarpSystem implements WarpInterface {
     // TODO Auto-generated method stub
 
   }
+  
+  //TODO: make it so that .ch and .dsl files start with same names as the file they're graphing
+  //Complete ChannelAnalysis
+  //Parse data to make correct .ch files
+  
+  public static void main(String[] args) {
+	    // Initialize FileManager and other components if needed
+	    FileManager fileManager = new FileManager();
+	    String workLoadFileName = "ExampleX.txt"; 
+	    Integer numChannels = 10;
+	    ScheduleChoices scheduleChoice = ScheduleChoices.PRIORITY; 
+
+	    // Instantiate WorkLoad and WarpSystem
+	    WorkLoad workLoad = new WorkLoad(0.9, 0.99, workLoadFileName);
+	    WarpSystem warpSystem = new WarpSystem(workLoad, numChannels, scheduleChoice);
+
+	    // Perform channel analysis
+	    ChannelAnalysis ca = new ChannelAnalysis(warpSystem);
+	    if (ca.hasConflicts()) {
+	        System.out.println("Channel conflicts detected!");
+	    } else {
+	        System.out.println("No channel conflicts found.");
+	    }
+
+	    // Generate and write the channel visualization
+	    ChannelVisualization channelVisualization = new ChannelVisualization(fileManager, warpSystem);
+	    channelVisualization.createVisualization();
+	}
 
 
 }

@@ -37,26 +37,27 @@ public class ChannelVisualization extends VisualizationObject {
         String fileName = createFile(baseFileName);  // Use createFile from VisualizationObject
         String fullFilePath = getFileManager().getBaseDirectory() + "/" + fileName;
 
-        Description fileContent = new Description();
+        StringBuilder fileContent = new StringBuilder();
         
         // Add header information
-        fileContent.addAll(createHeader());
+        fileContent.append(String.join("\r\n", createHeader()));
 
         // Add column headers
         String[] headers = createColumnHeader();
-        fileContent.add(String.join("\t", headers));
+        fileContent.append(String.join("\t", headers) + "\r\n");
 
         // Add data rows
         String[][] data = createVisualizationData();
         for (String[] row : data) {
-            fileContent.add(String.join("\t", row));
+            fileContent.append(String.join("\t", row) + "\r\n");
         }
 
         // Add footer
-        fileContent.addAll(createFooter());
+        fileContent.append(String.join("\r\n", createFooter()));
 
-        // Write the compiled content to a file
+        // Write the compiled content to the file with the full path
         getFileManager().writeFile(fullFilePath, fileContent.toString());
+
     }
 
     /**
@@ -98,7 +99,7 @@ public class ChannelVisualization extends VisualizationObject {
         String[][] data = new String[numChannels][numSlots + 1]; // +1 for the Channel column
 
         for (int channel = 0; channel < numChannels; channel++) {
-            data[channel][0] = "Channel " + channel;
+            data[channel][0] = "" + channel;
             for (int slot = 0; slot < numSlots; slot++) {
                 String channelData = ca.getChannelAnalysisTable().get(channel, slot);
                 data[channel][slot + 1] = (channelData == null ? "-" : channelData);
