@@ -136,7 +136,7 @@ public class WarpSystem implements WarpInterface {
   //TODO: make it so that .ch and .dsl files start with same names as the file they're graphing
   //Complete ChannelAnalysis
   //Parse data to make correct .ch files
-  //WIR
+  //WIR dofk
   
   public static void main(String[] args) {
 	    // Initialize FileManager and other components if needed
