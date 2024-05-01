@@ -9,7 +9,7 @@ package edu.uiowa.cs.warp;
  */
 public class WarpSystem implements WarpInterface {
 
-  // private static final String SOURCE_SUFFIX = ".dsl";
+  // private static final String SOURCE_SUFFIX = ".dsl"; asdasd
 
   private Program program;
   private WorkLoad workLoad;
