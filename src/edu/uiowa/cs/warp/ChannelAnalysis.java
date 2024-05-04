@@ -97,7 +97,7 @@ public class ChannelAnalysis {
      * @param row The current row being processed in the program table.
      * @param column The current column being processed in the program table.
      */
-    private void processEntry(String entry, String[][] entryArray, int row, int column) {
+    public void processEntry(String entry, String[][] entryArray, int row, int column) {
         String[] parts = entry.split(";");  // Split the entry by semicolons for multiple commands
         for (String part : parts) {
             String[] details = part.trim().split("#");

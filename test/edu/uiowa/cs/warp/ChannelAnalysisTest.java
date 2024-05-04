@@ -10,6 +10,7 @@ public class ChannelAnalysisTest {
 
     private ChannelAnalysis channelAnalysis;
     private WarpInterface warp;
+    private String[][] entryArray;
 
     @Before
     public void setUp() {
@@ -80,5 +81,27 @@ public class ChannelAnalysisTest {
         
         // Since the schedule is empty, hasConflicts should return false
         assertFalse(channelAnalysis.hasConflicts());
+    }
+    
+    @Test
+    void testProcessEntryWithValidData() {
+        String entry = "push#A(2):flow1:node1->node2;";
+        channelAnalysis.processEntry(entry, entryArray, 0, 1);
+        assertEquals("[B]::flow1:(node1:node2)", entryArray[2][0], "Should format and store the correct data.");
+    }
+    
+    @Test
+    void testProcessEntryWithMultipleCommands() {
+        String entry = "push#A(2):flow1:node1->node2; pull#B(3):flow2:node3->node4;";
+        channelAnalysis.processEntry(entry, entryArray, 0, 1);
+        assertEquals("[B]::flow1:(node1:node2)", entryArray[2][0], "Should format and store the first command correctly.");
+        assertEquals("[B]::flow2:(node3:node4)", entryArray[3][0], "Should format and store the second command correctly.");
+    }
+    
+    @Test
+    void testProcessEntryWithInvalidData() {
+        String entry = "push";
+        channelAnalysis.processEntry(entry, entryArray, 0, 1);
+        assertNull(entryArray[2][0], "Should not store any data for malformed entry.");
     }
 }
