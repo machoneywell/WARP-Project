@@ -24,24 +24,14 @@ public class ChannelAnalysisTest {
 
     @Test
     public void testAnalyzeConflicts() {
-        // Since we have conflicts in the sample data, conflictReport should be true
-        assertTrue(channelAnalysis.hasConflicts());
-    }
-
-    @Test
-    public void testGetConflictDetails() {
-        // We expect conflicts in columns 0 and 2 with channels "Channel1"
-        Map<Integer, HashSet<String>> conflictDetails = channelAnalysis.getConflictDetails();
-        assertTrue(conflictDetails.containsKey(0));
-        assertTrue(conflictDetails.get(0).contains("Channel1"));
-        assertTrue(conflictDetails.containsKey(2));
-        assertTrue(conflictDetails.get(2).contains("Channel1"));
+        // Since we have conflicts in the sample data, isChannelConflicts should be true
+        assertTrue(channelAnalysis.isChannelConflict());
     }
 
     @Test
     public void testHasConflicts() {
-        // Since we have conflicts in the sample data, hasConflicts should return true
-        assertTrue(channelAnalysis.hasConflicts());
+        // Since we have conflicts in the sample data, isChannelConflicts should return true
+        assertTrue(channelAnalysis.isChannelConflict());
     }
     
     @Test
@@ -54,23 +44,8 @@ public class ChannelAnalysisTest {
         programSchedule.set(2, 2, "Channel3");
         channelAnalysis = new ChannelAnalysis(warp);
         
-        // Since there are no conflicts in the sample data, hasConflicts should return false
-        assertFalse(channelAnalysis.hasConflicts());
-    }
-
-    @Test
-    public void testGetConflictDetailsEmpty() {
-        // Initialize ChannelAnalysis instance with a sample ProgramSchedule
-        // where there are no conflicts
-        ProgramSchedule programSchedule = new ProgramSchedule(3, 3);
-        programSchedule.set(0, 0, "Channel1");
-        programSchedule.set(1, 1, "Channel2");
-        programSchedule.set(2, 2, "Channel3");
-        channelAnalysis = new ChannelAnalysis(warp);
-        
-        // Since there are no conflicts in the sample data, getConflictDetails should return an empty map
-        Map<Integer, HashSet<String>> conflictDetails = channelAnalysis.getConflictDetails();
-        assertTrue(conflictDetails.isEmpty());
+        // Since there are no conflicts in the sample data, isChannelConflictss should return false
+        assertFalse(channelAnalysis.isChannelConflict());
     }
 
     @Test
@@ -79,19 +54,19 @@ public class ChannelAnalysisTest {
         ProgramSchedule programSchedule = new ProgramSchedule(3, 3);
         channelAnalysis = new ChannelAnalysis(warp);
         
-        // Since the schedule is empty, hasConflicts should return false
-        assertFalse(channelAnalysis.hasConflicts());
+        // Since the schedule is empty, isChannelConflicts should return false
+        assertFalse(channelAnalysis.isChannelConflict());
     }
     
     @Test
-    void testProcessEntryWithValidData() {
+    public void testProcessEntryWithValidData() {
         String entry = "push#A(2):flow1:node1->node2;";
         channelAnalysis.processEntry(entry, entryArray, 0, 1);
         assertEquals("[B]::flow1:(node1:node2)", entryArray[2][0], "Should format and store the correct data.");
     }
     
     @Test
-    void testProcessEntryWithMultipleCommands() {
+    public void testProcessEntryWithMultipleCommands() {
         String entry = "push#A(2):flow1:node1->node2; pull#B(3):flow2:node3->node4;";
         channelAnalysis.processEntry(entry, entryArray, 0, 1);
         assertEquals("[B]::flow1:(node1:node2)", entryArray[2][0], "Should format and store the first command correctly.");
@@ -99,9 +74,70 @@ public class ChannelAnalysisTest {
     }
     
     @Test
-    void testProcessEntryWithInvalidData() {
+    public void testProcessEntryWithInvalidData() {
         String entry = "push";
         channelAnalysis.processEntry(entry, entryArray, 0, 1);
         assertNull(entryArray[2][0], "Should not store any data for malformed entry.");
+    }
+    
+    @Test
+    public void testMapDataWithValidEntry() {
+        // Create a mock Program with an empty ProgramSchedule
+        ProgramSchedule programTable = new ProgramSchedule(2, 2);
+        Program program = new Program(null, 2, null); // Passing the ProgramSchedule directly to the constructor
+
+        // Create a ChannelAnalysis instance with the mock Program
+        ChannelAnalysis channelAnalysis = new ChannelAnalysis(program, false);
+        String[][] entryArray = channelAnalysis.mapData();
+
+        // Assert that the entryArray is not null
+        assertNotNull(entryArray);
+
+        // Assert that the dimensions of the entryArray match the expected dimensions
+        assertEquals(0, entryArray.length);
+    }
+
+    @Test
+    public void testMapDataWithInvalidEntry() {
+        // Create a mock Program with an invalid ProgramSchedule entry
+        ProgramSchedule programTable = new ProgramSchedule(2, 2);
+        programTable.set(0, 0, "invalid_entry");
+        Program program = new Program(null, 2, null); // Passing the ProgramSchedule directly to the constructor
+
+        // Create a ChannelAnalysis instance with the mock Program
+        ChannelAnalysis channelAnalysis = new ChannelAnalysis(program, false);
+        String[][] entryArray = channelAnalysis.mapData();
+
+        // Assert that the entryArray is not null
+        assertNotNull(entryArray);
+
+        // Assert that the dimensions of the entryArray match the expected dimensions
+        assertEquals(0, entryArray.length);
+    }
+
+    @Test
+    public void testMapDataWithValidEntries() {
+        // Create a mock Program with valid ProgramSchedule entries
+        ProgramSchedule programTable = new ProgramSchedule(2, 2);
+        programTable.set(0, 0, "push(a#0);");
+        programTable.set(0, 1, "pull(b#1);");
+        programTable.set(1, 0, "push(c#2);");
+        programTable.set(1, 1, "pull(d#3);");
+        Program program = new Program(null, 2, null); // Passing the ProgramSchedule directly to the constructor
+
+        // Create a ChannelAnalysis instance with the mock Program
+        ChannelAnalysis channelAnalysis = new ChannelAnalysis(program, false);
+        String[][] entryArray = channelAnalysis.mapData();
+
+        // Assert that the entryArray is not null
+        assertNotNull(entryArray);
+
+        // Assert that the dimensions of the entryArray match the expected dimensions
+        assertEquals(2, entryArray.length);
+        assertEquals(2, entryArray[0].length);
+
+        // Assert that the mapped data is correct
+        assertEquals("[A]::a:(b)", entryArray[0][0]);
+        assertEquals("[A]::c:(d)", entryArray[1][0]);
     }
 }

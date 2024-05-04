@@ -58,8 +58,11 @@ public class ChannelAnalysis {
         int numRows = programTable.getNumRows();     // Retrieve the number of time slots available
 
         String[][] entryArray = mapData();  // Map the data to create a detailed input array for channel analysis
-
+        
+        // Initialize a new ProgramSchedule object to store the channel analysis table
         ProgramSchedule channelAnalysisTable = new ProgramSchedule(numChannels, numRows);
+        
+        // Populate the channel analysis table with mapped data
         for (int i = 0; i < numChannels; i++) {
             for (int j = 0; j < numRows; j++) {
                 channelAnalysisTable.set(i, j, entryArray[i][j]);  // Populate the channel analysis table
@@ -74,13 +77,17 @@ public class ChannelAnalysis {
      * @return A 2D String array containing the channel and program data mappings.
      */
     public String[][] mapData() {
-        Integer numRows = program.getNumChannels();
-        Integer numColumns = programTable.getNumRows();
+        Integer numRows = program.getNumChannels();	// Get the total number of rows (channels) in the program schedule
+        Integer numColumns = programTable.getNumRows();	// Get the total number of columns (time slots) in the program schedule
 
         String[][] entryArray = new String[numRows][numColumns];  // Initialize the array for mapping
+        
+        // Iterate over each row and column in the program schedule
         for (int i = 0; i < programTable.getNumRows(); i++) {
             for (int j = 0; j < programTable.getNumColumns(); j++) {
-                String entry = programTable.get(i, j);
+                String entry = programTable.get(i, j);	// Get the entry at the current row and column
+                
+                // Check if the entry is not null and contains "push" or "pull" commands
                 if (entry != null && (entry.contains("push") || entry.contains("pull"))) {
                     processEntry(entry, entryArray, i, j);  // Process each entry to populate the mapping array
                 }
