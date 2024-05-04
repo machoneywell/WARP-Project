@@ -1,33 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <com.yattasolutions.uml.diagrams.classifier:ClassDiagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:com.yattasolutions.diagrams="http://ns.yatta-solutions.com/umllab/diagrams/1.1.0" xmlns:com.yattasolutions.uml.diagrams.classifier="http://ns.yatta-solutions.com/umllab/diagrams/classifier/1.1.0" xmi:id="_EInRUNkHEe62JKYDT7qmHQ">
   <modelElement href="WorkLoad.uml#_E_HbgNkHEe62JKYDT7qmHQ"/>
-  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_Wvyn0NkHEe62JKYDT7qmHQ" targetItem="_WwGw6dkHEe62JKYDT7qmHQ" sourceItem="_WumVANkHEe62JKYDT7qmHQ"/>
-  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_Wvz18dkHEe62JKYDT7qmHQ" targetItem="_WwGxLNkHEe62JKYDT7qmHQ" sourceItem="_Wvz18NkHEe62JKYDT7qmHQ"/>
-  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_Wv0dANkHEe62JKYDT7qmHQ" targetItem="_WwGxMdkHEe62JKYDT7qmHQ" sourceItem="_Wvz18tkHEe62JKYDT7qmHQ"/>
-  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_Wv0dAtkHEe62JKYDT7qmHQ" targetItem="_WwGxNtkHEe62JKYDT7qmHQ" sourceItem="_Wv0dAdkHEe62JKYDT7qmHQ"/>
-  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_Wv1EENkHEe62JKYDT7qmHQ" targetItem="_WwGxO9kHEe62JKYDT7qmHQ" sourceItem="_Wv0dA9kHEe62JKYDT7qmHQ"/>
-  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_Wv2SMNkHEe62JKYDT7qmHQ" targetItem="_WwGxQNkHEe62JKYDT7qmHQ" sourceItem="_Wv1EEdkHEe62JKYDT7qmHQ"/>
-  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_Wv25QdkHEe62JKYDT7qmHQ" targetItem="_WwGxRdkHEe62JKYDT7qmHQ" sourceItem="_Wv25QNkHEe62JKYDT7qmHQ"/>
-  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_Wv3gUNkHEe62JKYDT7qmHQ" targetItem="_WwGxS9kHEe62JKYDT7qmHQ" sourceItem="_Wv25QtkHEe62JKYDT7qmHQ"/>
-  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_Wv3gUtkHEe62JKYDT7qmHQ" targetItem="_WwGxUdkHEe62JKYDT7qmHQ" sourceItem="_Wv3gUdkHEe62JKYDT7qmHQ"/>
-  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_Wv4HYdkHEe62JKYDT7qmHQ" targetItem="_WwGxWtkHEe62JKYDT7qmHQ" sourceItem="_Wv4HYNkHEe62JKYDT7qmHQ"/>
-  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_Wv5VgNkHEe62JKYDT7qmHQ" targetItem="_WwGxe9kHEe62JKYDT7qmHQ" sourceItem="_Wv4ucNkHEe62JKYDT7qmHQ"/>
-  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_Wv5VgtkHEe62JKYDT7qmHQ" targetItem="_WwGxhtkHEe62JKYDT7qmHQ" sourceItem="_Wv5VgdkHEe62JKYDT7qmHQ"/>
-  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_Wv6jodkHEe62JKYDT7qmHQ" targetItem="_WwGxstkHEe62JKYDT7qmHQ" sourceItem="_Wv6joNkHEe62JKYDT7qmHQ"/>
-  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_Wv7KsdkHEe62JKYDT7qmHQ" targetItem="_WwGxwtkHEe62JKYDT7qmHQ" sourceItem="_Wv7KsNkHEe62JKYDT7qmHQ"/>
-  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_Wv8Y0NkHEe62JKYDT7qmHQ" targetItem="_WwGx2tkHEe62JKYDT7qmHQ" sourceItem="_Wv7xwNkHEe62JKYDT7qmHQ"/>
-  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_Wv8_4dkHEe62JKYDT7qmHQ" targetItem="_WwGx3dkHEe62JKYDT7qmHQ" sourceItem="_Wv8_4NkHEe62JKYDT7qmHQ"/>
-  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_Wv9m8dkHEe62JKYDT7qmHQ" targetItem="_WwGx4NkHEe62JKYDT7qmHQ" sourceItem="_Wv9m8NkHEe62JKYDT7qmHQ"/>
-  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_Wv-1EdkHEe62JKYDT7qmHQ" targetItem="_WwGyKtkHEe62JKYDT7qmHQ" sourceItem="_Wv-1ENkHEe62JKYDT7qmHQ"/>
-  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_WwADMNkHEe62JKYDT7qmHQ" targetItem="_WwGyZtkHEe62JKYDT7qmHQ" sourceItem="_Wv_cINkHEe62JKYDT7qmHQ"/>
-  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_WwAqQNkHEe62JKYDT7qmHQ" targetItem="_WwGyddkHEe62JKYDT7qmHQ" sourceItem="_WwADMdkHEe62JKYDT7qmHQ"/>
-  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_WwAqQtkHEe62JKYDT7qmHQ" targetItem="_WwGyh9kHEe62JKYDT7qmHQ" sourceItem="_WwAqQdkHEe62JKYDT7qmHQ"/>
-  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_WwBRUdkHEe62JKYDT7qmHQ" targetItem="_WwGyjdkHEe62JKYDT7qmHQ" sourceItem="_WwBRUNkHEe62JKYDT7qmHQ"/>
   <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_WwE7sNkHEe62JKYDT7qmHQ" sourceAnchor="188.0,25.0" targetAnchor="0.0,519.0" target="_WwGw6dkHEe62JKYDT7qmHQ" source="_asj_YNkHEe62JKYDT7qmHQ">
     <modelElement href="WorkLoad.uml#_FUvtQdkHEe62JKYDT7qmHQ"/>
     <visualProperties xmi:id="_asqGA9kHEe62JKYDT7qmHQ" position="393.0,581.0"/>
     <nameVisual xmi:id="_WwE7sdkHEe62JKYDT7qmHQ" text="">
-      <visualProperties xmi:id="_bH864NkHEe62JKYDT7qmHQ" position="7.0,-7.5"/>
+      <visualProperties xmi:id="_bH864NkHEe62JKYDT7qmHQ" position="9.5,-7.5"/>
     </nameVisual>
     <sourceRole xmi:id="_WwE7stkHEe62JKYDT7qmHQ" aggregationKind="NONE" name="flows" navigable="true">
       <modelElement href="WorkLoad.uml#_FTa3kNkHEe62JKYDT7qmHQ"/>
@@ -45,7 +23,7 @@
   <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_WwFiwNkHEe62JKYDT7qmHQ" sourceAnchor="0.0,25.0" targetAnchor="448.0,0.0" target="_WwGw6dkHEe62JKYDT7qmHQ" source="_askmcNkHEe62JKYDT7qmHQ">
     <modelElement href="WorkLoad.uml#_FUvtQ9kHEe62JKYDT7qmHQ"/>
     <visualProperties xmi:id="_asqGBNkHEe62JKYDT7qmHQ" position="393.0,581.0"/>
-    <bendpoints xmi:id="_d5OIoNkHEe62JKYDT7qmHQ" sourceX="-426" targetY="-508"/>
+    <bendpoints xmi:id="_fbk_IQnOEe-OhIVoF_QKXw" sourceX="-426" targetY="-508"/>
     <nameVisual xmi:id="_WwFiwdkHEe62JKYDT7qmHQ" text="">
       <visualProperties xmi:id="_bH9h8NkHEe62JKYDT7qmHQ" position="317.0,-7.5"/>
     </nameVisual>
@@ -90,8 +68,8 @@
   <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_WwGw4NkHEe62JKYDT7qmHQ" sourceAnchor="766.0,519.0" targetAnchor="64.0,20.0" target="_aspe8NkHEe62JKYDT7qmHQ" source="_WwGw6dkHEe62JKYDT7qmHQ">
     <modelElement href="WorkLoad.uml#_FVU8EdkHEe62JKYDT7qmHQ"/>
     <visualProperties xmi:id="_asqGBtkHEe62JKYDT7qmHQ" position="393.0,581.0"/>
-    <bendpoints xmi:id="_d5OIodkHEe62JKYDT7qmHQ" sourceX="2984" targetX="3335" targetY="-728"/>
-    <bendpoints xmi:id="_d5OIotkHEe62JKYDT7qmHQ" sourceX="2984" sourceY="728" targetX="3335"/>
+    <bendpoints xmi:id="_fbk_IgnOEe-OhIVoF_QKXw" sourceX="2984" targetX="3335" targetY="-728"/>
+    <bendpoints xmi:id="_fblmMAnOEe-OhIVoF_QKXw" sourceX="2984" sourceY="728" targetX="3335"/>
     <stereotypes xmi:id="_WwGw4dkHEe62JKYDT7qmHQ" name="Reference">
       <modelElement href="WorkLoad.uml#_FVU8E9kHEe62JKYDT7qmHQ"/>
     </stereotypes>
@@ -123,8 +101,8 @@
   <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:GeneralizationVisual" xmi:id="_ZRkBAdkHEe62JKYDT7qmHQ" sourceAnchor="370.0,0.0" targetAnchor="211.0,201.0" superClass="_ZRl2QtkHEe62JKYDT7qmHQ" subClass="_WwGw6dkHEe62JKYDT7qmHQ">
     <modelElement href="WorkLoad.uml#_FQ69MNkHEe62JKYDT7qmHQ"/>
     <visualProperties xmi:id="_ZRmdQdkHEe62JKYDT7qmHQ" position="393.0,581.0"/>
-    <bendpoints xmi:id="_d5OIo9kHEe62JKYDT7qmHQ" sourceY="-14" targetX="221" targetY="17"/>
-    <bendpoints xmi:id="_d5OIpNkHEe62JKYDT7qmHQ" sourceX="-221" sourceY="-14" targetY="17"/>
+    <bendpoints xmi:id="_fblmMQnOEe-OhIVoF_QKXw" sourceY="-14" targetX="221" targetY="17"/>
+    <bendpoints xmi:id="_fblmMgnOEe-OhIVoF_QKXw" sourceX="-221" sourceY="-14" targetY="17"/>
   </edges>
   <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_ZRl2MNkHEe62JKYDT7qmHQ" source="_ZRl2QtkHEe62JKYDT7qmHQ">
     <modelElement href="WorkLoad.uml#_FVU8FNkHEe62JKYDT7qmHQ"/>
@@ -169,12 +147,12 @@
   <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_ar6fINkHEe62JKYDT7qmHQ" sourceAnchor="0.0,93.0" targetAnchor="435.0,0.0" target="_WwGw6dkHEe62JKYDT7qmHQ" source="_ar9icNkHEe62JKYDT7qmHQ">
     <modelElement href="WorkLoad.uml#_FVHgtNkHEe62JKYDT7qmHQ"/>
     <visualProperties xmi:id="_aspe9NkHEe62JKYDT7qmHQ" position="393.0,581.0"/>
-    <bendpoints xmi:id="_d5M6gNkHEe62JKYDT7qmHQ" sourceX="-208" targetY="-651"/>
+    <bendpoints xmi:id="_fbjJ8AnOEe-OhIVoF_QKXw" sourceX="-208" targetY="-651"/>
     <stereotypes xmi:id="_ar7tQ9kHEe62JKYDT7qmHQ" name="Reference">
       <modelElement href="WorkLoad.uml#_FVIHwNkHEe62JKYDT7qmHQ"/>
     </stereotypes>
     <nameVisual xmi:id="_ar7tQNkHEe62JKYDT7qmHQ" text="">
-      <visualProperties xmi:id="_bHzw8NkHEe62JKYDT7qmHQ" position="109.0,-7.5"/>
+      <visualProperties xmi:id="_bHzw8NkHEe62JKYDT7qmHQ" position="106.5,-7.5"/>
     </nameVisual>
     <sourceRole xmi:id="_ar7tQdkHEe62JKYDT7qmHQ" aggregationKind="NONE" name="">
       <modelElement href="WorkLoad.uml#_FVHgtdkHEe62JKYDT7qmHQ"/>
@@ -216,7 +194,7 @@
   <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_ar-JgNkHEe62JKYDT7qmHQ" sourceAnchor="240.0,183.0" targetAnchor="766.0,506.0" target="_WwGw6dkHEe62JKYDT7qmHQ" source="_asBM2dkHEe62JKYDT7qmHQ">
     <modelElement href="WorkLoad.uml#_FVLyJNkHEe62JKYDT7qmHQ"/>
     <visualProperties xmi:id="_aspe9dkHEe62JKYDT7qmHQ" position="393.0,581.0"/>
-    <bendpoints xmi:id="_d5NhkNkHEe62JKYDT7qmHQ" sourceY="988" targetX="2932"/>
+    <bendpoints xmi:id="_fbjxAAnOEe-OhIVoF_QKXw" sourceY="962" targetX="2932"/>
     <stereotypes xmi:id="_ar-wktkHEe62JKYDT7qmHQ" name="Reference">
       <modelElement href="WorkLoad.uml#_FVMZMNkHEe62JKYDT7qmHQ"/>
     </stereotypes>
@@ -260,9 +238,9 @@
       <cardinality xmi:id="_ar_-stkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
     </targetRole>
   </edges>
-  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_asAlwNkHEe62JKYDT7qmHQ" sourceAnchor="240.0,0.0" targetAnchor="2034.0,422.0" target="_asiKOdkHEe62JKYDT7qmHQ" source="_asBM2dkHEe62JKYDT7qmHQ">
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_asAlwNkHEe62JKYDT7qmHQ" sourceAnchor="240.0,0.0" targetAnchor="2034.0,431.0" target="_asiKOdkHEe62JKYDT7qmHQ" source="_asBM2dkHEe62JKYDT7qmHQ">
     <modelElement href="WorkLoad.uml#_FVLyIdkHEe62JKYDT7qmHQ"/>
-    <bendpoints xmi:id="_d5NhkdkHEe62JKYDT7qmHQ" sourceY="-727" targetX="205"/>
+    <bendpoints xmi:id="_fbjxAQnOEe-OhIVoF_QKXw" sourceY="-753" targetX="205"/>
     <stereotypes xmi:id="_asAlwdkHEe62JKYDT7qmHQ" name="Reference">
       <modelElement href="WorkLoad.uml#_FVLyI9kHEe62JKYDT7qmHQ"/>
     </stereotypes>
@@ -277,7 +255,7 @@
     </sourceRole>
     <targetRole xmi:id="_asAlxtkHEe62JKYDT7qmHQ" aggregationKind="NONE" name="program" navigable="true">
       <modelElement href="WorkLoad.uml#_FTE5UtkHEe62JKYDT7qmHQ"/>
-      <visualProperties xmi:id="_bH0_EdkHEe62JKYDT7qmHQ" position="5.0,-46.5"/>
+      <visualProperties xmi:id="_bH0_EdkHEe62JKYDT7qmHQ" position="5.0,-46.499999999999886"/>
       <stereotypes xmi:id="_2I2BgOvjEe6clOp_Juj9Kw" name="LegacyStyledElement">
         <modelElement href="WorkLoad.uml#_FTE5U9kHEe62JKYDT7qmHQ"/>
       </stereotypes>
@@ -331,12 +309,12 @@
   <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_asBz4NkHEe62JKYDT7qmHQ" sourceAnchor="0.0,231.0" targetAnchor="461.0,0.0" target="_WwGw6dkHEe62JKYDT7qmHQ" source="_asHTgtkHEe62JKYDT7qmHQ">
     <modelElement href="WorkLoad.uml#_FVOOYdkHEe62JKYDT7qmHQ"/>
     <visualProperties xmi:id="_aspe9tkHEe62JKYDT7qmHQ" position="393.0,581.0"/>
-    <bendpoints xmi:id="_d5NhktkHEe62JKYDT7qmHQ" sourceX="-325" targetY="-66"/>
+    <bendpoints xmi:id="_fbjxAgnOEe-OhIVoF_QKXw" sourceX="-325" targetY="-66"/>
     <stereotypes xmi:id="_asCa89kHEe62JKYDT7qmHQ" name="Reference">
       <modelElement href="WorkLoad.uml#_FVOOY9kHEe62JKYDT7qmHQ"/>
     </stereotypes>
     <nameVisual xmi:id="_asCa8NkHEe62JKYDT7qmHQ" text="">
-      <visualProperties xmi:id="_bH1mIdkHEe62JKYDT7qmHQ" position="106.5,-7.500000000000227"/>
+      <visualProperties xmi:id="_bH1mIdkHEe62JKYDT7qmHQ" position="106.5,-7.5"/>
     </nameVisual>
     <sourceRole xmi:id="_asCa8dkHEe62JKYDT7qmHQ" aggregationKind="NONE" name="">
       <modelElement href="WorkLoad.uml#_FVOOYtkHEe62JKYDT7qmHQ"/>
@@ -381,7 +359,7 @@
       <modelElement href="WorkLoad.uml#_FVPcgNkHEe62JKYDT7qmHQ"/>
     </stereotypes>
     <nameVisual xmi:id="_asEQKdkHEe62JKYDT7qmHQ" text="">
-      <visualProperties xmi:id="_bH2NMdkHEe62JKYDT7qmHQ" position="-21.0,-8.5"/>
+      <visualProperties xmi:id="_bH2NMdkHEe62JKYDT7qmHQ" position="-23.5,-8.5"/>
     </nameVisual>
     <sourceRole xmi:id="_asEQKtkHEe62JKYDT7qmHQ" aggregationKind="NONE" name="">
       <modelElement href="WorkLoad.uml#_FVO1ddkHEe62JKYDT7qmHQ"/>
@@ -510,15 +488,15 @@
       <cardinality xmi:id="_asHTgdkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
     </targetRole>
   </edges>
-  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_asH6gNkHEe62JKYDT7qmHQ" sourceAnchor="301.0,409.0" targetAnchor="766.0,493.0" target="_WwGw6dkHEe62JKYDT7qmHQ" source="_asOoOdkHEe62JKYDT7qmHQ">
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_asH6gNkHEe62JKYDT7qmHQ" sourceAnchor="301.0,425.0" targetAnchor="766.0,493.0" target="_WwGw6dkHEe62JKYDT7qmHQ" source="_asOoOdkHEe62JKYDT7qmHQ">
     <modelElement href="WorkLoad.uml#_FVTG4dkHEe62JKYDT7qmHQ"/>
     <visualProperties xmi:id="_aspe99kHEe62JKYDT7qmHQ" position="393.0,581.0"/>
-    <bendpoints xmi:id="_d5Nhk9kHEe62JKYDT7qmHQ" sourceY="862" targetX="1710"/>
+    <bendpoints xmi:id="_fbkYEAnOEe-OhIVoF_QKXw" sourceY="828" targetX="1710"/>
     <stereotypes xmi:id="_asJIpdkHEe62JKYDT7qmHQ" name="Reference">
       <modelElement href="WorkLoad.uml#_FVTG49kHEe62JKYDT7qmHQ"/>
     </stereotypes>
     <nameVisual xmi:id="_asJIotkHEe62JKYDT7qmHQ" text="">
-      <visualProperties xmi:id="_bH20QNkHEe62JKYDT7qmHQ" position="-23.5,-774.5"/>
+      <visualProperties xmi:id="_bH20QNkHEe62JKYDT7qmHQ" position="-21.0,-735.5"/>
     </nameVisual>
     <sourceRole xmi:id="_asJIo9kHEe62JKYDT7qmHQ" aggregationKind="NONE" name="">
       <modelElement href="WorkLoad.uml#_FVTG4tkHEe62JKYDT7qmHQ"/>
@@ -536,7 +514,7 @@
       <cardinality xmi:id="_asK91tkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
     </targetRole>
   </edges>
-  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_asIhkNkHEe62JKYDT7qmHQ" sourceAnchor="602.0,205.0" targetAnchor="0.0,92.0" target="_asBM2dkHEe62JKYDT7qmHQ" source="_asOoOdkHEe62JKYDT7qmHQ">
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_asIhkNkHEe62JKYDT7qmHQ" sourceAnchor="602.0,213.0" targetAnchor="0.0,92.0" target="_asBM2dkHEe62JKYDT7qmHQ" source="_asOoOdkHEe62JKYDT7qmHQ">
     <modelElement href="WorkLoad.uml#_FVTt89kHEe62JKYDT7qmHQ"/>
     <stereotypes xmi:id="_asJIqdkHEe62JKYDT7qmHQ" name="Reference">
       <modelElement href="WorkLoad.uml#_FVUVANkHEe62JKYDT7qmHQ"/>
@@ -560,11 +538,10 @@
       <cardinality xmi:id="_asLk4NkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
     </targetRole>
   </edges>
-  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_asIhktkHEe62JKYDT7qmHQ" targetItem="_asOoOdkHEe62JKYDT7qmHQ" sourceItem="_asIhkdkHEe62JKYDT7qmHQ"/>
   <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:GeneralizationVisual" xmi:id="_asJIoNkHEe62JKYDT7qmHQ" dashed="true" subClass="_asOoOdkHEe62JKYDT7qmHQ">
     <modelElement href="WorkLoad.uml#_FQzocNkHEe62JKYDT7qmHQ"/>
   </edges>
-  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_asJIodkHEe62JKYDT7qmHQ" sourceAnchor="301.0,0.0" targetAnchor="1017.0,844.0" target="_asiKOdkHEe62JKYDT7qmHQ" source="_asOoOdkHEe62JKYDT7qmHQ">
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_asJIodkHEe62JKYDT7qmHQ" sourceAnchor="301.0,0.0" targetAnchor="1017.0,862.0" target="_asiKOdkHEe62JKYDT7qmHQ" source="_asOoOdkHEe62JKYDT7qmHQ">
     <modelElement href="WorkLoad.uml#_FVSf1NkHEe62JKYDT7qmHQ"/>
     <stereotypes xmi:id="_asK909kHEe62JKYDT7qmHQ" name="Reference">
       <modelElement href="WorkLoad.uml#_FVTG4NkHEe62JKYDT7qmHQ"/>
@@ -632,7 +609,7 @@
   <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_asPPQNkHEe62JKYDT7qmHQ" sourceAnchor="0.0,125.0" targetAnchor="409.0,0.0" target="_WwGw6dkHEe62JKYDT7qmHQ" source="_asRrgNkHEe62JKYDT7qmHQ">
     <modelElement href="WorkLoad.uml#_FVVjJNkHEe62JKYDT7qmHQ"/>
     <visualProperties xmi:id="_asqGANkHEe62JKYDT7qmHQ" position="393.0,581.0"/>
-    <bendpoints xmi:id="_d5NhlNkHEe62JKYDT7qmHQ" sourceX="-212" targetY="-1197"/>
+    <bendpoints xmi:id="_fbkYEQnOEe-OhIVoF_QKXw" sourceX="-212" targetY="-1197"/>
     <stereotypes xmi:id="_asP2VdkHEe62JKYDT7qmHQ" name="Reference">
       <modelElement href="WorkLoad.uml#_FVWKMNkHEe62JKYDT7qmHQ"/>
     </stereotypes>
@@ -676,15 +653,15 @@
       <cardinality xmi:id="_asVV69kHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
     </targetRole>
   </edges>
-  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_asSSkdkHEe62JKYDT7qmHQ" sourceAnchor="0.0,143.0" targetAnchor="422.0,0.0" target="_WwGw6dkHEe62JKYDT7qmHQ" source="_asYZMNkHEe62JKYDT7qmHQ">
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_asSSkdkHEe62JKYDT7qmHQ" sourceAnchor="0.0,135.0" targetAnchor="422.0,0.0" target="_WwGw6dkHEe62JKYDT7qmHQ" source="_asYZMNkHEe62JKYDT7qmHQ">
     <modelElement href="WorkLoad.uml#_FVXYVNkHEe62JKYDT7qmHQ"/>
     <visualProperties xmi:id="_asqGAdkHEe62JKYDT7qmHQ" position="393.0,581.0"/>
-    <bendpoints xmi:id="_d5NhldkHEe62JKYDT7qmHQ" sourceX="-218" targetY="-911"/>
+    <bendpoints xmi:id="_fbkYEgnOEe-OhIVoF_QKXw" sourceX="-218" targetY="-911"/>
     <stereotypes xmi:id="_asTgtNkHEe62JKYDT7qmHQ" name="Reference">
       <modelElement href="WorkLoad.uml#_FVX_YNkHEe62JKYDT7qmHQ"/>
     </stereotypes>
     <nameVisual xmi:id="_asTgsdkHEe62JKYDT7qmHQ" text="">
-      <visualProperties xmi:id="_bH53kNkHEe62JKYDT7qmHQ" position="109.0,-7.499999999999886"/>
+      <visualProperties xmi:id="_bH53kNkHEe62JKYDT7qmHQ" position="106.5,-7.5"/>
     </nameVisual>
     <sourceRole xmi:id="_asTgstkHEe62JKYDT7qmHQ" aggregationKind="NONE" name="">
       <modelElement href="WorkLoad.uml#_FVXYVdkHEe62JKYDT7qmHQ"/>
@@ -702,7 +679,6 @@
       <cardinality xmi:id="_asVV8NkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
     </targetRole>
   </edges>
-  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_asS5odkHEe62JKYDT7qmHQ" targetItem="_asYZMNkHEe62JKYDT7qmHQ" sourceItem="_asS5oNkHEe62JKYDT7qmHQ"/>
   <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_asS5otkHEe62JKYDT7qmHQ" source="_asYZMNkHEe62JKYDT7qmHQ">
     <modelElement href="WorkLoad.uml#_FVWKMdkHEe62JKYDT7qmHQ"/>
     <stereotypes xmi:id="_asVV4NkHEe62JKYDT7qmHQ" name="Reference">
@@ -763,11 +739,6 @@
       <cardinality xmi:id="_asWkB9kHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
     </targetRole>
   </edges>
-  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_asTgttkHEe62JKYDT7qmHQ" targetItem="_asYZdtkHEe62JKYDT7qmHQ" sourceItem="_asTgtdkHEe62JKYDT7qmHQ"/>
-  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_asTguNkHEe62JKYDT7qmHQ" targetItem="_asYZftkHEe62JKYDT7qmHQ" sourceItem="_asTgt9kHEe62JKYDT7qmHQ"/>
-  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_asUHwdkHEe62JKYDT7qmHQ" targetItem="_asYZjdkHEe62JKYDT7qmHQ" sourceItem="_asUHwNkHEe62JKYDT7qmHQ"/>
-  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_asUHw9kHEe62JKYDT7qmHQ" targetItem="_asYZnNkHEe62JKYDT7qmHQ" sourceItem="_asUHwtkHEe62JKYDT7qmHQ"/>
-  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_asUHxdkHEe62JKYDT7qmHQ" targetItem="_asYZotkHEe62JKYDT7qmHQ" sourceItem="_asUHxNkHEe62JKYDT7qmHQ"/>
   <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_asXyINkHEe62JKYDT7qmHQ" source="_asYZMNkHEe62JKYDT7qmHQ">
     <modelElement href="WorkLoad.uml#_FVWxQdkHEe62JKYDT7qmHQ"/>
     <stereotypes xmi:id="_asXyIdkHEe62JKYDT7qmHQ" name="Reference">
@@ -808,15 +779,15 @@
       <cardinality xmi:id="_asXyMdkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
     </targetRole>
   </edges>
-  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_asZAQNkHEe62JKYDT7qmHQ" sourceAnchor="0.0,422.0" targetAnchor="396.0,0.0" target="_WwGw6dkHEe62JKYDT7qmHQ" source="_asiKOdkHEe62JKYDT7qmHQ">
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_asZAQNkHEe62JKYDT7qmHQ" sourceAnchor="0.0,431.0" targetAnchor="396.0,0.0" target="_WwGw6dkHEe62JKYDT7qmHQ" source="_asiKOdkHEe62JKYDT7qmHQ">
     <modelElement href="WorkLoad.uml#_FVZNhNkHEe62JKYDT7qmHQ"/>
     <visualProperties xmi:id="_asqGAtkHEe62JKYDT7qmHQ" position="393.0,581.0"/>
-    <bendpoints xmi:id="_d5NhltkHEe62JKYDT7qmHQ" sourceX="-1063" targetY="-1392"/>
+    <bendpoints xmi:id="_fbk_IAnOEe-OhIVoF_QKXw" sourceX="-1063" targetY="-1392"/>
     <stereotypes xmi:id="_asaOY9kHEe62JKYDT7qmHQ" name="Reference">
       <modelElement href="WorkLoad.uml#_FVZ0kNkHEe62JKYDT7qmHQ"/>
     </stereotypes>
     <nameVisual xmi:id="_asaOYNkHEe62JKYDT7qmHQ" text="">
-      <visualProperties xmi:id="_bH7FsdkHEe62JKYDT7qmHQ" position="213.0,-7.499999999999886"/>
+      <visualProperties xmi:id="_bH7FsdkHEe62JKYDT7qmHQ" position="210.5,-7.499999999999886"/>
     </nameVisual>
     <sourceRole xmi:id="_asaOYdkHEe62JKYDT7qmHQ" aggregationKind="NONE" name="">
       <modelElement href="WorkLoad.uml#_FVZNhdkHEe62JKYDT7qmHQ"/>
@@ -1132,6 +1103,9 @@
     </sourceRole>
     <targetRole xmi:id="_2J9b0uvjEe6clOp_Juj9Kw" aggregationKind="NONE" name="fm" navigable="true">
       <modelElement href="WorkLoad.uml#_FTQfgdkHEe62JKYDT7qmHQ"/>
+      <stereotypes xmi:id="_6x7T8AnIEe-qP_urwk4Ayw" name="LegacyStyledElement">
+        <modelElement href="WorkLoad.uml#_FTQfgtkHEe62JKYDT7qmHQ"/>
+      </stereotypes>
       <visibility xmi:id="_2J-p8-vjEe6clOp_Juj9Kw" label="-"/>
       <cardinality xmi:id="_2J-p8uvjEe6clOp_Juj9Kw" label="1" max="1" min="1"/>
     </targetRole>
@@ -1152,72 +1126,35 @@
   <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_7Ia54OvjEe6clOp_Juj9Kw" targetItem="_asixT9kHEe62JKYDT7qmHQ" sourceItem="_7IYdoOvjEe6clOp_Juj9Kw"/>
   <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_7JTDoOvjEe6clOp_Juj9Kw" targetItem="_asixodkHEe62JKYDT7qmHQ" sourceItem="_7JQnYOvjEe6clOp_Juj9Kw"/>
   <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_7LcYsOvjEe6clOp_Juj9Kw" targetItem="_asix7dkHEe62JKYDT7qmHQ" sourceItem="_7LVD8OvjEe6clOp_Juj9Kw"/>
-  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_WumVANkHEe62JKYDT7qmHQ" sourceConnectionVisual="_Wvyn0NkHEe62JKYDT7qmHQ" text="Build the nodes and flows for the workload described in the workload description file, whose name&#xA;is passed into the Constructor via the parameter inputFileName. Good default values for the&#xA;constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second constructor is used.&#xA;&#xA;@author sgoddard&#xA;@version 1.4&#xA; *" item="_WwGw6dkHEe62JKYDT7qmHQ">
-    <modelElement href="WorkLoad.uml#_FUvtQNkHEe62JKYDT7qmHQ"/>
-  </nodes>
-  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_Wvz18NkHEe62JKYDT7qmHQ" sourceConnectionVisual="_Wvz18dkHEe62JKYDT7qmHQ" text="@return the e2e" item="_WwGxLNkHEe62JKYDT7qmHQ">
-    <modelElement href="WorkLoad.uml#_FUwUU9kHEe62JKYDT7qmHQ"/>
-  </nodes>
-  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_Wvz18tkHEe62JKYDT7qmHQ" sourceConnectionVisual="_Wv0dANkHEe62JKYDT7qmHQ" text="@return the intForFlowNames" item="_WwGxMdkHEe62JKYDT7qmHQ">
-    <modelElement href="WorkLoad.uml#_FUwUVNkHEe62JKYDT7qmHQ"/>
-  </nodes>
-  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_Wv0dAdkHEe62JKYDT7qmHQ" sourceConnectionVisual="_Wv0dAtkHEe62JKYDT7qmHQ" text="@return the name" item="_WwGxNtkHEe62JKYDT7qmHQ">
-    <modelElement href="WorkLoad.uml#_FUwUVdkHEe62JKYDT7qmHQ"/>
-  </nodes>
-  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_Wv0dA9kHEe62JKYDT7qmHQ" sourceConnectionVisual="_Wv1EENkHEe62JKYDT7qmHQ" text="@return the maximum phase of all flows" item="_WwGxO9kHEe62JKYDT7qmHQ">
-    <modelElement href="WorkLoad.uml#_FUwUV9kHEe62JKYDT7qmHQ"/>
-  </nodes>
-  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_Wv1EEdkHEe62JKYDT7qmHQ" sourceConnectionVisual="_Wv2SMNkHEe62JKYDT7qmHQ" text="@return the minimum period of all flows" item="_WwGxQNkHEe62JKYDT7qmHQ">
-    <modelElement href="WorkLoad.uml#_FUwUWNkHEe62JKYDT7qmHQ"/>
-  </nodes>
-  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_Wv25QNkHEe62JKYDT7qmHQ" sourceConnectionVisual="_Wv25QdkHEe62JKYDT7qmHQ" text="@param intForFlowNames the intForFlowNames to set" item="_WwGxRdkHEe62JKYDT7qmHQ">
-    <modelElement href="WorkLoad.uml#_FUwUWtkHEe62JKYDT7qmHQ"/>
-  </nodes>
-  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_Wv25QtkHEe62JKYDT7qmHQ" sourceConnectionVisual="_Wv3gUNkHEe62JKYDT7qmHQ" text="@param name the name to set" item="_WwGxS9kHEe62JKYDT7qmHQ">
-    <modelElement href="WorkLoad.uml#_FUwUW9kHEe62JKYDT7qmHQ"/>
-  </nodes>
-  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_Wv3gUdkHEe62JKYDT7qmHQ" sourceConnectionVisual="_Wv3gUtkHEe62JKYDT7qmHQ" text="@param name the node whose channel is to be set&#xA;   * @param channel the channel to set" item="_WwGxUdkHEe62JKYDT7qmHQ">
-    <modelElement href="WorkLoad.uml#_FUwUXNkHEe62JKYDT7qmHQ"/>
-  </nodes>
-  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_Wv4HYNkHEe62JKYDT7qmHQ" sourceConnectionVisual="_Wv4HYdkHEe62JKYDT7qmHQ" text="@return the node channel" item="_WwGxWtkHEe62JKYDT7qmHQ">
-    <modelElement href="WorkLoad.uml#_FUwUXdkHEe62JKYDT7qmHQ"/>
-  </nodes>
-  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_Wv4ucNkHEe62JKYDT7qmHQ" sourceConnectionVisual="_Wv5VgNkHEe62JKYDT7qmHQ" text="Retrieves the priority of a specified node within a given flow.&#xA;   *&#xA;   * @param flowName The name of the flow in which the node's priority is to be determined.&#xA;   * @param nodeName The name of the node for which the priority is sought within the specified flow.&#xA;   * @return The priority of the specified node in the given flow, or zero if the node is not found." item="_WwGxe9kHEe62JKYDT7qmHQ">
-    <modelElement href="WorkLoad.uml#_FUwUXtkHEe62JKYDT7qmHQ"/>
-  </nodes>
-  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_Wv5VgdkHEe62JKYDT7qmHQ" sourceConnectionVisual="_Wv5VgtkHEe62JKYDT7qmHQ" text="Sets the priority of a specified flow.&#xA;   *&#xA;   * @param flowName The name of the flow for which the priority is to be set.&#xA;   * @param priority The new priority value to be assigned to the specified flow." item="_WwGxhtkHEe62JKYDT7qmHQ">
-    <modelElement href="WorkLoad.uml#_FUw7YNkHEe62JKYDT7qmHQ"/>
-  </nodes>
-  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_Wv6joNkHEe62JKYDT7qmHQ" sourceConnectionVisual="_Wv6jodkHEe62JKYDT7qmHQ" text="Retrieves the priority of a specified flow.&#xA;   *&#xA;   * @param flowName The name of the flow for which the priority is to be retrieved.&#xA;   * @return The priority of the specified flow, or null if the flow is not found." item="_WwGxstkHEe62JKYDT7qmHQ">
-    <modelElement href="WorkLoad.uml#_FUw7YdkHEe62JKYDT7qmHQ"/>
-  </nodes>
-  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_Wv7KsNkHEe62JKYDT7qmHQ" sourceConnectionVisual="_Wv7KsdkHEe62JKYDT7qmHQ" text="Retrieves the deadline of a specified flow.&#xA;   *&#xA;   * @param flowName The name of the flow for which the deadline is to be retrieved.&#xA;   * @return The deadline of the specified flow, or null if the flow is not found." item="_WwGxwtkHEe62JKYDT7qmHQ">
-    <modelElement href="WorkLoad.uml#_FUw7YtkHEe62JKYDT7qmHQ"/>
-  </nodes>
-  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_Wv7xwNkHEe62JKYDT7qmHQ" sourceConnectionVisual="_Wv8Y0NkHEe62JKYDT7qmHQ" text="Sets the flows in priority order by first sorting by index, then sorting by primary key. &#xA;   * Creates an array list with the names in requested order." item="_WwGx2tkHEe62JKYDT7qmHQ">
-    <modelElement href="WorkLoad.uml#_FUw7Y9kHEe62JKYDT7qmHQ"/>
-  </nodes>
-  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_Wv8_4NkHEe62JKYDT7qmHQ" sourceConnectionVisual="_Wv8_4dkHEe62JKYDT7qmHQ" text="sorts the flows in deadline monotonic order.&#xA;   * creates an array list of the names in that order." item="_WwGx3dkHEe62JKYDT7qmHQ">
-    <modelElement href="WorkLoad.uml#_FUw7ZNkHEe62JKYDT7qmHQ"/>
-  </nodes>
-  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_Wv9m8NkHEe62JKYDT7qmHQ" sourceConnectionVisual="_Wv9m8dkHEe62JKYDT7qmHQ" text="sorts the flows in rate monotonic order.&#xA;   * creates an array list of the names in that order." item="_WwGx4NkHEe62JKYDT7qmHQ">
-    <modelElement href="WorkLoad.uml#_FUw7ZdkHEe62JKYDT7qmHQ"/>
-  </nodes>
-  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_Wv-1ENkHEe62JKYDT7qmHQ" sourceConnectionVisual="_Wv-1EdkHEe62JKYDT7qmHQ" text="gets the nodes in the flow in the given order&#xA;   *&#xA;   * @param flowName The name of the flow to get nodes&#xA;   * @return An array of strings containing the names of the nodes" item="_WwGyKtkHEe62JKYDT7qmHQ">
-    <modelElement href="WorkLoad.uml#_FUw7ZtkHEe62JKYDT7qmHQ"/>
-  </nodes>
-  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_Wv_cINkHEe62JKYDT7qmHQ" sourceConnectionVisual="_WwADMNkHEe62JKYDT7qmHQ" text="Constructs a WorkLoad instance&#xA;   *&#xA;   * @param m minimum packet reception rate.&#xA;   * @param e2e end to end reliability&#xA;   * @param inputFileName name of input file" item="_WwGyZtkHEe62JKYDT7qmHQ">
-    <modelElement href="WorkLoad.uml#_FUwUUdkHEe62JKYDT7qmHQ"/>
-  </nodes>
-  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_WwADMdkHEe62JKYDT7qmHQ" sourceConnectionVisual="_WwAqQNkHEe62JKYDT7qmHQ" text="Constructs a WorkLoad instance&#xA;   *&#xA;   * @param m minimum packet reception rate.&#xA;   * @param e2e end to end reliability&#xA;   * @param inputFileName name of input file&#xA;   * @param numFaults number of tolerable faults" item="_WwGyddkHEe62JKYDT7qmHQ">
-    <modelElement href="WorkLoad.uml#_FUwUUtkHEe62JKYDT7qmHQ"/>
-  </nodes>
-  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_WwAqQdkHEe62JKYDT7qmHQ" sourceConnectionVisual="_WwAqQtkHEe62JKYDT7qmHQ" text="@param minPacketReceptionRate the minPacketReceptionRate to set" item="_WwGyh9kHEe62JKYDT7qmHQ">
-    <modelElement href="WorkLoad.uml#_FUwUVtkHEe62JKYDT7qmHQ"/>
-  </nodes>
-  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_WwBRUNkHEe62JKYDT7qmHQ" sourceConnectionVisual="_WwBRUdkHEe62JKYDT7qmHQ" text="@param e2e the e2e to set" item="_WwGyjdkHEe62JKYDT7qmHQ">
-    <modelElement href="WorkLoad.uml#_FUwUWdkHEe62JKYDT7qmHQ"/>
-  </nodes>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_d_KrgAnOEe-OhIVoF_QKXw" targetItem="_asOoOdkHEe62JKYDT7qmHQ" sourceItem="_d-dg4AnOEe-OhIVoF_QKXw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_eDmfkAnOEe-OhIVoF_QKXw" targetItem="_WwGw6dkHEe62JKYDT7qmHQ" sourceItem="_eDl4gAnOEe-OhIVoF_QKXw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_eGwhQAnOEe-OhIVoF_QKXw" targetItem="_WwGxLNkHEe62JKYDT7qmHQ" sourceItem="_eGv6MAnOEe-OhIVoF_QKXw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_eHJi0QnOEe-OhIVoF_QKXw" targetItem="_WwGxMdkHEe62JKYDT7qmHQ" sourceItem="_eHJi0AnOEe-OhIVoF_QKXw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_eHzqIAnOEe-OhIVoF_QKXw" targetItem="_WwGxNtkHEe62JKYDT7qmHQ" sourceItem="_eHzDEAnOEe-OhIVoF_QKXw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_eIveQAnOEe-OhIVoF_QKXw" targetItem="_WwGxO9kHEe62JKYDT7qmHQ" sourceItem="_eIdxcAnOEe-OhIVoF_QKXw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_eJVUIAnOEe-OhIVoF_QKXw" targetItem="_WwGxQNkHEe62JKYDT7qmHQ" sourceItem="_eJUtEAnOEe-OhIVoF_QKXw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_eKB3sAnOEe-OhIVoF_QKXw" targetItem="_WwGxRdkHEe62JKYDT7qmHQ" sourceItem="_eKBQoAnOEe-OhIVoF_QKXw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_eK9EwAnOEe-OhIVoF_QKXw" targetItem="_WwGxS9kHEe62JKYDT7qmHQ" sourceItem="_eK8dsAnOEe-OhIVoF_QKXw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_eMOQEAnOEe-OhIVoF_QKXw" targetItem="_WwGxUdkHEe62JKYDT7qmHQ" sourceItem="_eL9xYAnOEe-OhIVoF_QKXw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_eNMgcAnOEe-OhIVoF_QKXw" targetItem="_WwGxWtkHEe62JKYDT7qmHQ" sourceItem="_eNL5YAnOEe-OhIVoF_QKXw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_ePC6kAnOEe-OhIVoF_QKXw" targetItem="_WwGxe9kHEe62JKYDT7qmHQ" sourceItem="_eOx00AnOEe-OhIVoF_QKXw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_eQd24AnOEe-OhIVoF_QKXw" targetItem="_WwGxhtkHEe62JKYDT7qmHQ" sourceItem="_eQFcYAnOEe-OhIVoF_QKXw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_eRLBgAnOEe-OhIVoF_QKXw" targetItem="_WwGxstkHEe62JKYDT7qmHQ" sourceItem="_eRKacAnOEe-OhIVoF_QKXw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_eSIq0AnOEe-OhIVoF_QKXw" targetItem="_WwGxwtkHEe62JKYDT7qmHQ" sourceItem="_eSIDwAnOEe-OhIVoF_QKXw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_eTBboQnOEe-OhIVoF_QKXw" targetItem="_WwGx2tkHEe62JKYDT7qmHQ" sourceItem="_eTBboAnOEe-OhIVoF_QKXw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_eTadMAnOEe-OhIVoF_QKXw" targetItem="_WwGx3dkHEe62JKYDT7qmHQ" sourceItem="_eTZ2IAnOEe-OhIVoF_QKXw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_eUTOAAnOEe-OhIVoF_QKXw" targetItem="_WwGx4NkHEe62JKYDT7qmHQ" sourceItem="_eUSm8AnOEe-OhIVoF_QKXw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_eVAYoAnOEe-OhIVoF_QKXw" targetItem="_WwGyKtkHEe62JKYDT7qmHQ" sourceItem="_eU_xkAnOEe-OhIVoF_QKXw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_eW52EAnOEe-OhIVoF_QKXw" targetItem="_WwGyZtkHEe62JKYDT7qmHQ" sourceItem="_eWlF8AnOEe-OhIVoF_QKXw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_eZJRwAnOEe-OhIVoF_QKXw" targetItem="_WwGyddkHEe62JKYDT7qmHQ" sourceItem="_eY1IsAnOEe-OhIVoF_QKXw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_eaNBsAnOEe-OhIVoF_QKXw" targetItem="_WwGyh9kHEe62JKYDT7qmHQ" sourceItem="_eaMaoAnOEe-OhIVoF_QKXw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_ebVDEAnOEe-OhIVoF_QKXw" targetItem="_WwGyjdkHEe62JKYDT7qmHQ" sourceItem="_ebUcAAnOEe-OhIVoF_QKXw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_ecvYUAnOEe-OhIVoF_QKXw" targetItem="_asYZMNkHEe62JKYDT7qmHQ" sourceItem="_ecuxQAnOEe-OhIVoF_QKXw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_ed518QnOEe-OhIVoF_QKXw" targetItem="_asYZdtkHEe62JKYDT7qmHQ" sourceItem="_ed518AnOEe-OhIVoF_QKXw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_efrXkAnOEe-OhIVoF_QKXw" targetItem="_asYZftkHEe62JKYDT7qmHQ" sourceItem="_efWncAnOEe-OhIVoF_QKXw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_ehANQAnOEe-OhIVoF_QKXw" targetItem="_asYZjdkHEe62JKYDT7qmHQ" sourceItem="_egpA4AnOEe-OhIVoF_QKXw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_ehsJwAnOEe-OhIVoF_QKXw" targetItem="_asYZnNkHEe62JKYDT7qmHQ" sourceItem="_ehbEAAnOEe-OhIVoF_QKXw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_eidl0QnOEe-OhIVoF_QKXw" targetItem="_asYZotkHEe62JKYDT7qmHQ" sourceItem="_eidl0AnOEe-OhIVoF_QKXw"/>
   <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_ZRiL0NkHEe62JKYDT7qmHQ" sourceConnectionVisual="_ZRiL0dkHEe62JKYDT7qmHQ" text="@author sgoddard&#xA; *" item="_ZRjZ8NkHEe62JKYDT7qmHQ">
     <modelElement href="WorkLoad.uml#_FUufJNkHEe62JKYDT7qmHQ"/>
   </nodes>
@@ -1226,7 +1163,7 @@
   </nodes>
   <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:InterfaceVisual" xmi:id="_ZRjZ8NkHEe62JKYDT7qmHQ" comments="_ZRiL0NkHEe62JKYDT7qmHQ" targetConnectionVisual="_ZRiL0dkHEe62JKYDT7qmHQ" name="ReliabilityParameters" subclassedBy="_ZRiL0tkHEe62JKYDT7qmHQ _7EpNIOvjEe6clOp_Juj9Kw">
     <modelElement href="WorkLoad.uml#_FFTjEtkHEe62JKYDT7qmHQ"/>
-    <visualProperties xmi:id="_ZRjZ8dkHEe62JKYDT7qmHQ" position="641.0,347.0" size="-1.0,-1.0"/>
+    <visualProperties xmi:id="_ZRjZ8dkHEe62JKYDT7qmHQ" position="641.0,356.0" size="-1.0,-1.0"/>
     <visibility xmi:id="_ZRjZ8tkHEe62JKYDT7qmHQ" label="~"/>
     <attributes xmi:id="_ZRjZ89kHEe62JKYDT7qmHQ" name="minPacketReceptionRate">
       <modelElement href="WorkLoad.uml#_FFUKINkHEe62JKYDT7qmHQ"/>
@@ -1247,7 +1184,7 @@
   </nodes>
   <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_ZRl2QtkHEe62JKYDT7qmHQ" comments="_ZRjZ-9kHEe62JKYDT7qmHQ" targetConnectionVisual="_ZRkBANkHEe62JKYDT7qmHQ" name="WorkLoadDescription" associationsOut="_ZRl2MNkHEe62JKYDT7qmHQ _ZRl2OdkHEe62JKYDT7qmHQ" generalizations="_2JL_wOvjEe6clOp_Juj9Kw" subclassedBy="_ZRkBAdkHEe62JKYDT7qmHQ">
     <modelElement href="WorkLoad.uml#_FGWr8NkHEe62JKYDT7qmHQ"/>
-    <visualProperties xmi:id="_ZRl2Q9kHEe62JKYDT7qmHQ" position="309.0,1612.0" size="-1.0,-1.0"/>
+    <visualProperties xmi:id="_ZRl2Q9kHEe62JKYDT7qmHQ" position="309.0,1621.0" size="-1.0,-1.0"/>
     <visibility xmi:id="_ZRl2RNkHEe62JKYDT7qmHQ" label="+"/>
     <attributes xmi:id="_ZRl2RdkHEe62JKYDT7qmHQ" defaultValue="&quot;&quot;" name="EMPTY" staticAttribute="true">
       <modelElement href="WorkLoad.uml#_FTdT0NkHEe62JKYDT7qmHQ"/>
@@ -1270,6 +1207,12 @@
       <stereotypes xmi:id="_2KFXoOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2KF-sOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2K2zsOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zLRIAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zL4MAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60PBEAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_daUSAAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_daVgIAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbnSgAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_ZRl2T9kHEe62JKYDT7qmHQ" label="-"/>
       <cardinality xmi:id="_ZRl2UNkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_ZRl2UdkHEe62JKYDT7qmHQ" name="Description">
@@ -1292,6 +1235,12 @@
       <stereotypes xmi:id="_2KGlwOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2KHM0OvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2K3awOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zNGUAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zOUcAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60QPMAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_daWuQAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_daX8YAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbn5kAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_ZRl2WdkHEe62JKYDT7qmHQ" label="-"/>
       <cardinality xmi:id="_ZRl2WtkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_ZRl2W9kHEe62JKYDT7qmHQ" name="FileManager">
@@ -1413,32 +1362,11 @@
   <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_asDpEtkHEe62JKYDT7qmHQ" sourceConnectionVisual="_asDpE9kHEe62JKYDT7qmHQ" text="*&#xA;&#x9; * @param nodesInFlow&#xA;&#x9; * @return the node in the flow with highest local connectivity." item="_asHUDNkHEe62JKYDT7qmHQ">
     <modelElement href="WorkLoad.uml#_FUt4FNkHEe62JKYDT7qmHQ"/>
   </nodes>
-  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_asIhkdkHEe62JKYDT7qmHQ" sourceConnectionVisual="_asIhktkHEe62JKYDT7qmHQ" text="@author sgoddard&#xA;@version 1.4" item="_asOoOdkHEe62JKYDT7qmHQ">
-    <modelElement href="WorkLoad.uml#_FUvGOdkHEe62JKYDT7qmHQ"/>
-  </nodes>
   <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_asML8NkHEe62JKYDT7qmHQ" sourceConnectionVisual="_asMzANkHEe62JKYDT7qmHQ" text="@author sgoddard&#xA;@version 1.4">
     <modelElement href="WorkLoad.uml#_FUvGNdkHEe62JKYDT7qmHQ"/>
   </nodes>
   <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_asP2UNkHEe62JKYDT7qmHQ" sourceConnectionVisual="_asP2UdkHEe62JKYDT7qmHQ" text="@author sgoddard&#xA; *" item="_asRrgNkHEe62JKYDT7qmHQ">
     <modelElement href="WorkLoad.uml#_FUxicdkHEe62JKYDT7qmHQ"/>
-  </nodes>
-  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_asS5oNkHEe62JKYDT7qmHQ" sourceConnectionVisual="_asS5odkHEe62JKYDT7qmHQ" text="implements the visualization aspects of the WARP system&#xA;&#xA;@author sgoddard&#xA;@version 1.5" item="_asYZMNkHEe62JKYDT7qmHQ">
-    <modelElement href="WorkLoad.uml#_FUyJidkHEe62JKYDT7qmHQ"/>
-  </nodes>
-  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_asTgtdkHEe62JKYDT7qmHQ" sourceConnectionVisual="_asTgttkHEe62JKYDT7qmHQ" text="creates a template for file names. and directory&#xA;   *&#xA;   * @param outputDirectory The directory to output files&#xA;   * @return The template string for file names" item="_asYZdtkHEe62JKYDT7qmHQ">
-    <modelElement href="WorkLoad.uml#_FUyJjtkHEe62JKYDT7qmHQ"/>
-  </nodes>
-  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_asTgt9kHEe62JKYDT7qmHQ" sourceConnectionVisual="_asTguNkHEe62JKYDT7qmHQ" text="creates a VisualizationImplementation instance for visualizations based on user&#xA;   * choice. outputs to directory&#xA;   *&#xA;   * @param warp The WARP interface to visualize&#xA;   * @param outputDirectory The directory to output files &#xA;   * @param choice The specific system choice" item="_asYZftkHEe62JKYDT7qmHQ">
-    <modelElement href="WorkLoad.uml#_FUyJitkHEe62JKYDT7qmHQ"/>
-  </nodes>
-  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_asUHwNkHEe62JKYDT7qmHQ" sourceConnectionVisual="_asUHwdkHEe62JKYDT7qmHQ" text="creates a VisualizationImplementation instance for visualizations based on user&#xA;   * choice. outputs to directory&#xA;   *&#xA;   * @param workLoad The workload to visualize&#xA;   * @param outputDirectory The directory to output files &#xA;   * @param choice The specific system choice" item="_asYZjdkHEe62JKYDT7qmHQ">
-    <modelElement href="WorkLoad.uml#_FUyJi9kHEe62JKYDT7qmHQ"/>
-  </nodes>
-  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_asUHwtkHEe62JKYDT7qmHQ" sourceConnectionVisual="_asUHw9kHEe62JKYDT7qmHQ" text="Creates a visualization based on the choice&#xA;   *&#xA;   * @param choice the SystemChoice of visualization to create." item="_asYZnNkHEe62JKYDT7qmHQ">
-    <modelElement href="WorkLoad.uml#_FUyJjNkHEe62JKYDT7qmHQ"/>
-  </nodes>
-  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_asUHxNkHEe62JKYDT7qmHQ" sourceConnectionVisual="_asUHxdkHEe62JKYDT7qmHQ" text="Creates a visualization based on the choice&#xA;   *&#xA;   * @param choice the WorkLoadChoice of visualization to create." item="_asYZotkHEe62JKYDT7qmHQ">
-    <modelElement href="WorkLoad.uml#_FUyJjdkHEe62JKYDT7qmHQ"/>
   </nodes>
   <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_asjYUNkHEe62JKYDT7qmHQ" sourceConnectionVisual="_asjYUdkHEe62JKYDT7qmHQ" text="FlowMap creates a mapping from flow name to &#xA;flow object (&lt;name, Flow>).&#xA;&#xA;@author sgoddard2&#xA; *" item="_asj_YNkHEe62JKYDT7qmHQ">
     <modelElement href="WorkLoad.uml#_FUsqANkHEe62JKYDT7qmHQ"/>
@@ -1451,13 +1379,19 @@
   </nodes>
   <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_ar9icNkHEe62JKYDT7qmHQ" comments="_ar7GMNkHEe62JKYDT7qmHQ" targetConnectionVisual="_ar7GMdkHEe62JKYDT7qmHQ" name="CommunicationGraph" associationsOut="_ar6fINkHEe62JKYDT7qmHQ _ar7GMtkHEe62JKYDT7qmHQ" generalizations="_2JQ4QOvjEe6clOp_Juj9Kw">
     <modelElement href="WorkLoad.uml#_FEJFcNkHEe62JKYDT7qmHQ"/>
-    <visualProperties xmi:id="_ar9icdkHEe62JKYDT7qmHQ" position="1014.0,1100.0" size="-1.0,-1.0"/>
+    <visualProperties xmi:id="_ar9icdkHEe62JKYDT7qmHQ" position="1014.0,1109.0" size="-1.0,-1.0"/>
     <visibility xmi:id="_ar9ictkHEe62JKYDT7qmHQ" label="+"/>
     <attributes xmi:id="_ar9ic9kHEe62JKYDT7qmHQ" name="wfm">
       <modelElement href="WorkLoad.uml#_FS2P0NkHEe62JKYDT7qmHQ"/>
       <stereotypes xmi:id="_2KJCAOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2KJpEOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2K4B0OvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zQwsAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zR-0AnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60Q2QAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_daa_sAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dacN0AnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbpHsAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_ar9iddkHEe62JKYDT7qmHQ" label="~"/>
       <cardinality xmi:id="_ar9idtkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_ar9id9kHEe62JKYDT7qmHQ" name="FileManager">
@@ -1491,6 +1425,12 @@
       <stereotypes xmi:id="_2KHz4OvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2KIa8OvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2K5P8OvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zPikAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zQJoAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60SEYAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_daYjcAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_daZxkAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbpuwAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_ar9ihNkHEe62JKYDT7qmHQ" label="~"/>
       <cardinality xmi:id="_ar9ihdkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_ar9ihtkHEe62JKYDT7qmHQ" name="WorkLoad">
@@ -1621,7 +1561,7 @@
   </nodes>
   <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_asBM2dkHEe62JKYDT7qmHQ" comments="_ar-JgdkHEe62JKYDT7qmHQ" targetConnectionVisual="_ar-JgtkHEe62JKYDT7qmHQ" name="LatencyAnalysis" associationsIn="_asIhkNkHEe62JKYDT7qmHQ" associationsOut="_ar-JgNkHEe62JKYDT7qmHQ _ar-Jg9kHEe62JKYDT7qmHQ _asAlwNkHEe62JKYDT7qmHQ _asAlydkHEe62JKYDT7qmHQ _asBM0NkHEe62JKYDT7qmHQ">
     <modelElement href="WorkLoad.uml#_FEviYNkHEe62JKYDT7qmHQ"/>
-    <visualProperties xmi:id="_asBM2tkHEe62JKYDT7qmHQ" position="3829.0,1179.0" size="-1.0,-1.0"/>
+    <visualProperties xmi:id="_asBM2tkHEe62JKYDT7qmHQ" position="3829.0,1214.0" size="-1.0,-1.0"/>
     <stereotypes xmi:id="_asBM29kHEe62JKYDT7qmHQ" name="Patch">
       <modelElement href="WorkLoad.uml#_GpzbsNkHEe62JKYDT7qmHQ"/>
     </stereotypes>
@@ -1653,6 +1593,12 @@
       <stereotypes xmi:id="_2KMFUOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2KMsYOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2K53AOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zUbEAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zVCIAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60SrcAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dafRIAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dagfQAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbq84AnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_asBM6dkHEe62JKYDT7qmHQ" label="-"/>
       <cardinality xmi:id="_asBM6tkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_asBM69kHEe62JKYDT7qmHQ" name="Description">
@@ -1664,6 +1610,12 @@
       <stereotypes xmi:id="_2KNTcOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2KN6gOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2K6eEOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zVpMAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zWQQAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60T5kAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dahtYAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_daiUcAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbrj8AnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_asBM7tkHEe62JKYDT7qmHQ" label="-"/>
       <cardinality xmi:id="_asBM79kHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_asBM8NkHEe62JKYDT7qmHQ" name="Program">
@@ -1675,6 +1627,12 @@
       <stereotypes xmi:id="_2KK3MOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2KLeQOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2K6eEevjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zSl4AnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zTM8AnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60UgoAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dadb8AnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_daeqEAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbsyEAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_asBM89kHEe62JKYDT7qmHQ" label="-"/>
       <cardinality xmi:id="_asBM9NkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_asBM9dkHEe62JKYDT7qmHQ" name="WorkLoad">
@@ -1686,6 +1644,12 @@
       <stereotypes xmi:id="_2KOhkOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2KPIoOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2K7FIOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zXeYAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zYFcAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60VHsAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dajikAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dakwsAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbtZIAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_asBM-NkHEe62JKYDT7qmHQ" label="-"/>
       <cardinality xmi:id="_asBM-dkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_asBM-tkHEe62JKYDT7qmHQ" name="ProgramSchedule">
@@ -1700,6 +1664,18 @@
       <stereotypes xmi:id="_2KQ90evjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2K7sMOvjEe6clOp_Juj9Kw" name="Generics"/>
       <stereotypes xmi:id="_2K7sMevjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zZTkAnIEe-qP_urwk4Ayw" name="Generics"/>
+      <stereotypes xmi:id="_6zZTkQnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zahsAnIEe-qP_urwk4Ayw" name="Generics"/>
+      <stereotypes xmi:id="_6zahsQnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60WV0AnIEe-qP_urwk4Ayw" name="Generics"/>
+      <stereotypes xmi:id="_60WV0QnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dal-0AnOEe-OhIVoF_QKXw" name="Generics"/>
+      <stereotypes xmi:id="_dal-0QnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dan0AAnOEe-OhIVoF_QKXw" name="Generics"/>
+      <stereotypes xmi:id="_dan0AQnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbuAMAnOEe-OhIVoF_QKXw" name="Generics"/>
+      <stereotypes xmi:id="_dbunQAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_asBM_tkHEe62JKYDT7qmHQ" label="-"/>
       <cardinality xmi:id="_asBM_9kHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_asBNANkHEe62JKYDT7qmHQ" name="HashMap">
@@ -1797,13 +1773,19 @@
   </nodes>
   <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_asHTgtkHEe62JKYDT7qmHQ" comments="_asBz4dkHEe62JKYDT7qmHQ" targetConnectionVisual="_asBz4tkHEe62JKYDT7qmHQ" name="Poset" abstractClass="true" associationsOut="_asBz4NkHEe62JKYDT7qmHQ _asCa9NkHEe62JKYDT7qmHQ _asCa9dkHEe62JKYDT7qmHQ _asCa9tkHEe62JKYDT7qmHQ _asGFUNkHEe62JKYDT7qmHQ _asGsYNkHEe62JKYDT7qmHQ _asHTcNkHEe62JKYDT7qmHQ _asHTedkHEe62JKYDT7qmHQ">
     <modelElement href="WorkLoad.uml#_FE-L4NkHEe62JKYDT7qmHQ"/>
-    <visualProperties xmi:id="_asHTg9kHEe62JKYDT7qmHQ" position="1157.0,1547.0" size="-1.0,-1.0"/>
+    <visualProperties xmi:id="_asHTg9kHEe62JKYDT7qmHQ" position="1157.0,1556.0" size="-1.0,-1.0"/>
     <visibility xmi:id="_asHThNkHEe62JKYDT7qmHQ" label="+"/>
     <attributes xmi:id="_asHThdkHEe62JKYDT7qmHQ" name="activations">
       <modelElement href="WorkLoad.uml#_FTJKwNkHEe62JKYDT7qmHQ"/>
       <stereotypes xmi:id="_2KXrgOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2KYSkOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2K8TQOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zjroAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zkSsAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60Xj8AnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dazaMAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_da0oUAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbv1YAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_asHTh9kHEe62JKYDT7qmHQ" label="-"/>
       <cardinality xmi:id="_asHTiNkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_asHTidkHEe62JKYDT7qmHQ" name="Activations">
@@ -1815,6 +1797,12 @@
       <stereotypes xmi:id="_2KRk4OvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2KSL8OvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2K86UOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zbv0AnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zcW4AnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60YLAAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dappMAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_daqQQAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbwccAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_asHTjNkHEe62JKYDT7qmHQ" label="-"/>
       <cardinality xmi:id="_asHTjdkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_asHTjtkHEe62JKYDT7qmHQ" name="WorkLoad">
@@ -1826,6 +1814,12 @@
       <stereotypes xmi:id="_2KSzAOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2KTaEOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2K86UevjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zc98AnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zeMEAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60YyEAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dareYAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dassgAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbxqkAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_asHTkdkHEe62JKYDT7qmHQ" label="#"/>
       <cardinality xmi:id="_asHTktkHEe62JKYDT7qmHQ" label="1..*" max="-1" min="1"/>
       <type xmi:id="_asHTk9kHEe62JKYDT7qmHQ" name="Flow">
@@ -1837,6 +1831,12 @@
       <stereotypes xmi:id="_2KZgsOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2KaHwOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2K9hYOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zlg0AnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zmH4AnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60ZZIAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_da12cAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_da2dgAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbyRoAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_asHTltkHEe62JKYDT7qmHQ" label="-"/>
       <cardinality xmi:id="_asHTl9kHEe62JKYDT7qmHQ" label="1..*" max="-1" min="1"/>
       <type xmi:id="_asHTmNkHEe62JKYDT7qmHQ" name="Node">
@@ -1848,6 +1848,12 @@
       <stereotypes xmi:id="_2KUoMOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2KVPQOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2K-IcOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zezIAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zgBQAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60anQAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dat6oAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_davIwAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbzfwAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_asHTm9kHEe62JKYDT7qmHQ" label="-"/>
       <cardinality xmi:id="_asHTnNkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_asHTndkHEe62JKYDT7qmHQ" name="NodeMap">
@@ -1862,6 +1868,18 @@
       <stereotypes xmi:id="_2KbV4evjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2K-vgOvjEe6clOp_Juj9Kw" name="Generics"/>
       <stereotypes xmi:id="_2K-vgevjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6znWAAnIEe-qP_urwk4Ayw" name="Generics"/>
+      <stereotypes xmi:id="_6znWAQnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zokIAnIEe-qP_urwk4Ayw" name="Generics"/>
+      <stereotypes xmi:id="_6zokIQnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60bOUAnIEe-qP_urwk4Ayw" name="Generics"/>
+      <stereotypes xmi:id="_60bOUQnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_da3roAnOEe-OhIVoF_QKXw" name="Generics"/>
+      <stereotypes xmi:id="_da4SsAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_da5g0AnOEe-OhIVoF_QKXw" name="Generics"/>
+      <stereotypes xmi:id="_da5g0QnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_db0t4AnOEe-OhIVoF_QKXw" name="Generics"/>
+      <stereotypes xmi:id="_db0t4QnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_asHTodkHEe62JKYDT7qmHQ" label="-"/>
       <cardinality xmi:id="_asHTotkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_asHTo9kHEe62JKYDT7qmHQ" name="PriorityQueue">
@@ -1876,6 +1894,18 @@
       <stereotypes xmi:id="_2KXEcOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2K_WkOvjEe6clOp_Juj9Kw" name="Generics"/>
       <stereotypes xmi:id="_2K_WkevjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zgoUAnIEe-qP_urwk4Ayw" name="Generics"/>
+      <stereotypes xmi:id="_6zhPYAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zh2cAnIEe-qP_urwk4Ayw" name="Generics"/>
+      <stereotypes xmi:id="_6zidgAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60cccAnIEe-qP_urwk4Ayw" name="Generics"/>
+      <stereotypes xmi:id="_60dDgAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dawW4AnOEe-OhIVoF_QKXw" name="Generics"/>
+      <stereotypes xmi:id="_dawW4QnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_daxlAAnOEe-OhIVoF_QKXw" name="Generics"/>
+      <stereotypes xmi:id="_dayMEAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_db18AAnOEe-OhIVoF_QKXw" name="Generics"/>
+      <stereotypes xmi:id="_db2jEAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_asHTp9kHEe62JKYDT7qmHQ" label="#"/>
       <cardinality xmi:id="_asHTqNkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_asHTqdkHEe62JKYDT7qmHQ" name="HashMap">
@@ -1887,6 +1917,12 @@
       <stereotypes xmi:id="_2KckAOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2KdLEOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2K_9oOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zpyQAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zqZUAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60dqkAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_da7WAAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_da79EAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_db3xMAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_asHTrNkHEe62JKYDT7qmHQ" label="~"/>
       <cardinality xmi:id="_asHTrdkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_asHTrtkHEe62JKYDT7qmHQ" name="FlowNodeToActivationMap">
@@ -2128,15 +2164,21 @@
       </parameters>
     </operations>
   </nodes>
-  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_asOoOdkHEe62JKYDT7qmHQ" comments="_asIhkdkHEe62JKYDT7qmHQ" targetConnectionVisual="_asIhktkHEe62JKYDT7qmHQ" name="WarpSystem" associationsOut="_asH6gNkHEe62JKYDT7qmHQ _asIhkNkHEe62JKYDT7qmHQ _asJIodkHEe62JKYDT7qmHQ _asOBINkHEe62JKYDT7qmHQ _asOoMNkHEe62JKYDT7qmHQ" generalizations="_asJIoNkHEe62JKYDT7qmHQ">
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_asOoOdkHEe62JKYDT7qmHQ" comments="_d-dg4AnOEe-OhIVoF_QKXw" targetConnectionVisual="_d_KrgAnOEe-OhIVoF_QKXw" name="WarpSystem" associationsOut="_asH6gNkHEe62JKYDT7qmHQ _asIhkNkHEe62JKYDT7qmHQ _asJIodkHEe62JKYDT7qmHQ _asOBINkHEe62JKYDT7qmHQ _asOoMNkHEe62JKYDT7qmHQ" generalizations="_asJIoNkHEe62JKYDT7qmHQ">
     <modelElement href="WorkLoad.uml#_FF8cQNkHEe62JKYDT7qmHQ"/>
-    <visualProperties xmi:id="_asOoOtkHEe62JKYDT7qmHQ" position="2546.0,1066.0" size="-1.0,-1.0"/>
+    <visualProperties xmi:id="_asOoOtkHEe62JKYDT7qmHQ" position="2546.0,1093.0" size="-1.0,-1.0"/>
     <visibility xmi:id="_asOoO9kHEe62JKYDT7qmHQ" label="+"/>
     <attributes xmi:id="_asOoPNkHEe62JKYDT7qmHQ" name="program">
       <modelElement href="WorkLoad.uml#_FTVYANkHEe62JKYDT7qmHQ"/>
       <stereotypes xmi:id="_2KfnUOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2KgOYOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2LAksOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zuDsAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zuqwAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60e4sAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbAOgAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbBcoAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_db4_UAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_asOoPtkHEe62JKYDT7qmHQ" label="-"/>
       <cardinality xmi:id="_asOoP9kHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_asOoQNkHEe62JKYDT7qmHQ" name="Program">
@@ -2148,6 +2190,12 @@
       <stereotypes xmi:id="_2KdyIOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2KeZMOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2LBLwOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zrncAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zsOgAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60ffwAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_da9LMAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_da9yQAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_db5mYAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_asOoQ9kHEe62JKYDT7qmHQ" label="-"/>
       <cardinality xmi:id="_asOoRNkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_asOoRdkHEe62JKYDT7qmHQ" name="WorkLoad">
@@ -2159,6 +2207,12 @@
       <stereotypes xmi:id="_2Kg1cOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2KhcgOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2LBy0OvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zvR0AnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zwf8AnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60gG0AnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbCDsAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbDR0AnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_db60gAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_asOoSNkHEe62JKYDT7qmHQ" label="-"/>
       <cardinality xmi:id="_asOoSdkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_asOoStkHEe62JKYDT7qmHQ" name="ReliabilityAnalysis">
@@ -2170,6 +2224,12 @@
       <stereotypes xmi:id="_2KfAQOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2KfAQevjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2LCZ4OvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zs1kAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6ztcoAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60gt4AnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_da_AYAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_da_ncAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_db8CoAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_asOoTdkHEe62JKYDT7qmHQ" label="-"/>
       <cardinality xmi:id="_asOoTtkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_asOoT9kHEe62JKYDT7qmHQ" name="LatencyAnalysis">
@@ -2181,6 +2241,12 @@
       <stereotypes xmi:id="_2KiqoOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2KjRsOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2LCZ4evjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zxHAAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zxuEAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60hU8AnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbEf8AnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbFuEAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_db8psAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_asOoUtkHEe62JKYDT7qmHQ" label="-"/>
       <cardinality xmi:id="_asOoU9kHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_asOoVNkHEe62JKYDT7qmHQ" name="ChannelAnalysis">
@@ -2545,16 +2611,34 @@
         </type>
       </parameters>
     </operations>
+    <operations xmi:id="_d-cSwAnOEe-OhIVoF_QKXw" name="main" staticOperation="true">
+      <modelElement href="WorkLoad.uml#_d8zUAAnOEe-OhIVoF_QKXw"/>
+      <visibility xmi:id="_d-cSwQnOEe-OhIVoF_QKXw" label="+"/>
+      <cardinality xmi:id="_d-cSwgnOEe-OhIVoF_QKXw" label="1" max="1" min="1"/>
+      <parameters xmi:id="_d-cSwwnOEe-OhIVoF_QKXw" name="args">
+        <modelElement href="WorkLoad.uml#_d8z7EAnOEe-OhIVoF_QKXw"/>
+        <cardinality xmi:id="_d-cSxAnOEe-OhIVoF_QKXw" label="1..*" max="-1" min="1"/>
+        <type xmi:id="_d-cSxQnOEe-OhIVoF_QKXw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
   </nodes>
   <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_asRrgNkHEe62JKYDT7qmHQ" comments="_asP2UNkHEe62JKYDT7qmHQ" targetConnectionVisual="_asP2UdkHEe62JKYDT7qmHQ" name="WorkLoadListener" associationsOut="_asPPQNkHEe62JKYDT7qmHQ">
     <modelElement href="WorkLoad.uml#_FGaWUNkHEe62JKYDT7qmHQ"/>
-    <visualProperties xmi:id="_asRrgdkHEe62JKYDT7qmHQ" position="992.0,522.0" size="-1.0,-1.0"/>
+    <visualProperties xmi:id="_asRrgdkHEe62JKYDT7qmHQ" position="992.0,531.0" size="-1.0,-1.0"/>
     <visibility xmi:id="_asRrgtkHEe62JKYDT7qmHQ" label="~"/>
     <attributes xmi:id="_asRrg9kHEe62JKYDT7qmHQ" name="workLoad">
       <modelElement href="WorkLoad.uml#_FTeh8tkHEe62JKYDT7qmHQ"/>
       <stereotypes xmi:id="_2Kj4wOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2Kj4wevjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2LDoAOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zy8MAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6zzjQAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60ijEAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbGVIAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbHjQAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_db-e4AnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_asRrhdkHEe62JKYDT7qmHQ" label="~"/>
       <cardinality xmi:id="_asRrhtkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_asRrh9kHEe62JKYDT7qmHQ" name="WorkLoad">
@@ -2778,15 +2862,21 @@
       </parameters>
     </operations>
   </nodes>
-  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_asYZMNkHEe62JKYDT7qmHQ" comments="_asS5oNkHEe62JKYDT7qmHQ" targetConnectionVisual="_asS5odkHEe62JKYDT7qmHQ" name="VisualizationImplementation" associationsOut="_asSSkNkHEe62JKYDT7qmHQ _asSSkdkHEe62JKYDT7qmHQ _asS5otkHEe62JKYDT7qmHQ _asS5o9kHEe62JKYDT7qmHQ _asS5pNkHEe62JKYDT7qmHQ _asXyINkHEe62JKYDT7qmHQ _asXyKdkHEe62JKYDT7qmHQ">
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_asYZMNkHEe62JKYDT7qmHQ" comments="_ecuxQAnOEe-OhIVoF_QKXw" targetConnectionVisual="_ecvYUAnOEe-OhIVoF_QKXw" name="VisualizationImplementation" associationsOut="_asSSkNkHEe62JKYDT7qmHQ _asSSkdkHEe62JKYDT7qmHQ _asS5otkHEe62JKYDT7qmHQ _asS5o9kHEe62JKYDT7qmHQ _asS5pNkHEe62JKYDT7qmHQ _asXyINkHEe62JKYDT7qmHQ _asXyKdkHEe62JKYDT7qmHQ">
     <modelElement href="WorkLoad.uml#_FGi5MNkHEe62JKYDT7qmHQ"/>
-    <visualProperties xmi:id="_asYZMdkHEe62JKYDT7qmHQ" position="1011.0,790.0" size="-1.0,-1.0"/>
+    <visualProperties xmi:id="_asYZMdkHEe62JKYDT7qmHQ" position="1011.0,807.0" size="-1.0,-1.0"/>
     <visibility xmi:id="_asYZMtkHEe62JKYDT7qmHQ" label="+"/>
     <attributes xmi:id="_asYZM9kHEe62JKYDT7qmHQ" name="visualization">
       <modelElement href="WorkLoad.uml#_FTlPoNkHEe62JKYDT7qmHQ"/>
       <stereotypes xmi:id="_2Km8EOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2KnjIOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2LEPEOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6z2mkAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6z3NoAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60jxMAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbMbwAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbNp4AnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_db_tAAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_asYZNdkHEe62JKYDT7qmHQ" label="-"/>
       <cardinality xmi:id="_asYZNtkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_asYZN9kHEe62JKYDT7qmHQ" name="Description">
@@ -2798,6 +2888,12 @@
       <stereotypes xmi:id="_2KoKMOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2KoKMevjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2LE2IOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6z4bwAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6z5C0AnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60kYQAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbOQ8AnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbPfEAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dcAUEAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_asYZOtkHEe62JKYDT7qmHQ" label="-"/>
       <cardinality xmi:id="_asYZO9kHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_asYZPNkHEe62JKYDT7qmHQ" name="Description">
@@ -2809,6 +2905,12 @@
       <stereotypes xmi:id="_2Kp_YOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2KqmcOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2LFdMOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6z7fEAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6z8GIAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60k_UAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbTJcAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbTwgAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dcBiMAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_asYZP9kHEe62JKYDT7qmHQ" label="-"/>
       <cardinality xmi:id="_asYZQNkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_asYZQdkHEe62JKYDT7qmHQ" name="GuiVisualization">
@@ -2853,6 +2955,12 @@
       <stereotypes xmi:id="_2KoxQOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2KpYUOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2LGEQOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6z5p4AnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6z6Q8AnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60mNcAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbQtMAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbR7UAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dcCwUAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_asYZU9kHEe62JKYDT7qmHQ" label="-"/>
       <cardinality xmi:id="_asYZVNkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_asYZVdkHEe62JKYDT7qmHQ" name="FileManager">
@@ -2864,6 +2972,12 @@
       <stereotypes xmi:id="_2Kkf0OvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2KlG4OvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2LGrUOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6z0KUAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6z0xYAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60nbkAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbIKUAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbJYcAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dcD-cAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_asYZWNkHEe62JKYDT7qmHQ" label="-"/>
       <cardinality xmi:id="_asYZWdkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_asYZWtkHEe62JKYDT7qmHQ" name="WarpInterface">
@@ -2875,6 +2989,12 @@
       <stereotypes xmi:id="_2Klt8OvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2KmVAOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2LHSYOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6z1YcAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6z1_gAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60oCoAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbJ_gAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbLNoAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dcFMkAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_asYZXdkHEe62JKYDT7qmHQ" label="-"/>
       <cardinality xmi:id="_asYZXtkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_asYZX9kHEe62JKYDT7qmHQ" name="WorkLoad">
@@ -2886,6 +3006,12 @@
       <stereotypes xmi:id="_2KrNgOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2KrNgevjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2LH5cOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6z8tMAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6z9UQAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60opsAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbU-oAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbVlsAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dcFzoAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_asYZYtkHEe62JKYDT7qmHQ" label="-"/>
       <cardinality xmi:id="_asYZY9kHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_asYZZNkHEe62JKYDT7qmHQ" name="VisualizationObject">
@@ -2931,7 +3057,7 @@
         </type>
       </outParameters>
     </operations>
-    <operations xmi:id="_asYZdtkHEe62JKYDT7qmHQ" comments="_asTgtdkHEe62JKYDT7qmHQ" targetConnectionVisual="_asTgttkHEe62JKYDT7qmHQ" name="createFileNameTemplate">
+    <operations xmi:id="_asYZdtkHEe62JKYDT7qmHQ" comments="_ed518AnOEe-OhIVoF_QKXw" targetConnectionVisual="_ed518QnOEe-OhIVoF_QKXw" name="createFileNameTemplate">
       <modelElement href="WorkLoad.uml#_FGlVcNkHEe62JKYDT7qmHQ"/>
       <visibility xmi:id="_asYZd9kHEe62JKYDT7qmHQ" label="-"/>
       <cardinality xmi:id="_asYZeNkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
@@ -2949,7 +3075,7 @@
         </type>
       </parameters>
     </operations>
-    <operations xmi:id="_asYZftkHEe62JKYDT7qmHQ" comments="_asTgt9kHEe62JKYDT7qmHQ" targetConnectionVisual="_asTguNkHEe62JKYDT7qmHQ" name="VisualizationImplementation">
+    <operations xmi:id="_asYZftkHEe62JKYDT7qmHQ" comments="_efWncAnOEe-OhIVoF_QKXw" targetConnectionVisual="_efrXkAnOEe-OhIVoF_QKXw" name="VisualizationImplementation">
       <modelElement href="WorkLoad.uml#_FSayAtkHEe62JKYDT7qmHQ"/>
       <keywords xmi:id="_asYZf9kHEe62JKYDT7qmHQ" keyword="create"/>
       <visibility xmi:id="_asYZgNkHEe62JKYDT7qmHQ" label="+"/>
@@ -2982,7 +3108,7 @@
         </type>
       </parameters>
     </operations>
-    <operations xmi:id="_asYZjdkHEe62JKYDT7qmHQ" comments="_asUHwNkHEe62JKYDT7qmHQ" targetConnectionVisual="_asUHwdkHEe62JKYDT7qmHQ" name="VisualizationImplementation">
+    <operations xmi:id="_asYZjdkHEe62JKYDT7qmHQ" comments="_egpA4AnOEe-OhIVoF_QKXw" targetConnectionVisual="_ehANQAnOEe-OhIVoF_QKXw" name="VisualizationImplementation">
       <modelElement href="WorkLoad.uml#_FScAIdkHEe62JKYDT7qmHQ"/>
       <keywords xmi:id="_asYZjtkHEe62JKYDT7qmHQ" keyword="create"/>
       <visibility xmi:id="_asYZj9kHEe62JKYDT7qmHQ" label="+"/>
@@ -3015,7 +3141,7 @@
         </type>
       </parameters>
     </operations>
-    <operations xmi:id="_asYZnNkHEe62JKYDT7qmHQ" comments="_asUHwtkHEe62JKYDT7qmHQ" targetConnectionVisual="_asUHw9kHEe62JKYDT7qmHQ" name="createVisualization">
+    <operations xmi:id="_asYZnNkHEe62JKYDT7qmHQ" comments="_ehbEAAnOEe-OhIVoF_QKXw" targetConnectionVisual="_ehsJwAnOEe-OhIVoF_QKXw" name="createVisualization">
       <modelElement href="WorkLoad.uml#_FScnMNkHEe62JKYDT7qmHQ"/>
       <visibility xmi:id="_asYZndkHEe62JKYDT7qmHQ" label="-"/>
       <cardinality xmi:id="_asYZntkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
@@ -3027,7 +3153,7 @@
         </type>
       </parameters>
     </operations>
-    <operations xmi:id="_asYZotkHEe62JKYDT7qmHQ" comments="_asUHxNkHEe62JKYDT7qmHQ" targetConnectionVisual="_asUHxdkHEe62JKYDT7qmHQ" name="createVisualization">
+    <operations xmi:id="_asYZotkHEe62JKYDT7qmHQ" comments="_eidl0AnOEe-OhIVoF_QKXw" targetConnectionVisual="_eidl0QnOEe-OhIVoF_QKXw" name="createVisualization">
       <modelElement href="WorkLoad.uml#_FScnMtkHEe62JKYDT7qmHQ"/>
       <visibility xmi:id="_asYZo9kHEe62JKYDT7qmHQ" label="-"/>
       <cardinality xmi:id="_asYZpNkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
@@ -3099,6 +3225,12 @@
       <stereotypes xmi:id="_2Kr0kOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2KsboOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2LJHkOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6z97UAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_6z-iYAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60p30AnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbWz0AnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbXa4AnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dcHo0AnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_asiKTtkHEe62JKYDT7qmHQ" label="~"/>
       <cardinality xmi:id="_asiKT9kHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_asiKUNkHEe62JKYDT7qmHQ" name="WorkLoad">
@@ -3110,6 +3242,12 @@
       <stereotypes xmi:id="_2KtpwOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2KuQ0OvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2LJuoOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60AXkAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60A-oAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60qe4AnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbZQEAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbZ3IAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dcI28AnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_asiKU9kHEe62JKYDT7qmHQ" label="~"/>
       <cardinality xmi:id="_asiKVNkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_asiKVdkHEe62JKYDT7qmHQ" name="ProgramSchedule">
@@ -3121,6 +3259,12 @@
       <stereotypes xmi:id="_2Ku34OvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2Ku34evjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2LKVsOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60CMwAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60Cz0AnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60rtAAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbbFQAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbcTYAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dcKFEAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_asiKWNkHEe62JKYDT7qmHQ" label="~"/>
       <cardinality xmi:id="_asiKWdkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_asiKWtkHEe62JKYDT7qmHQ" name="ScheduleChoices">
@@ -3187,6 +3331,12 @@
       <stereotypes xmi:id="_2KwtEOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2KxUIOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2LLj0OvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60FQEAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60GeMAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60s7IAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbevoAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbfWsAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dcL6QAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_asiKdtkHEe62JKYDT7qmHQ" label="~"/>
       <cardinality xmi:id="_asiKd9kHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_asiKeNkHEe62JKYDT7qmHQ" name="Channels">
@@ -3231,6 +3381,12 @@
       <stereotypes xmi:id="_2Kve8OvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2KwGAOvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
       <stereotypes xmi:id="_2LMK4OvjEe6clOp_Juj9Kw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60Da4AnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60EpAAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_60uJQAnIEe-qP_urwk4Ayw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbc6cAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dbdhgAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
+      <stereotypes xmi:id="_dcNIYAnOEe-OhIVoF_QKXw" name="LegacyStyledElement"/>
       <visibility xmi:id="_asiKitkHEe62JKYDT7qmHQ" label="-"/>
       <cardinality xmi:id="_asiKi9kHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_asiKjNkHEe62JKYDT7qmHQ" name="Description">
@@ -4008,7 +4164,7 @@
   </nodes>
   <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_asj_YNkHEe62JKYDT7qmHQ" comments="_asjYUNkHEe62JKYDT7qmHQ" targetConnectionVisual="_asjYUdkHEe62JKYDT7qmHQ" name="FlowMap" associationsOut="_WwE7sNkHEe62JKYDT7qmHQ">
     <modelElement href="WorkLoad.uml#_FEg44NkHEe62JKYDT7qmHQ"/>
-    <visualProperties xmi:id="_asj_YdkHEe62JKYDT7qmHQ" position="10.0,2338.0" size="-1.0,-1.0"/>
+    <visualProperties xmi:id="_asj_YdkHEe62JKYDT7qmHQ" position="10.0,2347.0" size="-1.0,-1.0"/>
     <visibility xmi:id="_asj_YtkHEe62JKYDT7qmHQ" label="+"/>
     <attributes xmi:id="_asj_Y9kHEe62JKYDT7qmHQ" defaultValue="1L" name="serialVersionUID" staticAttribute="true">
       <modelElement href="WorkLoad.uml#_FS_ZwNkHEe62JKYDT7qmHQ"/>
@@ -4021,7 +4177,7 @@
   </nodes>
   <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_askmcNkHEe62JKYDT7qmHQ" comments="_asj_Z9kHEe62JKYDT7qmHQ" targetConnectionVisual="_asj_aNkHEe62JKYDT7qmHQ" name="NodeMap" associationsIn="_asCa9dkHEe62JKYDT7qmHQ" associationsOut="_WwFiwNkHEe62JKYDT7qmHQ">
     <modelElement href="WorkLoad.uml#_FE56cNkHEe62JKYDT7qmHQ"/>
-    <visualProperties xmi:id="_askmcdkHEe62JKYDT7qmHQ" position="1245.0,1311.0" size="-1.0,-1.0"/>
+    <visualProperties xmi:id="_askmcdkHEe62JKYDT7qmHQ" position="1245.0,1320.0" size="-1.0,-1.0"/>
     <visibility xmi:id="_askmctkHEe62JKYDT7qmHQ" label="+"/>
     <attributes xmi:id="_askmc9kHEe62JKYDT7qmHQ" defaultValue="1L" name="serialVersionUID" staticAttribute="true">
       <modelElement href="WorkLoad.uml#_FTH8o9kHEe62JKYDT7qmHQ"/>
@@ -4034,15 +4190,15 @@
   </nodes>
   <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_aspe8NkHEe62JKYDT7qmHQ" name="ArrayList" associationsIn="_WwGJ0NkHEe62JKYDT7qmHQ _WwGw4NkHEe62JKYDT7qmHQ _askmeNkHEe62JKYDT7qmHQ _askmedkHEe62JKYDT7qmHQ _askmetkHEe62JKYDT7qmHQ _aslNgNkHEe62JKYDT7qmHQ _aslNgdkHEe62JKYDT7qmHQ _aslNgtkHEe62JKYDT7qmHQ _aslNg9kHEe62JKYDT7qmHQ _aslNhNkHEe62JKYDT7qmHQ" subclassedBy="_askmd9kHEe62JKYDT7qmHQ">
     <modelElement href="WorkLoad.uml#_FPrnENkHEe62JKYDT7qmHQ"/>
-    <visualProperties xmi:id="_aspe8dkHEe62JKYDT7qmHQ" position="722.0,3071.0" size="-1.0,-1.0"/>
+    <visualProperties xmi:id="_aspe8dkHEe62JKYDT7qmHQ" position="722.0,3080.0" size="-1.0,-1.0"/>
     <stereotypes xmi:id="_aspe8tkHEe62JKYDT7qmHQ" name="Reference">
       <modelElement href="WorkLoad.uml#_FPsOINkHEe62JKYDT7qmHQ"/>
     </stereotypes>
     <visibility xmi:id="_aspe89kHEe62JKYDT7qmHQ" label="+"/>
   </nodes>
-  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_WwGw6dkHEe62JKYDT7qmHQ" comments="_WumVANkHEe62JKYDT7qmHQ" targetConnectionVisual="_Wvyn0NkHEe62JKYDT7qmHQ" name="WorkLoad" associationsIn="_WwE7sNkHEe62JKYDT7qmHQ _WwFiwNkHEe62JKYDT7qmHQ _ar6fINkHEe62JKYDT7qmHQ _ar-JgNkHEe62JKYDT7qmHQ _asBz4NkHEe62JKYDT7qmHQ _asH6gNkHEe62JKYDT7qmHQ _asPPQNkHEe62JKYDT7qmHQ _asSSkdkHEe62JKYDT7qmHQ _asZAQNkHEe62JKYDT7qmHQ" associationsOut="_WwGJ0NkHEe62JKYDT7qmHQ _WwGw4NkHEe62JKYDT7qmHQ" generalizations="_ZRiL0tkHEe62JKYDT7qmHQ _ZRkBAdkHEe62JKYDT7qmHQ">
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_WwGw6dkHEe62JKYDT7qmHQ" comments="_eDl4gAnOEe-OhIVoF_QKXw" targetConnectionVisual="_eDmfkAnOEe-OhIVoF_QKXw" name="WorkLoad" associationsIn="_WwE7sNkHEe62JKYDT7qmHQ _WwFiwNkHEe62JKYDT7qmHQ _ar6fINkHEe62JKYDT7qmHQ _ar-JgNkHEe62JKYDT7qmHQ _asBz4NkHEe62JKYDT7qmHQ _asH6gNkHEe62JKYDT7qmHQ _asPPQNkHEe62JKYDT7qmHQ _asSSkdkHEe62JKYDT7qmHQ _asZAQNkHEe62JKYDT7qmHQ" associationsOut="_WwGJ0NkHEe62JKYDT7qmHQ _WwGw4NkHEe62JKYDT7qmHQ" generalizations="_ZRiL0tkHEe62JKYDT7qmHQ _ZRkBAdkHEe62JKYDT7qmHQ">
     <modelElement href="WorkLoad.uml#_FGGNQNkHEe62JKYDT7qmHQ"/>
-    <visualProperties xmi:id="_WwGw6tkHEe62JKYDT7qmHQ" position="371.0,1844.0" size="-1.0,-1.0"/>
+    <visualProperties xmi:id="_WwGw6tkHEe62JKYDT7qmHQ" position="371.0,1853.0" size="-1.0,-1.0"/>
     <visibility xmi:id="_WwGw69kHEe62JKYDT7qmHQ" label="+"/>
     <attributes xmi:id="_WwGw7NkHEe62JKYDT7qmHQ" defaultValue="0" name="DEFAULT_PRIORITY" staticAttribute="true">
       <modelElement href="WorkLoad.uml#_FTYbUNkHEe62JKYDT7qmHQ"/>
@@ -4154,6 +4310,12 @@
       <stereotypes xmi:id="_2KBGMOvjEe6clOp_Juj9Kw" name="Generics"/>
       <stereotypes xmi:id="_2KC7YOvjEe6clOp_Juj9Kw" name="Generics"/>
       <stereotypes xmi:id="_2LOnIOvjEe6clOp_Juj9Kw" name="Generics"/>
+      <stereotypes xmi:id="_6zG_sAnIEe-qP_urwk4Ayw" name="Generics"/>
+      <stereotypes xmi:id="_6zIN0AnIEe-qP_urwk4Ayw" name="Generics"/>
+      <stereotypes xmi:id="_60xMkAnIEe-qP_urwk4Ayw" name="Generics"/>
+      <stereotypes xmi:id="_daQAkAnOEe-OhIVoF_QKXw" name="Generics"/>
+      <stereotypes xmi:id="_daROsAnOEe-OhIVoF_QKXw" name="Generics"/>
+      <stereotypes xmi:id="_dcQywAnOEe-OhIVoF_QKXw" name="Generics"/>
       <visibility xmi:id="_WwGxIdkHEe62JKYDT7qmHQ" label="+"/>
       <cardinality xmi:id="_WwGxItkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_WwGxI9kHEe62JKYDT7qmHQ" name="ArrayList">
@@ -4165,6 +4327,12 @@
       <stereotypes xmi:id="_2KEJgOvjEe6clOp_Juj9Kw" name="Generics"/>
       <stereotypes xmi:id="_2KEJgevjEe6clOp_Juj9Kw" name="Generics"/>
       <stereotypes xmi:id="_2LPOMOvjEe6clOp_Juj9Kw" name="Generics"/>
+      <stereotypes xmi:id="_6zJb8AnIEe-qP_urwk4Ayw" name="Generics"/>
+      <stereotypes xmi:id="_6zKDAAnIEe-qP_urwk4Ayw" name="Generics"/>
+      <stereotypes xmi:id="_60xzoAnIEe-qP_urwk4Ayw" name="Generics"/>
+      <stereotypes xmi:id="_daSc0AnOEe-OhIVoF_QKXw" name="Generics"/>
+      <stereotypes xmi:id="_daTD4AnOEe-OhIVoF_QKXw" name="Generics"/>
+      <stereotypes xmi:id="_dcRZ0AnOEe-OhIVoF_QKXw" name="Generics"/>
       <visibility xmi:id="_WwGxJtkHEe62JKYDT7qmHQ" label="+"/>
       <cardinality xmi:id="_WwGxJ9kHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
       <type xmi:id="_WwGxKNkHEe62JKYDT7qmHQ" name="ArrayList">
@@ -4176,7 +4344,7 @@
       <visibility xmi:id="_WwGxKtkHEe62JKYDT7qmHQ" label="-"/>
       <cardinality xmi:id="_WwGxK9kHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
     </operations>
-    <operations xmi:id="_WwGxLNkHEe62JKYDT7qmHQ" comments="_Wvz18NkHEe62JKYDT7qmHQ" targetConnectionVisual="_Wvz18dkHEe62JKYDT7qmHQ" name="getE2e">
+    <operations xmi:id="_WwGxLNkHEe62JKYDT7qmHQ" comments="_eGv6MAnOEe-OhIVoF_QKXw" targetConnectionVisual="_eGwhQAnOEe-OhIVoF_QKXw" name="getE2e">
       <modelElement href="WorkLoad.uml#_FGICcdkHEe62JKYDT7qmHQ"/>
       <visibility xmi:id="_WwGxLdkHEe62JKYDT7qmHQ" label="+"/>
       <cardinality xmi:id="_WwGxLtkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
@@ -4187,7 +4355,7 @@
         </type>
       </outParameters>
     </operations>
-    <operations xmi:id="_WwGxMdkHEe62JKYDT7qmHQ" comments="_Wvz18tkHEe62JKYDT7qmHQ" targetConnectionVisual="_Wv0dANkHEe62JKYDT7qmHQ" name="getIntForFlowNames">
+    <operations xmi:id="_WwGxMdkHEe62JKYDT7qmHQ" comments="_eHJi0AnOEe-OhIVoF_QKXw" targetConnectionVisual="_eHJi0QnOEe-OhIVoF_QKXw" name="getIntForFlowNames">
       <modelElement href="WorkLoad.uml#_FGIpgNkHEe62JKYDT7qmHQ"/>
       <visibility xmi:id="_WwGxMtkHEe62JKYDT7qmHQ" label="+"/>
       <cardinality xmi:id="_WwGxM9kHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
@@ -4198,7 +4366,7 @@
         </type>
       </outParameters>
     </operations>
-    <operations xmi:id="_WwGxNtkHEe62JKYDT7qmHQ" comments="_Wv0dAdkHEe62JKYDT7qmHQ" targetConnectionVisual="_Wv0dAtkHEe62JKYDT7qmHQ" name="getName">
+    <operations xmi:id="_WwGxNtkHEe62JKYDT7qmHQ" comments="_eHzDEAnOEe-OhIVoF_QKXw" targetConnectionVisual="_eHzqIAnOEe-OhIVoF_QKXw" name="getName">
       <modelElement href="WorkLoad.uml#_FGIpgtkHEe62JKYDT7qmHQ"/>
       <visibility xmi:id="_WwGxN9kHEe62JKYDT7qmHQ" label="+"/>
       <cardinality xmi:id="_WwGxONkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
@@ -4209,7 +4377,7 @@
         </type>
       </outParameters>
     </operations>
-    <operations xmi:id="_WwGxO9kHEe62JKYDT7qmHQ" comments="_Wv0dA9kHEe62JKYDT7qmHQ" targetConnectionVisual="_Wv1EENkHEe62JKYDT7qmHQ" name="getMaxPhase">
+    <operations xmi:id="_WwGxO9kHEe62JKYDT7qmHQ" comments="_eIdxcAnOEe-OhIVoF_QKXw" targetConnectionVisual="_eIveQAnOEe-OhIVoF_QKXw" name="getMaxPhase">
       <modelElement href="WorkLoad.uml#_FGIphNkHEe62JKYDT7qmHQ"/>
       <visibility xmi:id="_WwGxPNkHEe62JKYDT7qmHQ" label="+"/>
       <cardinality xmi:id="_WwGxPdkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
@@ -4220,7 +4388,7 @@
         </type>
       </outParameters>
     </operations>
-    <operations xmi:id="_WwGxQNkHEe62JKYDT7qmHQ" comments="_Wv1EEdkHEe62JKYDT7qmHQ" targetConnectionVisual="_Wv2SMNkHEe62JKYDT7qmHQ" name="getMinPeriod">
+    <operations xmi:id="_WwGxQNkHEe62JKYDT7qmHQ" comments="_eJUtEAnOEe-OhIVoF_QKXw" targetConnectionVisual="_eJVUIAnOEe-OhIVoF_QKXw" name="getMinPeriod">
       <modelElement href="WorkLoad.uml#_FGJQkNkHEe62JKYDT7qmHQ"/>
       <visibility xmi:id="_WwGxQdkHEe62JKYDT7qmHQ" label="+"/>
       <cardinality xmi:id="_WwGxQtkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
@@ -4231,7 +4399,7 @@
         </type>
       </outParameters>
     </operations>
-    <operations xmi:id="_WwGxRdkHEe62JKYDT7qmHQ" comments="_Wv25QNkHEe62JKYDT7qmHQ" targetConnectionVisual="_Wv25QdkHEe62JKYDT7qmHQ" name="setIntForFlowNames">
+    <operations xmi:id="_WwGxRdkHEe62JKYDT7qmHQ" comments="_eKBQoAnOEe-OhIVoF_QKXw" targetConnectionVisual="_eKB3sAnOEe-OhIVoF_QKXw" name="setIntForFlowNames">
       <modelElement href="WorkLoad.uml#_FGJQktkHEe62JKYDT7qmHQ"/>
       <visibility xmi:id="_WwGxRtkHEe62JKYDT7qmHQ" label="+"/>
       <cardinality xmi:id="_WwGxR9kHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
@@ -4243,7 +4411,7 @@
         </type>
       </parameters>
     </operations>
-    <operations xmi:id="_WwGxS9kHEe62JKYDT7qmHQ" comments="_Wv25QtkHEe62JKYDT7qmHQ" targetConnectionVisual="_Wv3gUNkHEe62JKYDT7qmHQ" name="setName">
+    <operations xmi:id="_WwGxS9kHEe62JKYDT7qmHQ" comments="_eK8dsAnOEe-OhIVoF_QKXw" targetConnectionVisual="_eK9EwAnOEe-OhIVoF_QKXw" name="setName">
       <modelElement href="WorkLoad.uml#_FGJQlNkHEe62JKYDT7qmHQ"/>
       <visibility xmi:id="_WwGxTNkHEe62JKYDT7qmHQ" label="+"/>
       <cardinality xmi:id="_WwGxTdkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
@@ -4255,7 +4423,7 @@
         </type>
       </parameters>
     </operations>
-    <operations xmi:id="_WwGxUdkHEe62JKYDT7qmHQ" comments="_Wv3gUdkHEe62JKYDT7qmHQ" targetConnectionVisual="_Wv3gUtkHEe62JKYDT7qmHQ" name="setNodeChannel">
+    <operations xmi:id="_WwGxUdkHEe62JKYDT7qmHQ" comments="_eL9xYAnOEe-OhIVoF_QKXw" targetConnectionVisual="_eMOQEAnOEe-OhIVoF_QKXw" name="setNodeChannel">
       <modelElement href="WorkLoad.uml#_FGJ3oNkHEe62JKYDT7qmHQ"/>
       <visibility xmi:id="_WwGxUtkHEe62JKYDT7qmHQ" label="+"/>
       <cardinality xmi:id="_WwGxU9kHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
@@ -4274,7 +4442,7 @@
         </type>
       </parameters>
     </operations>
-    <operations xmi:id="_WwGxWtkHEe62JKYDT7qmHQ" comments="_Wv4HYNkHEe62JKYDT7qmHQ" targetConnectionVisual="_Wv4HYdkHEe62JKYDT7qmHQ" name="getNodeChannel">
+    <operations xmi:id="_WwGxWtkHEe62JKYDT7qmHQ" comments="_eNL5YAnOEe-OhIVoF_QKXw" targetConnectionVisual="_eNMgcAnOEe-OhIVoF_QKXw" name="getNodeChannel">
       <modelElement href="WorkLoad.uml#_FGJ3o9kHEe62JKYDT7qmHQ"/>
       <visibility xmi:id="_WwGxW9kHEe62JKYDT7qmHQ" label="+"/>
       <cardinality xmi:id="_WwGxXNkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
@@ -4345,7 +4513,7 @@
         </type>
       </parameters>
     </operations>
-    <operations xmi:id="_WwGxe9kHEe62JKYDT7qmHQ" comments="_Wv4ucNkHEe62JKYDT7qmHQ" targetConnectionVisual="_Wv5VgNkHEe62JKYDT7qmHQ" name="getFlowPriority">
+    <operations xmi:id="_WwGxe9kHEe62JKYDT7qmHQ" comments="_eOx00AnOEe-OhIVoF_QKXw" targetConnectionVisual="_ePC6kAnOEe-OhIVoF_QKXw" name="getFlowPriority">
       <modelElement href="WorkLoad.uml#_FGKet9kHEe62JKYDT7qmHQ"/>
       <visibility xmi:id="_WwGxfNkHEe62JKYDT7qmHQ" label="+"/>
       <cardinality xmi:id="_WwGxfdkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
@@ -4370,7 +4538,7 @@
         </type>
       </parameters>
     </operations>
-    <operations xmi:id="_WwGxhtkHEe62JKYDT7qmHQ" comments="_Wv5VgdkHEe62JKYDT7qmHQ" targetConnectionVisual="_Wv5VgtkHEe62JKYDT7qmHQ" name="setFlowPriority">
+    <operations xmi:id="_WwGxhtkHEe62JKYDT7qmHQ" comments="_eQFcYAnOEe-OhIVoF_QKXw" targetConnectionVisual="_eQd24AnOEe-OhIVoF_QKXw" name="setFlowPriority">
       <modelElement href="WorkLoad.uml#_FGLFw9kHEe62JKYDT7qmHQ"/>
       <visibility xmi:id="_WwGxh9kHEe62JKYDT7qmHQ" label="+"/>
       <cardinality xmi:id="_WwGxiNkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
@@ -4464,7 +4632,7 @@
         </type>
       </parameters>
     </operations>
-    <operations xmi:id="_WwGxstkHEe62JKYDT7qmHQ" comments="_Wv6joNkHEe62JKYDT7qmHQ" targetConnectionVisual="_Wv6jodkHEe62JKYDT7qmHQ" name="getFlowPriority">
+    <operations xmi:id="_WwGxstkHEe62JKYDT7qmHQ" comments="_eRKacAnOEe-OhIVoF_QKXw" targetConnectionVisual="_eRLBgAnOEe-OhIVoF_QKXw" name="getFlowPriority">
       <modelElement href="WorkLoad.uml#_FGMT4dkHEe62JKYDT7qmHQ"/>
       <visibility xmi:id="_WwGxs9kHEe62JKYDT7qmHQ" label="+"/>
       <cardinality xmi:id="_WwGxtNkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
@@ -4500,7 +4668,7 @@
         </type>
       </parameters>
     </operations>
-    <operations xmi:id="_WwGxwtkHEe62JKYDT7qmHQ" comments="_Wv7KsNkHEe62JKYDT7qmHQ" targetConnectionVisual="_Wv7KsdkHEe62JKYDT7qmHQ" name="getFlowDeadline">
+    <operations xmi:id="_WwGxwtkHEe62JKYDT7qmHQ" comments="_eSIDwAnOEe-OhIVoF_QKXw" targetConnectionVisual="_eSIq0AnOEe-OhIVoF_QKXw" name="getFlowDeadline">
       <modelElement href="WorkLoad.uml#_FGM68NkHEe62JKYDT7qmHQ"/>
       <visibility xmi:id="_WwGxw9kHEe62JKYDT7qmHQ" label="+"/>
       <cardinality xmi:id="_WwGxxNkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
@@ -4554,17 +4722,17 @@
         </type>
       </parameters>
     </operations>
-    <operations xmi:id="_WwGx2tkHEe62JKYDT7qmHQ" comments="_Wv7xwNkHEe62JKYDT7qmHQ" targetConnectionVisual="_Wv8Y0NkHEe62JKYDT7qmHQ" name="setFlowsInPriorityOrder">
+    <operations xmi:id="_WwGx2tkHEe62JKYDT7qmHQ" comments="_eTBboAnOEe-OhIVoF_QKXw" targetConnectionVisual="_eTBboQnOEe-OhIVoF_QKXw" name="setFlowsInPriorityOrder">
       <modelElement href="WorkLoad.uml#_FGNiA9kHEe62JKYDT7qmHQ"/>
       <visibility xmi:id="_WwGx29kHEe62JKYDT7qmHQ" label="+"/>
       <cardinality xmi:id="_WwGx3NkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
     </operations>
-    <operations xmi:id="_WwGx3dkHEe62JKYDT7qmHQ" comments="_Wv8_4NkHEe62JKYDT7qmHQ" targetConnectionVisual="_Wv8_4dkHEe62JKYDT7qmHQ" name="setFlowsInDMorder">
+    <operations xmi:id="_WwGx3dkHEe62JKYDT7qmHQ" comments="_eTZ2IAnOEe-OhIVoF_QKXw" targetConnectionVisual="_eTadMAnOEe-OhIVoF_QKXw" name="setFlowsInDMorder">
       <modelElement href="WorkLoad.uml#_FGNiBNkHEe62JKYDT7qmHQ"/>
       <visibility xmi:id="_WwGx3tkHEe62JKYDT7qmHQ" label="+"/>
       <cardinality xmi:id="_WwGx39kHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
     </operations>
-    <operations xmi:id="_WwGx4NkHEe62JKYDT7qmHQ" comments="_Wv9m8NkHEe62JKYDT7qmHQ" targetConnectionVisual="_Wv9m8dkHEe62JKYDT7qmHQ" name="setFlowsInRMorder">
+    <operations xmi:id="_WwGx4NkHEe62JKYDT7qmHQ" comments="_eUSm8AnOEe-OhIVoF_QKXw" targetConnectionVisual="_eUTOAAnOEe-OhIVoF_QKXw" name="setFlowsInRMorder">
       <modelElement href="WorkLoad.uml#_FGNiBdkHEe62JKYDT7qmHQ"/>
       <visibility xmi:id="_WwGx4dkHEe62JKYDT7qmHQ" label="+"/>
       <cardinality xmi:id="_WwGx4tkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
@@ -4724,7 +4892,7 @@
         </type>
       </parameters>
     </operations>
-    <operations xmi:id="_WwGyKtkHEe62JKYDT7qmHQ" comments="_Wv-1ENkHEe62JKYDT7qmHQ" targetConnectionVisual="_Wv-1EdkHEe62JKYDT7qmHQ" name="getNodesInFlow">
+    <operations xmi:id="_WwGyKtkHEe62JKYDT7qmHQ" comments="_eU_xkAnOEe-OhIVoF_QKXw" targetConnectionVisual="_eVAYoAnOEe-OhIVoF_QKXw" name="getNodesInFlow">
       <modelElement href="WorkLoad.uml#_FGQlUNkHEe62JKYDT7qmHQ"/>
       <stereotypes xmi:id="_WwGyK9kHEe62JKYDT7qmHQ" name="Array">
         <modelElement href="WorkLoad.uml#_FGQlVNkHEe62JKYDT7qmHQ"/>
@@ -4858,7 +5026,7 @@
         </type>
       </parameters>
     </operations>
-    <operations xmi:id="_WwGyZtkHEe62JKYDT7qmHQ" comments="_Wv_cINkHEe62JKYDT7qmHQ" targetConnectionVisual="_WwADMNkHEe62JKYDT7qmHQ" name="WorkLoad">
+    <operations xmi:id="_WwGyZtkHEe62JKYDT7qmHQ" comments="_eWlF8AnOEe-OhIVoF_QKXw" targetConnectionVisual="_eW52EAnOEe-OhIVoF_QKXw" name="WorkLoad">
       <modelElement href="WorkLoad.uml#_FSUEUNkHEe62JKYDT7qmHQ"/>
       <keywords xmi:id="_WwGyZ9kHEe62JKYDT7qmHQ" keyword="create"/>
       <visibility xmi:id="_WwGyaNkHEe62JKYDT7qmHQ" label="~"/>
@@ -4891,7 +5059,7 @@
         </type>
       </parameters>
     </operations>
-    <operations xmi:id="_WwGyddkHEe62JKYDT7qmHQ" comments="_WwADMdkHEe62JKYDT7qmHQ" targetConnectionVisual="_WwAqQNkHEe62JKYDT7qmHQ" name="WorkLoad">
+    <operations xmi:id="_WwGyddkHEe62JKYDT7qmHQ" comments="_eY1IsAnOEe-OhIVoF_QKXw" targetConnectionVisual="_eZJRwAnOEe-OhIVoF_QKXw" name="WorkLoad">
       <modelElement href="WorkLoad.uml#_FSUrYNkHEe62JKYDT7qmHQ"/>
       <keywords xmi:id="_WwGydtkHEe62JKYDT7qmHQ" keyword="create"/>
       <visibility xmi:id="_WwGyd9kHEe62JKYDT7qmHQ" label="~"/>
@@ -4931,7 +5099,7 @@
         </type>
       </parameters>
     </operations>
-    <operations xmi:id="_WwGyh9kHEe62JKYDT7qmHQ" comments="_WwAqQdkHEe62JKYDT7qmHQ" targetConnectionVisual="_WwAqQtkHEe62JKYDT7qmHQ" name="setMinPacketReceptionRate">
+    <operations xmi:id="_WwGyh9kHEe62JKYDT7qmHQ" comments="_eaMaoAnOEe-OhIVoF_QKXw" targetConnectionVisual="_eaNBsAnOEe-OhIVoF_QKXw" name="setMinPacketReceptionRate">
       <modelElement href="WorkLoad.uml#_FSVScNkHEe62JKYDT7qmHQ"/>
       <visibility xmi:id="_WwGyiNkHEe62JKYDT7qmHQ" label="+"/>
       <cardinality xmi:id="_WwGyidkHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
@@ -4943,7 +5111,7 @@
         </type>
       </parameters>
     </operations>
-    <operations xmi:id="_WwGyjdkHEe62JKYDT7qmHQ" comments="_WwBRUNkHEe62JKYDT7qmHQ" targetConnectionVisual="_WwBRUdkHEe62JKYDT7qmHQ" name="setE2e">
+    <operations xmi:id="_WwGyjdkHEe62JKYDT7qmHQ" comments="_ebUcAAnOEe-OhIVoF_QKXw" targetConnectionVisual="_ebVDEAnOEe-OhIVoF_QKXw" name="setE2e">
       <modelElement href="WorkLoad.uml#_FSVSctkHEe62JKYDT7qmHQ"/>
       <visibility xmi:id="_WwGyjtkHEe62JKYDT7qmHQ" label="+"/>
       <cardinality xmi:id="_WwGyj9kHEe62JKYDT7qmHQ" label="1" max="1" min="1"/>
@@ -5021,5 +5189,92 @@
   </nodes>
   <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_7LVD8OvjEe6clOp_Juj9Kw" sourceConnectionVisual="_7LcYsOvjEe6clOp_Juj9Kw" text="Finds the next available channel for a given node in the program schedule.&#xA;   *&#xA;   * @param schedule       The program schedule containing instructions for each time slot.&#xA;   * @param nodeName       The name of the node for which the next available channel is to be found.&#xA;   * @param currentTime    The current time slot.&#xA;   * @param srcNodeIndex   The index of the source node.&#xA;   * @param snkNodeIndex   The index of the sink node.&#xA;   * @return               The next available channel for the given node, or &quot;UNKNOWN&quot; if no channel is available." item="_asix7dkHEe62JKYDT7qmHQ">
     <modelElement href="WorkLoad.uml#_68G8NevjEe6clOp_Juj9Kw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_d-dg4AnOEe-OhIVoF_QKXw" sourceConnectionVisual="_d_KrgAnOEe-OhIVoF_QKXw" text="@author sgoddard&#xA;@version 1.4" item="_asOoOdkHEe62JKYDT7qmHQ">
+    <modelElement href="WorkLoad.uml#_d9BWcAnOEe-OhIVoF_QKXw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_eDl4gAnOEe-OhIVoF_QKXw" sourceConnectionVisual="_eDmfkAnOEe-OhIVoF_QKXw" text="Build the nodes and flows for the workload described in the workload description file, whose name&#xA;is passed into the Constructor via the parameter inputFileName. Good default values for the&#xA;constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second constructor is used.&#xA;&#xA;@author sgoddard&#xA;@version 1.4&#xA; *" item="_WwGw6dkHEe62JKYDT7qmHQ">
+    <modelElement href="WorkLoad.uml#_d9BWcQnOEe-OhIVoF_QKXw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_eGv6MAnOEe-OhIVoF_QKXw" sourceConnectionVisual="_eGwhQAnOEe-OhIVoF_QKXw" text="@return the e2e" item="_WwGxLNkHEe62JKYDT7qmHQ">
+    <modelElement href="WorkLoad.uml#_d9BWdAnOEe-OhIVoF_QKXw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_eHJi0AnOEe-OhIVoF_QKXw" sourceConnectionVisual="_eHJi0QnOEe-OhIVoF_QKXw" text="@return the intForFlowNames" item="_WwGxMdkHEe62JKYDT7qmHQ">
+    <modelElement href="WorkLoad.uml#_d9BWdQnOEe-OhIVoF_QKXw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_eHzDEAnOEe-OhIVoF_QKXw" sourceConnectionVisual="_eHzqIAnOEe-OhIVoF_QKXw" text="@return the name" item="_WwGxNtkHEe62JKYDT7qmHQ">
+    <modelElement href="WorkLoad.uml#_d9BWdgnOEe-OhIVoF_QKXw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_eIdxcAnOEe-OhIVoF_QKXw" sourceConnectionVisual="_eIveQAnOEe-OhIVoF_QKXw" text="@return the maximum phase of all flows" item="_WwGxO9kHEe62JKYDT7qmHQ">
+    <modelElement href="WorkLoad.uml#_d9BWeAnOEe-OhIVoF_QKXw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_eJUtEAnOEe-OhIVoF_QKXw" sourceConnectionVisual="_eJVUIAnOEe-OhIVoF_QKXw" text="@return the minimum period of all flows" item="_WwGxQNkHEe62JKYDT7qmHQ">
+    <modelElement href="WorkLoad.uml#_d9BWeQnOEe-OhIVoF_QKXw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_eKBQoAnOEe-OhIVoF_QKXw" sourceConnectionVisual="_eKB3sAnOEe-OhIVoF_QKXw" text="@param intForFlowNames the intForFlowNames to set" item="_WwGxRdkHEe62JKYDT7qmHQ">
+    <modelElement href="WorkLoad.uml#_d9B9gQnOEe-OhIVoF_QKXw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_eK8dsAnOEe-OhIVoF_QKXw" sourceConnectionVisual="_eK9EwAnOEe-OhIVoF_QKXw" text="@param name the name to set" item="_WwGxS9kHEe62JKYDT7qmHQ">
+    <modelElement href="WorkLoad.uml#_d9B9ggnOEe-OhIVoF_QKXw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_eL9xYAnOEe-OhIVoF_QKXw" sourceConnectionVisual="_eMOQEAnOEe-OhIVoF_QKXw" text="@param name the node whose channel is to be set&#xA;   * @param channel the channel to set" item="_WwGxUdkHEe62JKYDT7qmHQ">
+    <modelElement href="WorkLoad.uml#_d9B9gwnOEe-OhIVoF_QKXw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_eNL5YAnOEe-OhIVoF_QKXw" sourceConnectionVisual="_eNMgcAnOEe-OhIVoF_QKXw" text="@return the node channel" item="_WwGxWtkHEe62JKYDT7qmHQ">
+    <modelElement href="WorkLoad.uml#_d9B9hAnOEe-OhIVoF_QKXw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_eOx00AnOEe-OhIVoF_QKXw" sourceConnectionVisual="_ePC6kAnOEe-OhIVoF_QKXw" text="Retrieves the priority of a specified node within a given flow.&#xA;   *&#xA;   * @param flowName The name of the flow in which the node's priority is to be determined.&#xA;   * @param nodeName The name of the node for which the priority is sought within the specified flow.&#xA;   * @return The priority of the specified node in the given flow, or zero if the node is not found." item="_WwGxe9kHEe62JKYDT7qmHQ">
+    <modelElement href="WorkLoad.uml#_d9B9hQnOEe-OhIVoF_QKXw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_eQFcYAnOEe-OhIVoF_QKXw" sourceConnectionVisual="_eQd24AnOEe-OhIVoF_QKXw" text="Sets the priority of a specified flow.&#xA;   *&#xA;   * @param flowName The name of the flow for which the priority is to be set.&#xA;   * @param priority The new priority value to be assigned to the specified flow." item="_WwGxhtkHEe62JKYDT7qmHQ">
+    <modelElement href="WorkLoad.uml#_d9B9hgnOEe-OhIVoF_QKXw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_eRKacAnOEe-OhIVoF_QKXw" sourceConnectionVisual="_eRLBgAnOEe-OhIVoF_QKXw" text="Retrieves the priority of a specified flow.&#xA;   *&#xA;   * @param flowName The name of the flow for which the priority is to be retrieved.&#xA;   * @return The priority of the specified flow, or null if the flow is not found." item="_WwGxstkHEe62JKYDT7qmHQ">
+    <modelElement href="WorkLoad.uml#_d9B9hwnOEe-OhIVoF_QKXw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_eSIDwAnOEe-OhIVoF_QKXw" sourceConnectionVisual="_eSIq0AnOEe-OhIVoF_QKXw" text="Retrieves the deadline of a specified flow.&#xA;   *&#xA;   * @param flowName The name of the flow for which the deadline is to be retrieved.&#xA;   * @return The deadline of the specified flow, or null if the flow is not found." item="_WwGxwtkHEe62JKYDT7qmHQ">
+    <modelElement href="WorkLoad.uml#_d9B9iAnOEe-OhIVoF_QKXw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_eTBboAnOEe-OhIVoF_QKXw" sourceConnectionVisual="_eTBboQnOEe-OhIVoF_QKXw" text="Sets the flows in priority order by first sorting by index, then sorting by primary key. &#xA;   * Creates an array list with the names in requested order." item="_WwGx2tkHEe62JKYDT7qmHQ">
+    <modelElement href="WorkLoad.uml#_d9B9iQnOEe-OhIVoF_QKXw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_eTZ2IAnOEe-OhIVoF_QKXw" sourceConnectionVisual="_eTadMAnOEe-OhIVoF_QKXw" text="sorts the flows in deadline monotonic order.&#xA;   * creates an array list of the names in that order." item="_WwGx3dkHEe62JKYDT7qmHQ">
+    <modelElement href="WorkLoad.uml#_d9B9ignOEe-OhIVoF_QKXw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_eUSm8AnOEe-OhIVoF_QKXw" sourceConnectionVisual="_eUTOAAnOEe-OhIVoF_QKXw" text="sorts the flows in rate monotonic order.&#xA;   * creates an array list of the names in that order." item="_WwGx4NkHEe62JKYDT7qmHQ">
+    <modelElement href="WorkLoad.uml#_d9B9iwnOEe-OhIVoF_QKXw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_eU_xkAnOEe-OhIVoF_QKXw" sourceConnectionVisual="_eVAYoAnOEe-OhIVoF_QKXw" text="gets the nodes in the flow in the given order&#xA;   *&#xA;   * @param flowName The name of the flow to get nodes&#xA;   * @return An array of strings containing the names of the nodes" item="_WwGyKtkHEe62JKYDT7qmHQ">
+    <modelElement href="WorkLoad.uml#_d9B9jAnOEe-OhIVoF_QKXw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_eWlF8AnOEe-OhIVoF_QKXw" sourceConnectionVisual="_eW52EAnOEe-OhIVoF_QKXw" text="Constructs a WorkLoad instance&#xA;   *&#xA;   * @param m minimum packet reception rate.&#xA;   * @param e2e end to end reliability&#xA;   * @param inputFileName name of input file" item="_WwGyZtkHEe62JKYDT7qmHQ">
+    <modelElement href="WorkLoad.uml#_d9BWcgnOEe-OhIVoF_QKXw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_eY1IsAnOEe-OhIVoF_QKXw" sourceConnectionVisual="_eZJRwAnOEe-OhIVoF_QKXw" text="Constructs a WorkLoad instance&#xA;   *&#xA;   * @param m minimum packet reception rate.&#xA;   * @param e2e end to end reliability&#xA;   * @param inputFileName name of input file&#xA;   * @param numFaults number of tolerable faults" item="_WwGyddkHEe62JKYDT7qmHQ">
+    <modelElement href="WorkLoad.uml#_d9BWcwnOEe-OhIVoF_QKXw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_eaMaoAnOEe-OhIVoF_QKXw" sourceConnectionVisual="_eaNBsAnOEe-OhIVoF_QKXw" text="@param minPacketReceptionRate the minPacketReceptionRate to set" item="_WwGyh9kHEe62JKYDT7qmHQ">
+    <modelElement href="WorkLoad.uml#_d9BWdwnOEe-OhIVoF_QKXw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_ebUcAAnOEe-OhIVoF_QKXw" sourceConnectionVisual="_ebVDEAnOEe-OhIVoF_QKXw" text="@param e2e the e2e to set" item="_WwGyjdkHEe62JKYDT7qmHQ">
+    <modelElement href="WorkLoad.uml#_d9B9gAnOEe-OhIVoF_QKXw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_ecuxQAnOEe-OhIVoF_QKXw" sourceConnectionVisual="_ecvYUAnOEe-OhIVoF_QKXw" text="This class implements the Visualization interface, creating visualizations &#xA;based on provided data.&#xA;&#xA;@author sgoddard&#xA;@version 1.5" item="_asYZMNkHEe62JKYDT7qmHQ">
+    <modelElement href="WorkLoad.uml#_d9AvZQnOEe-OhIVoF_QKXw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_ed518AnOEe-OhIVoF_QKXw" sourceConnectionVisual="_ed518QnOEe-OhIVoF_QKXw" text="Creates a template for constructing visualization file names.&#xA;   * &#xA;   * @param outputDirectory The directory where visualizations will be saved.&#xA;   * @return A String representing the path and file name for visualizations." item="_asYZdtkHEe62JKYDT7qmHQ">
+    <modelElement href="WorkLoad.uml#_d9AvagnOEe-OhIVoF_QKXw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_efWncAnOEe-OhIVoF_QKXw" sourceConnectionVisual="_efrXkAnOEe-OhIVoF_QKXw" text="Initializes a new VisualizationImplementation object.&#xA;   * &#xA;   * @param warp The WARP system to be visualized.&#xA;   * @param outputDirectory The directory where visualizations will be saved.&#xA;   * @param choice The type of visualization to be used." item="_asYZftkHEe62JKYDT7qmHQ">
+    <modelElement href="WorkLoad.uml#_d9AvZgnOEe-OhIVoF_QKXw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_egpA4AnOEe-OhIVoF_QKXw" sourceConnectionVisual="_ehANQAnOEe-OhIVoF_QKXw" text="Initializes a new VisualizationImplementation object which will visualize a workLoad &#xA;   * based on a specified choice.&#xA;   * &#xA;   * @param workLoad The workLoad to be visualized.&#xA;   * @param outputDirectory The directory where visualizations will be saved.&#xA;   * @param choice The type of visualization to be used." item="_asYZjdkHEe62JKYDT7qmHQ">
+    <modelElement href="WorkLoad.uml#_d9AvZwnOEe-OhIVoF_QKXw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_ehbEAAnOEe-OhIVoF_QKXw" sourceConnectionVisual="_ehsJwAnOEe-OhIVoF_QKXw" text="Creates a visualization based on the given system choice.&#xA;   * &#xA;   * @param choice The type of visualization to be used." item="_asYZnNkHEe62JKYDT7qmHQ">
+    <modelElement href="WorkLoad.uml#_d9AvaAnOEe-OhIVoF_QKXw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_eidl0AnOEe-OhIVoF_QKXw" sourceConnectionVisual="_eidl0QnOEe-OhIVoF_QKXw" text="Creates visualization based on the specified choice.&#xA;   * &#xA;   * @param choice The type of visualization to be used." item="_asYZotkHEe62JKYDT7qmHQ">
+    <modelElement href="WorkLoad.uml#_d9AvaQnOEe-OhIVoF_QKXw"/>
   </nodes>
 </com.yattasolutions.uml.diagrams.classifier:ClassDiagram>

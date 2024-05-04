@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<com.yattasolutions.uml.diagrams.classifier:ClassDiagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:com.yattasolutions.diagrams="http://ns.yatta-solutions.com/umllab/diagrams/1.1.0" xmlns:com.yattasolutions.uml.diagrams.classifier="http://ns.yatta-solutions.com/umllab/diagrams/classifier/1.1.0" xmi:id="_T5ifUAnOEe-OhIVoF_QKXw">
+  <modelElement href="ChannelVisualization.uml#_VAXkgAnOEe-OhIVoF_QKXw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_YEigIAnOEe-OhIVoF_QKXw" targetItem="_YE6TkAnOEe-OhIVoF_QKXw" sourceItem="_YD0HYAnOEe-OhIVoF_QKXw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_YEwikQnOEe-OhIVoF_QKXw" targetItem="_YE6TtAnOEe-OhIVoF_QKXw" sourceItem="_YEwikAnOEe-OhIVoF_QKXw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_YExwsQnOEe-OhIVoF_QKXw" targetItem="_YE6TzwnOEe-OhIVoF_QKXw" sourceItem="_YExwsAnOEe-OhIVoF_QKXw"/>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_YE4eYAnOEe-OhIVoF_QKXw" source="_YE6TkAnOEe-OhIVoF_QKXw">
+    <modelElement href="ChannelVisualization.uml#_Vs1o8AnOEe-OhIVoF_QKXw"/>
+    <stereotypes xmi:id="_YE4eYQnOEe-OhIVoF_QKXw" name="Reference">
+      <modelElement href="ChannelVisualization.uml#_Vs1o8gnOEe-OhIVoF_QKXw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_YE4eYgnOEe-OhIVoF_QKXw" text=""/>
+    <sourceRole xmi:id="_YE4eYwnOEe-OhIVoF_QKXw" aggregationKind="NONE" name="">
+      <modelElement href="ChannelVisualization.uml#_Vs1o8QnOEe-OhIVoF_QKXw"/>
+      <visibility xmi:id="_YE4eZAnOEe-OhIVoF_QKXw" label="+"/>
+      <cardinality xmi:id="_YE4eZQnOEe-OhIVoF_QKXw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_YE4eZgnOEe-OhIVoF_QKXw" aggregationKind="NONE" name="warp" navigable="true">
+      <modelElement href="ChannelVisualization.uml#_VpBf8AnOEe-OhIVoF_QKXw"/>
+      <visibility xmi:id="_YE4eZwnOEe-OhIVoF_QKXw" label="-"/>
+      <cardinality xmi:id="_YE4eaAnOEe-OhIVoF_QKXw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_YE5sgAnOEe-OhIVoF_QKXw" source="_YE6TkAnOEe-OhIVoF_QKXw">
+    <modelElement href="ChannelVisualization.uml#_Vs1o8wnOEe-OhIVoF_QKXw"/>
+    <stereotypes xmi:id="_YE5sgQnOEe-OhIVoF_QKXw" name="Reference">
+      <modelElement href="ChannelVisualization.uml#_Vs2QAAnOEe-OhIVoF_QKXw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_YE5sggnOEe-OhIVoF_QKXw" text=""/>
+    <sourceRole xmi:id="_YE5sgwnOEe-OhIVoF_QKXw" aggregationKind="NONE" name="">
+      <modelElement href="ChannelVisualization.uml#_Vs1o9AnOEe-OhIVoF_QKXw"/>
+      <visibility xmi:id="_YE5shAnOEe-OhIVoF_QKXw" label="+"/>
+      <cardinality xmi:id="_YE5shQnOEe-OhIVoF_QKXw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_YE5shgnOEe-OhIVoF_QKXw" aggregationKind="NONE" name="ca" navigable="true">
+      <modelElement href="ChannelVisualization.uml#_VpBf8gnOEe-OhIVoF_QKXw"/>
+      <visibility xmi:id="_YE5shwnOEe-OhIVoF_QKXw" label="-"/>
+      <cardinality xmi:id="_YE5siAnOEe-OhIVoF_QKXw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_YD0HYAnOEe-OhIVoF_QKXw" sourceConnectionVisual="_YEigIAnOEe-OhIVoF_QKXw" text="ChannelVisualization creates the visualizations for the channel analysis of&#xA;the WARP program.&#xA;&lt;p>&#xA; *&#xA;CS2820 Spring 2024 Project: Implement this class to create the file&#xA;visualization that is requested in Warp.&#xA; *&#xA;@author sgoddard&#xA;@version 1.7&#xA; *" item="_YE6TkAnOEe-OhIVoF_QKXw">
+    <modelElement href="ChannelVisualization.uml#_VsJFZgnOEe-OhIVoF_QKXw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_YEwikAnOEe-OhIVoF_QKXw" sourceConnectionVisual="_YEwikQnOEe-OhIVoF_QKXw" text="Creates a name for the visualization based on the warp instance's name.&#xA;     *&#xA;     * @return Name string." item="_YE6TtAnOEe-OhIVoF_QKXw">
+    <modelElement href="ChannelVisualization.uml#_VsJFaAnOEe-OhIVoF_QKXw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_YExwsAnOEe-OhIVoF_QKXw" sourceConnectionVisual="_YExwsQnOEe-OhIVoF_QKXw" text="Constructor initializes the ChannelVisualization with a specific WarpInterface.&#xA;     * It retrieves channel analysis data from the interface and prepares it for visualization.&#xA;     *&#xA;     * @param warp the WarpInterface instance providing the necessary data." item="_YE6TzwnOEe-OhIVoF_QKXw">
+    <modelElement href="ChannelVisualization.uml#_VsJFZwnOEe-OhIVoF_QKXw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_YE6TkAnOEe-OhIVoF_QKXw" comments="_YD0HYAnOEe-OhIVoF_QKXw" targetConnectionVisual="_YEigIAnOEe-OhIVoF_QKXw" name="ChannelVisualization" associationsOut="_YE4eYAnOEe-OhIVoF_QKXw _YE5sgAnOEe-OhIVoF_QKXw">
+    <modelElement href="ChannelVisualization.uml#_VGezkAnOEe-OhIVoF_QKXw"/>
+    <visualProperties xmi:id="_YE6TkQnOEe-OhIVoF_QKXw" position="11.0,31.0" size="-1.0,-1.0"/>
+    <visibility xmi:id="_YE6TkgnOEe-OhIVoF_QKXw" label="+"/>
+    <attributes xmi:id="_YE6TkwnOEe-OhIVoF_QKXw" defaultValue="&quot;.ch&quot;" name="SOURCE_SUFFIX" staticAttribute="true">
+      <modelElement href="ChannelVisualization.uml#_VpA44AnOEe-OhIVoF_QKXw"/>
+      <visibility xmi:id="_YE6TlAnOEe-OhIVoF_QKXw" label="-"/>
+      <cardinality xmi:id="_YE6TlQnOEe-OhIVoF_QKXw" label="1" max="1" min="1"/>
+      <type xmi:id="_YE6TlgnOEe-OhIVoF_QKXw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_YE6TlwnOEe-OhIVoF_QKXw" defaultValue="&quot;Channel Analysis&quot;" name="OBJECT_NAME" staticAttribute="true">
+      <modelElement href="ChannelVisualization.uml#_VpA44gnOEe-OhIVoF_QKXw"/>
+      <visibility xmi:id="_YE6TmAnOEe-OhIVoF_QKXw" label="-"/>
+      <cardinality xmi:id="_YE6TmQnOEe-OhIVoF_QKXw" label="1" max="1" min="1"/>
+      <type xmi:id="_YE6TmgnOEe-OhIVoF_QKXw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_YE6TmwnOEe-OhIVoF_QKXw" name="warp">
+      <modelElement href="ChannelVisualization.uml#_VpBf8AnOEe-OhIVoF_QKXw"/>
+      <stereotypes xmi:id="_YE6TnAnOEe-OhIVoF_QKXw" name="LegacyStyledElement">
+        <modelElement href="ChannelVisualization.uml#_VpBf8QnOEe-OhIVoF_QKXw"/>
+      </stereotypes>
+      <visibility xmi:id="_YE6TnQnOEe-OhIVoF_QKXw" label="-"/>
+      <cardinality xmi:id="_YE6TngnOEe-OhIVoF_QKXw" label="1" max="1" min="1"/>
+      <type xmi:id="_YE6TnwnOEe-OhIVoF_QKXw" name="WarpInterface">
+        <modelElement href="ChannelVisualization.uml#_VLPXwAnOEe-OhIVoF_QKXw"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_YE6ToAnOEe-OhIVoF_QKXw" name="ca">
+      <modelElement href="ChannelVisualization.uml#_VpBf8gnOEe-OhIVoF_QKXw"/>
+      <stereotypes xmi:id="_YE6ToQnOEe-OhIVoF_QKXw" name="LegacyStyledElement">
+        <modelElement href="ChannelVisualization.uml#_VpCHAAnOEe-OhIVoF_QKXw"/>
+      </stereotypes>
+      <visibility xmi:id="_YE6TognOEe-OhIVoF_QKXw" label="-"/>
+      <cardinality xmi:id="_YE6TownOEe-OhIVoF_QKXw" label="1" max="1" min="1"/>
+      <type xmi:id="_YE6TpAnOEe-OhIVoF_QKXw" name="ChannelAnalysis">
+        <modelElement href="ChannelVisualization.uml#_VGW3wAnOEe-OhIVoF_QKXw"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_YE6TpQnOEe-OhIVoF_QKXw" name="createVisualizationData">
+      <modelElement href="ChannelVisualization.uml#_VGgBsAnOEe-OhIVoF_QKXw"/>
+      <stereotypes xmi:id="_YE6TpgnOEe-OhIVoF_QKXw" name="Array">
+        <modelElement href="ChannelVisualization.uml#_VGgowQnOEe-OhIVoF_QKXw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_YE6TpwnOEe-OhIVoF_QKXw" name="LegacyStyledElement">
+        <modelElement href="ChannelVisualization.uml#_VGgowgnOEe-OhIVoF_QKXw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_YE6TqAnOEe-OhIVoF_QKXw" name="Annotations">
+        <modelElement href="ChannelVisualization.uml#_VGhP0AnOEe-OhIVoF_QKXw"/>
+      </stereotypes>
+      <visibility xmi:id="_YE6TqQnOEe-OhIVoF_QKXw" label="#"/>
+      <cardinality xmi:id="_YE6TqgnOEe-OhIVoF_QKXw" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_YE6TqwnOEe-OhIVoF_QKXw">
+        <modelElement href="ChannelVisualization.uml#_VGgBsQnOEe-OhIVoF_QKXw"/>
+        <type xmi:id="_YE6TrAnOEe-OhIVoF_QKXw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_YE6TrQnOEe-OhIVoF_QKXw" name="createHeader">
+      <modelElement href="ChannelVisualization.uml#_VGhP0gnOEe-OhIVoF_QKXw"/>
+      <stereotypes xmi:id="_YE6TrgnOEe-OhIVoF_QKXw" name="LegacyStyledElement">
+        <modelElement href="ChannelVisualization.uml#_VGh24AnOEe-OhIVoF_QKXw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_YE6TrwnOEe-OhIVoF_QKXw" name="Annotations">
+        <modelElement href="ChannelVisualization.uml#_VGh24QnOEe-OhIVoF_QKXw"/>
+      </stereotypes>
+      <visibility xmi:id="_YE6TsAnOEe-OhIVoF_QKXw" label="#"/>
+      <cardinality xmi:id="_YE6TsQnOEe-OhIVoF_QKXw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_YE6TsgnOEe-OhIVoF_QKXw">
+        <modelElement href="ChannelVisualization.uml#_Vj-A0gnOEe-OhIVoF_QKXw"/>
+        <type xmi:id="_YE6TswnOEe-OhIVoF_QKXw" name="Description">
+          <modelElement href="ChannelVisualization.uml#_VHL-MAnOEe-OhIVoF_QKXw"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_YE6TtAnOEe-OhIVoF_QKXw" comments="_YEwikAnOEe-OhIVoF_QKXw" targetConnectionVisual="_YEwikQnOEe-OhIVoF_QKXw" name="createName">
+      <modelElement href="ChannelVisualization.uml#_VGid8AnOEe-OhIVoF_QKXw"/>
+      <visibility xmi:id="_YE6TtQnOEe-OhIVoF_QKXw" label="-"/>
+      <cardinality xmi:id="_YE6TtgnOEe-OhIVoF_QKXw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_YE6TtwnOEe-OhIVoF_QKXw">
+        <modelElement href="ChannelVisualization.uml#_VGid8QnOEe-OhIVoF_QKXw"/>
+        <type xmi:id="_YE6TuAnOEe-OhIVoF_QKXw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_YE6TuQnOEe-OhIVoF_QKXw" name="createColumnHeader">
+      <modelElement href="ChannelVisualization.uml#_VGid8gnOEe-OhIVoF_QKXw"/>
+      <stereotypes xmi:id="_YE6TugnOEe-OhIVoF_QKXw" name="Array">
+        <modelElement href="ChannelVisualization.uml#_VGjFAgnOEe-OhIVoF_QKXw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_YE6TuwnOEe-OhIVoF_QKXw" name="LegacyStyledElement">
+        <modelElement href="ChannelVisualization.uml#_VGjsEAnOEe-OhIVoF_QKXw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_YE6TvAnOEe-OhIVoF_QKXw" name="Annotations">
+        <modelElement href="ChannelVisualization.uml#_VGjsEQnOEe-OhIVoF_QKXw"/>
+      </stereotypes>
+      <visibility xmi:id="_YE6TvQnOEe-OhIVoF_QKXw" label="#"/>
+      <cardinality xmi:id="_YE6TvgnOEe-OhIVoF_QKXw" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_YE6TvwnOEe-OhIVoF_QKXw">
+        <modelElement href="ChannelVisualization.uml#_VGjFAAnOEe-OhIVoF_QKXw"/>
+        <type xmi:id="_YE6TwAnOEe-OhIVoF_QKXw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_YE6TwQnOEe-OhIVoF_QKXw" name="createFooter">
+      <modelElement href="ChannelVisualization.uml#_VGjsEwnOEe-OhIVoF_QKXw"/>
+      <stereotypes xmi:id="_YE6TwgnOEe-OhIVoF_QKXw" name="LegacyStyledElement">
+        <modelElement href="ChannelVisualization.uml#_VGkTIAnOEe-OhIVoF_QKXw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_YE6TwwnOEe-OhIVoF_QKXw" name="Annotations">
+        <modelElement href="ChannelVisualization.uml#_VGk6MAnOEe-OhIVoF_QKXw"/>
+      </stereotypes>
+      <visibility xmi:id="_YE6TxAnOEe-OhIVoF_QKXw" label="#"/>
+      <cardinality xmi:id="_YE6TxQnOEe-OhIVoF_QKXw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_YE6TxgnOEe-OhIVoF_QKXw">
+        <modelElement href="ChannelVisualization.uml#_Vj-A0wnOEe-OhIVoF_QKXw"/>
+        <type xmi:id="_YE6TxwnOEe-OhIVoF_QKXw" name="Description">
+          <modelElement href="ChannelVisualization.uml#_VHL-MAnOEe-OhIVoF_QKXw"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_YE6TyAnOEe-OhIVoF_QKXw" name="displayVisualization">
+      <modelElement href="ChannelVisualization.uml#_VGk6MgnOEe-OhIVoF_QKXw"/>
+      <stereotypes xmi:id="_YE6TyQnOEe-OhIVoF_QKXw" name="LegacyStyledElement">
+        <modelElement href="ChannelVisualization.uml#_VGlhQAnOEe-OhIVoF_QKXw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_YE6TygnOEe-OhIVoF_QKXw" name="Annotations">
+        <modelElement href="ChannelVisualization.uml#_VGlhQQnOEe-OhIVoF_QKXw"/>
+      </stereotypes>
+      <visibility xmi:id="_YE6TywnOEe-OhIVoF_QKXw" label="+"/>
+      <cardinality xmi:id="_YE6TzAnOEe-OhIVoF_QKXw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_YE6TzQnOEe-OhIVoF_QKXw">
+        <modelElement href="ChannelVisualization.uml#_Vj-A1AnOEe-OhIVoF_QKXw"/>
+        <type xmi:id="_YE6TzgnOEe-OhIVoF_QKXw" name="GuiVisualization">
+          <modelElement href="ChannelVisualization.uml#_VH-BUAnOEe-OhIVoF_QKXw"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_YE6TzwnOEe-OhIVoF_QKXw" comments="_YExwsAnOEe-OhIVoF_QKXw" targetConnectionVisual="_YExwsQnOEe-OhIVoF_QKXw" name="ChannelVisualization">
+      <modelElement href="ChannelVisualization.uml#_Vj9ZwQnOEe-OhIVoF_QKXw"/>
+      <keywords xmi:id="_YE6T0AnOEe-OhIVoF_QKXw" keyword="create"/>
+      <visibility xmi:id="_YE6T0QnOEe-OhIVoF_QKXw" label="~"/>
+      <cardinality xmi:id="_YE6T0gnOEe-OhIVoF_QKXw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_YE6T0wnOEe-OhIVoF_QKXw">
+        <modelElement href="ChannelVisualization.uml#_Vj-A0QnOEe-OhIVoF_QKXw"/>
+        <type xmi:id="_YE6T1AnOEe-OhIVoF_QKXw" name="ChannelVisualization">
+          <modelElement href="ChannelVisualization.uml#_VGezkAnOEe-OhIVoF_QKXw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_YE6T1QnOEe-OhIVoF_QKXw" name="warp">
+        <modelElement href="ChannelVisualization.uml#_Vj9ZwgnOEe-OhIVoF_QKXw"/>
+        <cardinality xmi:id="_YE6T1gnOEe-OhIVoF_QKXw" label="1" max="1" min="1"/>
+        <type xmi:id="_YE6T1wnOEe-OhIVoF_QKXw" name="WarpInterface">
+          <modelElement href="ChannelVisualization.uml#_VLPXwAnOEe-OhIVoF_QKXw"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+</com.yattasolutions.uml.diagrams.classifier:ClassDiagram>

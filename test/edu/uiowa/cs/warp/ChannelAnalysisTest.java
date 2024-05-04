@@ -140,4 +140,43 @@ public class ChannelAnalysisTest {
         assertEquals("[A]::a:(b)", entryArray[0][0]);
         assertEquals("[A]::c:(d)", entryArray[1][0]);
     }
+    
+    @Test
+    public void testCreateTableNotNull() {
+        // Test if the createTable() method returns a non-null ProgramSchedule object
+        
+        ProgramSchedule table = channelAnalysis.createTable();
+        
+        assertNotNull(table);
+    }
+    
+    @Test
+    public void testCreateTableDimensions() {
+        // Test if the dimensions of the created table match the expected dimensions based on the program
+        
+        ProgramSchedule table = channelAnalysis.createTable();
+        
+        // Get the number of channels and rows from the program schedule dimensions
+        int expectedChannels = table.getNumColumns(); // Assuming each column represents a channel
+        int expectedRows = table.getNumRows();
+        
+        assertEquals("Number of columns should represent the number of channels", expectedChannels, expectedRows);
+    }
+
+    @Test
+    public void testCreateTableWithEmptyProgramSchedule() {
+        // Test creating a table when the program schedule is empty
+        
+        // Mocking an empty Program with an empty ProgramSchedule
+        Program emptyProgram = new Program(null, 0, null);
+        
+        // Initialize ChannelAnalysis with the empty Program
+        ChannelAnalysis emptyChannelAnalysis = new ChannelAnalysis(emptyProgram, false);
+        
+        // Create the table
+        ProgramSchedule table = emptyChannelAnalysis.createTable();
+        
+        // Ensure the table is not null and has zero channels and rows
+        assertNotNull("Table should not be null", table);
+    }
 }

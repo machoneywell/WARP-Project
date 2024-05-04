@@ -4,7 +4,7 @@
     <eAnnotations xmi:id="_EOpn4NkHEe62JKYDT7qmHQ" source="http://ns.yatta.de/umllab">
       <contents xmi:type="ecore:EAnnotation" xmi:id="_EOqO8NkHEe62JKYDT7qmHQ" source="codegen">
         <details xmi:id="_EOqO8dkHEe62JKYDT7qmHQ" key="codegenDirectory" value="/cs2820-spring24/src"/>
-        <details xmi:id="_Gpw_cNkHEe62JKYDT7qmHQ" key="AssociatedSourceCode" value="/cs2820-spring24/src/edu/uiowa/cs/warp/AbstractMap.java;1424622298/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Activation.java;1809359660/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Activations.java;820905503/1;/cs2820-spring24/src/edu/uiowa/cs/warp/BasicPoset.java;2224306677/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ChannelAnalysis.java;1002796994/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ChannelVisualization.java;2819052397/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Channels.java;75291231/1;/cs2820-spring24/src/edu/uiowa/cs/warp/CodeFragment.java;1317884368/1;/cs2820-spring24/src/edu/uiowa/cs/warp/CombinedActivation.java;2029188156/1;/cs2820-spring24/src/edu/uiowa/cs/warp/CommunicationGraph.java;1885349989/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ConnectivityPoset.java;79606901/1;/cs2820-spring24/src/edu/uiowa/cs/warp/DeadlineComparator.java;2664873414/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Description.java;1965213309/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Edge.java;3709953189/1;/cs2820-spring24/src/edu/uiowa/cs/warp/FileManager.java;27414850/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Flow.java;1255836731/1;/cs2820-spring24/src/edu/uiowa/cs/warp/FlowMap.java;4084289374/1;/cs2820-spring24/src/edu/uiowa/cs/warp/FlowNodeToActivationMap.java;1064623610/1;/cs2820-spring24/src/edu/uiowa/cs/warp/GraphViz.java;2298633738/1;/cs2820-spring24/src/edu/uiowa/cs/warp/GraphVizListener.java;1295846020/1;/cs2820-spring24/src/edu/uiowa/cs/warp/GuiVisualization.java;176383205/1;/cs2820-spring24/src/edu/uiowa/cs/warp/InputGraphFile.java;1686457629/1;/cs2820-spring24/src/edu/uiowa/cs/warp/InstructionTimeSlot.java;888741420/1;/cs2820-spring24/src/edu/uiowa/cs/warp/LatencyAnalysis.java;2597620126/1;/cs2820-spring24/src/edu/uiowa/cs/warp/LatencyVisualization.java;3779818677/1;/cs2820-spring24/src/edu/uiowa/cs/warp/LatestReleaseTimeComparator.java;459276445/1;/cs2820-spring24/src/edu/uiowa/cs/warp/MaxPhaseComparator.java;1826505669/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Node.java;1981269113/1;/cs2820-spring24/src/edu/uiowa/cs/warp/NodeMap.java;1346116292/1;/cs2820-spring24/src/edu/uiowa/cs/warp/NonPreemptiveSchedule.java;1765515208/1;/cs2820-spring24/src/edu/uiowa/cs/warp/NotImplentedVisualization.java;4124722036/1;/cs2820-spring24/src/edu/uiowa/cs/warp/PeriodComparator.java;3701604498/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Poset.java;1044364042/1;/cs2820-spring24/src/edu/uiowa/cs/warp/PreemptiveSchedule.java;4276577887/1;/cs2820-spring24/src/edu/uiowa/cs/warp/PriorityComparator.java;3500031587/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ProgramSchedule.java;1201325015/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ProgramVisualization.java;1275626213/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ReleaseTimeComparator.java;76739592/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ReleaseTimeQueue.java;2628899863/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ReliabilityAnalysis.java;1568853889/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ReliabilityParameters.java;1809110799/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ReliabilityRow.java;1058057599/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ReliabilityTable.java;2292645629/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ReliabilityVisualization.java;929334119/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ReportVisualization.java;392587375/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Row.java;2072540828/1;/cs2820-spring24/src/edu/uiowa/cs/warp/SchedulableObjectQueue.java;2628500970/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ScheduleTable.java;820659454/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ScheduleTime.java;3343049115/1;/cs2820-spring24/src/edu/uiowa/cs/warp/SimulatorInput.java;3110368559/1;/cs2820-spring24/src/edu/uiowa/cs/warp/SortedPeriodQueue.java;2370839513/1;/cs2820-spring24/src/edu/uiowa/cs/warp/SystemAttributes.java;3931163786/1;/cs2820-spring24/src/edu/uiowa/cs/warp/SystemFactory.java;1232525323/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Table.java;27306893/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Visualization.java;3371724965/1;/cs2820-spring24/src/edu/uiowa/cs/warp/VisualizationFactory.java;1441226277/1;/cs2820-spring24/src/edu/uiowa/cs/warp/VisualizationObject.java;1377291719/1;/cs2820-spring24/src/edu/uiowa/cs/warp/WarpPoset.java;346020847/1;/cs2820-spring24/src/edu/uiowa/cs/warp/WarpInterface.java;485526877/1;/cs2820-spring24/src/edu/uiowa/cs/warp/WarpDSL.java;790761677/1;/cs2820-spring24/src/edu/uiowa/cs/warp/WarpSystem.java;1549849953/1;/cs2820-spring24/src/edu/uiowa/cs/warp/WorkLoad.java;1290602502/1;/cs2820-spring24/src/edu/uiowa/cs/warp/WorkLoadDescription.java;2405246373/1;/cs2820-spring24/src/edu/uiowa/cs/warp/WorkLoadListener.java;3074030464/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Warp.java;3265147909/1;/cs2820-spring24/src/edu/uiowa/cs/warp/VisualizationImplementation.java;4165589774/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Schedule.java;240224972/1;/cs2820-spring24/src/edu/uiowa/cs/warp/SchedulableObject.java;987848086/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Program.java;819761084/1;/cs2820-spring24/test/edu/uiowa/cs/warp/ChannelsTest.java;1303066403/1;/cs2820-spring24/test/edu/uiowa/cs/warp/WorkLoadTest.java;2078830079/1;"/>
+        <details xmi:id="_Gpw_cNkHEe62JKYDT7qmHQ" key="AssociatedSourceCode" value="/cs2820-spring24/src/edu/uiowa/cs/warp/AbstractMap.java;1424622298/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Activation.java;1809359660/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Activations.java;820905503/1;/cs2820-spring24/src/edu/uiowa/cs/warp/BasicPoset.java;2224306677/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ChannelAnalysis.java;701047069/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ChannelVisualization.java;4211581195/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Channels.java;75291231/1;/cs2820-spring24/src/edu/uiowa/cs/warp/CodeFragment.java;1317884368/1;/cs2820-spring24/src/edu/uiowa/cs/warp/CombinedActivation.java;2029188156/1;/cs2820-spring24/src/edu/uiowa/cs/warp/CommunicationGraph.java;1885349989/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ConnectivityPoset.java;79606901/1;/cs2820-spring24/src/edu/uiowa/cs/warp/DeadlineComparator.java;2664873414/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Description.java;1965213309/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Edge.java;3709953189/1;/cs2820-spring24/src/edu/uiowa/cs/warp/FileManager.java;27414850/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Flow.java;1255836731/1;/cs2820-spring24/src/edu/uiowa/cs/warp/FlowMap.java;4084289374/1;/cs2820-spring24/src/edu/uiowa/cs/warp/FlowNodeToActivationMap.java;1064623610/1;/cs2820-spring24/src/edu/uiowa/cs/warp/GraphViz.java;2298633738/1;/cs2820-spring24/src/edu/uiowa/cs/warp/GraphVizListener.java;1295846020/1;/cs2820-spring24/src/edu/uiowa/cs/warp/GuiVisualization.java;176383205/1;/cs2820-spring24/src/edu/uiowa/cs/warp/InputGraphFile.java;1686457629/1;/cs2820-spring24/src/edu/uiowa/cs/warp/InstructionTimeSlot.java;888741420/1;/cs2820-spring24/src/edu/uiowa/cs/warp/LatencyAnalysis.java;2597620126/1;/cs2820-spring24/src/edu/uiowa/cs/warp/LatencyVisualization.java;3779818677/1;/cs2820-spring24/src/edu/uiowa/cs/warp/LatestReleaseTimeComparator.java;459276445/1;/cs2820-spring24/src/edu/uiowa/cs/warp/MaxPhaseComparator.java;1826505669/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Node.java;1981269113/1;/cs2820-spring24/src/edu/uiowa/cs/warp/NodeMap.java;1346116292/1;/cs2820-spring24/src/edu/uiowa/cs/warp/NonPreemptiveSchedule.java;1765515208/1;/cs2820-spring24/src/edu/uiowa/cs/warp/NotImplentedVisualization.java;4124722036/1;/cs2820-spring24/src/edu/uiowa/cs/warp/PeriodComparator.java;3701604498/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Poset.java;1044364042/1;/cs2820-spring24/src/edu/uiowa/cs/warp/PreemptiveSchedule.java;4276577887/1;/cs2820-spring24/src/edu/uiowa/cs/warp/PriorityComparator.java;3500031587/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ProgramSchedule.java;1201325015/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ProgramVisualization.java;1275626213/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ReleaseTimeComparator.java;76739592/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ReleaseTimeQueue.java;2628899863/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ReliabilityAnalysis.java;1568853889/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ReliabilityParameters.java;1809110799/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ReliabilityRow.java;1058057599/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ReliabilityTable.java;2292645629/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ReliabilityVisualization.java;929334119/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ReportVisualization.java;392587375/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Row.java;2072540828/1;/cs2820-spring24/src/edu/uiowa/cs/warp/SchedulableObjectQueue.java;2628500970/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ScheduleTable.java;820659454/1;/cs2820-spring24/src/edu/uiowa/cs/warp/ScheduleTime.java;3343049115/1;/cs2820-spring24/src/edu/uiowa/cs/warp/SimulatorInput.java;3110368559/1;/cs2820-spring24/src/edu/uiowa/cs/warp/SortedPeriodQueue.java;2370839513/1;/cs2820-spring24/src/edu/uiowa/cs/warp/SystemAttributes.java;3931163786/1;/cs2820-spring24/src/edu/uiowa/cs/warp/SystemFactory.java;1232525323/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Table.java;27306893/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Visualization.java;170211967/1;/cs2820-spring24/src/edu/uiowa/cs/warp/VisualizationFactory.java;1441226277/1;/cs2820-spring24/src/edu/uiowa/cs/warp/VisualizationObject.java;1377291719/1;/cs2820-spring24/src/edu/uiowa/cs/warp/WarpPoset.java;346020847/1;/cs2820-spring24/src/edu/uiowa/cs/warp/WarpInterface.java;485526877/1;/cs2820-spring24/src/edu/uiowa/cs/warp/WarpDSL.java;790761677/1;/cs2820-spring24/src/edu/uiowa/cs/warp/WarpSystem.java;3141392289/1;/cs2820-spring24/src/edu/uiowa/cs/warp/WorkLoad.java;3346712299/1;/cs2820-spring24/src/edu/uiowa/cs/warp/WorkLoadDescription.java;2405246373/1;/cs2820-spring24/src/edu/uiowa/cs/warp/WorkLoadListener.java;3074030464/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Warp.java;3265147909/1;/cs2820-spring24/src/edu/uiowa/cs/warp/VisualizationImplementation.java;239329315/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Schedule.java;240224972/1;/cs2820-spring24/src/edu/uiowa/cs/warp/SchedulableObject.java;987848086/1;/cs2820-spring24/src/edu/uiowa/cs/warp/Program.java;819761084/1;/cs2820-spring24/test/edu/uiowa/cs/warp/ChannelsTest.java;360054327/1;/cs2820-spring24/test/edu/uiowa/cs/warp/WorkLoadTest.java;2078830079/1;"/>
       </contents>
       <contents xmi:type="ecore:EAnnotation" xmi:id="_6c2NUOvjEe6clOp_Juj9Kw" source="preferences">
         <contents xmi:type="ecore:EAnnotation" xmi:id="_6c20YOvjEe6clOp_Juj9Kw" source="com.yattasolutions.codegen.reverse">
@@ -756,13 +756,14 @@ local connectivity.
               </ownedOperation>
             </packagedElement>
             <packagedElement xmi:type="uml:Class" xmi:id="_FD3YoNkHEe62JKYDT7qmHQ" name="ChannelAnalysis">
-              <ownedComment xmi:id="_68GVIOvjEe6clOp_Juj9Kw">
-                <body>Provides analysis functionalities for checking channel conflicts within a given program schedule.
-This class facilitates the evaluation of program schedules to determine if any channel conflicts exist.
-It supports analyzing program schedules obtained from both a WarpInterface instance and directly from a Program instance.
+              <ownedComment xmi:id="_d9AIUAnOEe-OhIVoF_QKXw">
+                <body>Analyzes channel scheduling for a broadcast program.
+Focuses on identify and reporting scheduling conflicts using program
+data. This mainly helps in managing the scheduling of channels.
 
 @author sgoddard
-@version 1.7</body>
+@version 1.7
+ *</body>
               </ownedComment>
               <ownedAttribute xmi:id="_FSviItkHEe62JKYDT7qmHQ" name="program" visibility="private" type="_FG76wNkHEe62JKYDT7qmHQ" association="_FVFEdNkHEe62JKYDT7qmHQ"/>
               <ownedAttribute xmi:id="_FSwJMdkHEe62JKYDT7qmHQ" name="programTable" visibility="private" type="_FFKZINkHEe62JKYDT7qmHQ" association="_FVFrgdkHEe62JKYDT7qmHQ"/>
@@ -775,19 +776,8 @@ It supports analyzing program schedules obtained from both a WarpInterface insta
                   <name xsi:nil="true"/>
                 </ownedParameter>
                 <language>java</language>
-                <body>this(warp.toProgram());
-  </body>
-              </ownedBehavior>
-              <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FT70-NkHEe62JKYDT7qmHQ" name="ChannelAnalysis" specification="_FPzi5dkHEe62JKYDT7qmHQ">
-                <ownedParameter xmi:id="_FT70-dkHEe62JKYDT7qmHQ" name="program" type="_FG76wNkHEe62JKYDT7qmHQ"/>
-                <ownedParameter xmi:id="_FT70-tkHEe62JKYDT7qmHQ" type="_FD3YoNkHEe62JKYDT7qmHQ" direction="return">
-                  <name xsi:nil="true"/>
-                </ownedParameter>
-                <language>java</language>
-                <body>this.program = program;
- this.programTable = program.getSchedule();
- conflictExists = false;
-  </body>
+                <body>this(warp.toProgram(), false);
+ </body>
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FT70-9kHEe62JKYDT7qmHQ" name="isChannelConflict" specification="_FD3_sNkHEe62JKYDT7qmHQ">
                 <ownedParameter xmi:id="_FT70_NkHEe62JKYDT7qmHQ" direction="return">
@@ -796,59 +786,225 @@ It supports analyzing program schedules obtained from both a WarpInterface insta
                 </ownedParameter>
                 <language>java</language>
                 <body>return conflictExists;
-  </body>
+ </body>
+              </ownedBehavior>
+              <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_d86owAnOEe-OhIVoF_QKXw" name="ChannelAnalysis" specification="_d8wQsAnOEe-OhIVoF_QKXw">
+                <ownedParameter xmi:id="_d86owQnOEe-OhIVoF_QKXw" name="program" type="_FG76wNkHEe62JKYDT7qmHQ"/>
+                <ownedParameter xmi:id="_d86owgnOEe-OhIVoF_QKXw" name="conflictExists">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+                </ownedParameter>
+                <ownedParameter xmi:id="_d86owwnOEe-OhIVoF_QKXw" type="_FD3YoNkHEe62JKYDT7qmHQ" direction="return"/>
+                <language>java</language>
+                <body>this.program = program;
+     this.programTable = program.getSchedule();
+     this.conflictExists = conflictExists;
+ </body>
+              </ownedBehavior>
+              <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_d86oxAnOEe-OhIVoF_QKXw" name="createTable" specification="_d8RIgAnOEe-OhIVoF_QKXw">
+                <ownedParameter xmi:id="_d86oxQnOEe-OhIVoF_QKXw" type="_FFKZINkHEe62JKYDT7qmHQ" direction="return"/>
+                <language>java</language>
+                <body>int numChannels = program.getNumChannels();  // Retrieve total number of channels from the program
+     int numRows = programTable.getNumRows();     // Retrieve the number of time slots available
+
+     String[][] entryArray = mapData();  // Map the data to create a detailed input array for channel analysis
+     
+     // Initialize a new ProgramSchedule object to store the channel analysis table
+     ProgramSchedule channelAnalysisTable = new ProgramSchedule(numChannels, numRows);
+     
+     // Populate the channel analysis table with mapped data
+     for (int i = 0; i &lt; numChannels; i++) {
+         for (int j = 0; j &lt; numRows; j++) {
+             channelAnalysisTable.set(i, j, entryArray[i][j]);  // Populate the channel analysis table
+         }
+     }
+     return channelAnalysisTable;
+ </body>
+              </ownedBehavior>
+              <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_d86oxgnOEe-OhIVoF_QKXw" name="mapData" specification="_d8RvkAnOEe-OhIVoF_QKXw">
+                <ownedParameter xmi:id="_d86oxwnOEe-OhIVoF_QKXw" direction="return">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                  <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_d86oyAnOEe-OhIVoF_QKXw" value="*"/>
+                </ownedParameter>
+                <language>java</language>
+                <body>Integer numRows = program.getNumChannels();	// Get the total number of rows (channels) in the program schedule
+     Integer numColumns = programTable.getNumRows();	// Get the total number of columns (time slots) in the program schedule
+
+     String[][] entryArray = new String[numRows][numColumns];  // Initialize the array for mapping
+     
+     // Iterate over each row and column in the program schedule
+     for (int i = 0; i &lt; programTable.getNumRows(); i++) {
+         for (int j = 0; j &lt; programTable.getNumColumns(); j++) {
+             String entry = programTable.get(i, j);	// Get the entry at the current row and column
+             
+             // Check if the entry is not null and contains &quot;push&quot; or &quot;pull&quot; commands
+             if (entry != null &amp;&amp; (entry.contains(&quot;push&quot;) || entry.contains(&quot;pull&quot;))) {
+                 processEntry(entry, entryArray, i, j);  // Process each entry to populate the mapping array
+             }
+         }
+     }
+     return entryArray;
+ </body>
+              </ownedBehavior>
+              <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_d86oyQnOEe-OhIVoF_QKXw" name="processEntry" specification="_d8w3xAnOEe-OhIVoF_QKXw">
+                <ownedParameter xmi:id="_d86oygnOEe-OhIVoF_QKXw" name="entry">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                </ownedParameter>
+                <ownedParameter xmi:id="_d86oywnOEe-OhIVoF_QKXw" name="entryArray">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                  <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_d86ozAnOEe-OhIVoF_QKXw" value="*"/>
+                </ownedParameter>
+                <ownedParameter xmi:id="_d86ozQnOEe-OhIVoF_QKXw" name="row">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+                </ownedParameter>
+                <ownedParameter xmi:id="_d86ozgnOEe-OhIVoF_QKXw" name="column">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+                </ownedParameter>
+                <language>java</language>
+                <body>String[] parts = entry.split(&quot;;&quot;);  // Split the entry by semicolons for multiple commands
+     for (String part : parts) {
+         String[] details = part.trim().split(&quot;#&quot;);
+         if (details.length &lt; 2) continue;
+         
+         // Determine channel label based on column using alphabet
+         String letter = column &lt; 26 ? String.valueOf((char) ('A' + column)) : &quot; &quot;;  // Determine the channel label
+         String[] actionDetails = details[0].split(&quot;\\(&quot;);
+         if (actionDetails.length &lt; 3) continue;
+         
+         // Split part to extract flow and node data
+         String[] flowDetails = actionDetails[2].split(&quot;:&quot;);
+         String[] nodes = flowDetails[1].split(&quot;->&quot;);
+         if (nodes.length &lt; 2) continue;
+
+         String node1 = nodes[0].trim();
+         String node2 = nodes[1].split(&quot;,&quot;)[0].trim();
+         String input = &quot;[&quot; + letter + &quot;]::&quot; + flowDetails[0] + &quot;:(&quot; + node1 + &quot;:&quot; + node2 + &quot;)&quot;;
+
+         entryArray[Integer.parseInt(details[1].split(&quot;\\)&quot;)[0])][row] = input;  // Populate the input array with formatted data
+     }
+ </body>
+              </ownedBehavior>
+              <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_d87P0AnOEe-OhIVoF_QKXw" name="getNumRows" specification="_d8RvlAnOEe-OhIVoF_QKXw">
+                <ownedParameter xmi:id="_d87P0QnOEe-OhIVoF_QKXw" direction="return">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+                </ownedParameter>
+                <language>java</language>
+                <body>return program.getNumChannels();
+ </body>
+              </ownedBehavior>
+              <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_d87P0gnOEe-OhIVoF_QKXw" name="getChannelAnalysisTable" specification="_67ml4OvjEe6clOp_Juj9Kw">
+                <ownedParameter xmi:id="_d87P0wnOEe-OhIVoF_QKXw" type="_FFKZINkHEe62JKYDT7qmHQ" direction="return"/>
+                <language>java</language>
+                <body>return createTable();
+ </body>
               </ownedBehavior>
               <ownedOperation xmi:id="_FD3_sNkHEe62JKYDT7qmHQ" name="isChannelConflict" method="_FT70-9kHEe62JKYDT7qmHQ">
-                <ownedComment xmi:id="_68G8MuvjEe6clOp_Juj9Kw">
-                  <body>Checks if there is any conflict in the channel schedule
-   * 
-   * @return Returns true if there is a conflict; otherwise, false</body>
+                <ownedComment xmi:id="_d9AIUwnOEe-OhIVoF_QKXw">
+                  <body>Checks for the presence of channel conflicts.
+     * 
+     * @return true if a conflict exists, otherwise false.</body>
                 </ownedComment>
                 <ownedParameter xmi:id="_FD3_sdkHEe62JKYDT7qmHQ" direction="return">
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
                 </ownedParameter>
               </ownedOperation>
-              <ownedOperation xmi:id="_FPzi4NkHEe62JKYDT7qmHQ" name="ChannelAnalysis" visibility="package" method="_FT709dkHEe62JKYDT7qmHQ">
+              <ownedOperation xmi:id="_FPzi4NkHEe62JKYDT7qmHQ" name="ChannelAnalysis" visibility="public" method="_FT709dkHEe62JKYDT7qmHQ">
                 <eAnnotations xmi:id="_FPzi4tkHEe62JKYDT7qmHQ" source="http://www.eclipse.org/uml2/2.0.0/UML">
                   <details xmi:id="_FPzi49kHEe62JKYDT7qmHQ" key="create"/>
                 </eAnnotations>
-                <ownedComment xmi:id="_68GVIevjEe6clOp_Juj9Kw">
-                  <body>Creates a ChannelAnalysis instance using a WarpInterface.
-   * Initializes the program and programTable attributes based on the WarpInterface input by calling the second constructor.
-   * 
-   * @param warp The WarpInterface instance from which the program and its schedule are derived.</body>
+                <ownedComment xmi:id="_d9AIUQnOEe-OhIVoF_QKXw">
+                  <body>Constructs a ChannelAnalysis using a WarpInterface.
+     * 
+     * @param warp The WarpInterface from which to construct the channel analysis.</body>
                 </ownedComment>
                 <ownedParameter xmi:id="_FPzi4dkHEe62JKYDT7qmHQ" name="warp" type="_FFyrQNkHEe62JKYDT7qmHQ"/>
                 <ownedParameter xmi:id="_FPzi5NkHEe62JKYDT7qmHQ" type="_FD3YoNkHEe62JKYDT7qmHQ" direction="return"/>
               </ownedOperation>
-              <ownedOperation xmi:id="_FPzi5dkHEe62JKYDT7qmHQ" name="ChannelAnalysis" visibility="package" method="_FT70-NkHEe62JKYDT7qmHQ">
-                <eAnnotations xmi:id="_FPzi59kHEe62JKYDT7qmHQ" source="http://www.eclipse.org/uml2/2.0.0/UML">
-                  <details xmi:id="_FPzi6NkHEe62JKYDT7qmHQ" key="create"/>
-                </eAnnotations>
-                <ownedComment xmi:id="_68G8MOvjEe6clOp_Juj9Kw">
-                  <body>Creates a ChannelAnalysis instance using a Program.
-   * Initializes the program and programTable attributes from the provided Program instance.
-   * 
-   * @param program The Program instance to get the schedule.</body>
-                </ownedComment>
-                <ownedParameter xmi:id="_FPzi5tkHEe62JKYDT7qmHQ" name="program" type="_FG76wNkHEe62JKYDT7qmHQ"/>
-                <ownedParameter xmi:id="_FPzi6dkHEe62JKYDT7qmHQ" type="_FD3YoNkHEe62JKYDT7qmHQ" direction="return"/>
-              </ownedOperation>
-              <ownedOperation xmi:id="_67ml4OvjEe6clOp_Juj9Kw" name="getChannelAnalysisTable">
-                <ownedComment xmi:id="_68G8MevjEe6clOp_Juj9Kw">
-                  <body>The Program instance for which the channel analysis is to be performed.</body>
+              <ownedOperation xmi:id="_67ml4OvjEe6clOp_Juj9Kw" name="getChannelAnalysisTable" method="_d87P0gnOEe-OhIVoF_QKXw">
+                <ownedComment xmi:id="_d9AvYAnOEe-OhIVoF_QKXw">
+                  <body>Retrieves and returns the channel analysis table.
+     * 
+     * @return A ProgramSchedule object with the channel analysis data.</body>
                 </ownedComment>
                 <ownedParameter xmi:id="_67nM8OvjEe6clOp_Juj9Kw" type="_FFKZINkHEe62JKYDT7qmHQ" direction="return"/>
               </ownedOperation>
+              <ownedOperation xmi:id="_d8RIgAnOEe-OhIVoF_QKXw" name="createTable" method="_d86oxAnOEe-OhIVoF_QKXw">
+                <ownedComment xmi:id="_d9AIVAnOEe-OhIVoF_QKXw">
+                  <body>Creates and returns a table mapping the program's channels based on the schedule.
+     * 
+     * @return A ProgramSchedule object that represents the channel analysis.</body>
+                </ownedComment>
+                <ownedParameter xmi:id="_d8RIgQnOEe-OhIVoF_QKXw" type="_FFKZINkHEe62JKYDT7qmHQ" direction="return"/>
+              </ownedOperation>
+              <ownedOperation xmi:id="_d8RvkAnOEe-OhIVoF_QKXw" name="mapData" method="_d86oxgnOEe-OhIVoF_QKXw">
+                <ownedComment xmi:id="_d9AIVQnOEe-OhIVoF_QKXw">
+                  <body>Generates a 2D array mapping of the program schedule to facilitate channel analysis.
+     * 
+     * @return A 2D String array containing the channel and program data mappings.</body>
+                </ownedComment>
+                <ownedParameter xmi:id="_d8RvkQnOEe-OhIVoF_QKXw" direction="return">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                  <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_d8RvkgnOEe-OhIVoF_QKXw" value="*"/>
+                </ownedParameter>
+              </ownedOperation>
+              <ownedOperation xmi:id="_d8RvlAnOEe-OhIVoF_QKXw" name="getNumRows" method="_d87P0AnOEe-OhIVoF_QKXw">
+                <ownedComment xmi:id="_d9AIVwnOEe-OhIVoF_QKXw">
+                  <body>Returns the number of rows (channels) in the program schedule.
+     * 
+     * @return The number of channels in the program schedule.</body>
+                </ownedComment>
+                <ownedParameter xmi:id="_d8xe1gnOEe-OhIVoF_QKXw" direction="return">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+                </ownedParameter>
+              </ownedOperation>
+              <ownedOperation xmi:id="_d8wQsAnOEe-OhIVoF_QKXw" name="ChannelAnalysis" method="_d86owAnOEe-OhIVoF_QKXw">
+                <eAnnotations xmi:id="_d8w3wgnOEe-OhIVoF_QKXw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+                  <details xmi:id="_d8w3wwnOEe-OhIVoF_QKXw" key="create"/>
+                </eAnnotations>
+                <ownedComment xmi:id="_d9AIUgnOEe-OhIVoF_QKXw">
+                  <body>Constructs a ChannelAnalysis using a Program, optionally initializing conflict detection.
+     * 
+     * @param program The program from which to construct the channel analysis.
+     * @param conflictExists Initial state of conflict detection (true if conflicts exist, false otherwise).</body>
+                </ownedComment>
+                <ownedParameter xmi:id="_d8wQsQnOEe-OhIVoF_QKXw" name="program" type="_FG76wNkHEe62JKYDT7qmHQ"/>
+                <ownedParameter xmi:id="_d8w3wAnOEe-OhIVoF_QKXw" name="conflictExists">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+                </ownedParameter>
+                <ownedParameter xmi:id="_d8w3wQnOEe-OhIVoF_QKXw" type="_FD3YoNkHEe62JKYDT7qmHQ" direction="return"/>
+              </ownedOperation>
+              <ownedOperation xmi:id="_d8w3xAnOEe-OhIVoF_QKXw" name="processEntry" method="_d86oyQnOEe-OhIVoF_QKXw">
+                <ownedComment xmi:id="_d9AIVgnOEe-OhIVoF_QKXw">
+                  <body>Processes an entry from the program table to extract and organize relevant data into the input array.
+     * 
+     * @param entry The program table entry to process.
+     * @param entryArray The array to populate with processed data.
+     * @param row The current row being processed in the program table.
+     * @param column The current column being processed in the program table.</body>
+                </ownedComment>
+                <ownedParameter xmi:id="_d8xe0AnOEe-OhIVoF_QKXw" name="entry">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                </ownedParameter>
+                <ownedParameter xmi:id="_d8xe0QnOEe-OhIVoF_QKXw" name="entryArray">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                  <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_d8xe1AnOEe-OhIVoF_QKXw" value="*"/>
+                </ownedParameter>
+                <ownedParameter xmi:id="_d8xe0gnOEe-OhIVoF_QKXw" name="row">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+                </ownedParameter>
+                <ownedParameter xmi:id="_d8xe0wnOEe-OhIVoF_QKXw" name="column">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+                </ownedParameter>
+              </ownedOperation>
             </packagedElement>
             <packagedElement xmi:type="uml:Class" xmi:id="_FD4mwNkHEe62JKYDT7qmHQ" name="ChannelVisualization">
-              <ownedComment xmi:id="_FUq0xtkHEe62JKYDT7qmHQ">
-                <body>ChannelVisualization creates the visualizations for the channel analysis of the WARP program.
+              <ownedComment xmi:id="_d9AvYQnOEe-OhIVoF_QKXw">
+                <body>ChannelVisualization creates the visualizations for the channel analysis of
+the WARP program.
 &lt;p>
-
-CS2820 Spring 2024 Project: Implement this class to create the file visualization that is requested
-in Warp.
-
+ *
+CS2820 Spring 2024 Project: Implement this class to create the file
+visualization that is requested in Warp.
+ *
 @author sgoddard
 @version 1.7
  *</body>
@@ -866,19 +1022,130 @@ in Warp.
               <ownedAttribute xmi:id="_FSxXVNkHEe62JKYDT7qmHQ" name="ca" visibility="private" type="_FD3YoNkHEe62JKYDT7qmHQ" association="_FVGSkdkHEe62JKYDT7qmHQ"/>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FT8cANkHEe62JKYDT7qmHQ" name="ChannelVisualization" specification="_FP0J8NkHEe62JKYDT7qmHQ">
                 <ownedParameter xmi:id="_FT8cAdkHEe62JKYDT7qmHQ" name="warp" type="_FFyrQNkHEe62JKYDT7qmHQ"/>
-                <ownedParameter xmi:id="_FT8cAtkHEe62JKYDT7qmHQ" type="_FD4mwNkHEe62JKYDT7qmHQ" direction="return"/>
+                <ownedParameter xmi:id="_FT8cAtkHEe62JKYDT7qmHQ" type="_FD4mwNkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
+                </ownedParameter>
                 <language>java</language>
                 <body>super(new FileManager(), warp, SOURCE_SUFFIX);
- this.warp = warp;
- this.ca = warp.toChannelAnalysis();
-  </body>
+     this.warp = warp;
+     this.ca = warp.toChannelAnalysis();
+     ca.createTable();
+ </body>
+              </ownedBehavior>
+              <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_d87P1AnOEe-OhIVoF_QKXw" name="createVisualizationData" specification="_d8UL0AnOEe-OhIVoF_QKXw">
+                <ownedParameter xmi:id="_d87P1QnOEe-OhIVoF_QKXw" direction="return">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                  <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_d87P1gnOEe-OhIVoF_QKXw" value="*"/>
+                </ownedParameter>
+                <language>java</language>
+                <body>ProgramSchedule schedule = ca.getChannelAnalysisTable();
+     int rowCount = schedule.getNumRows();  // Corresponds to channels
+     int columnCount = schedule.getNumColumns();  // Corresponds to timeslots
+
+     String[][] dataMatrix = new String[rowCount][columnCount + 1]; // +1 for channel row label
+     for (int channel = 0; channel &lt; rowCount; channel++) {
+         dataMatrix[channel][0] = String.valueOf(channel); // Label row with channel number
+         for (int timeslot = 0; timeslot &lt; columnCount; timeslot++) {
+             String entry = schedule.get(channel, timeslot);
+             dataMatrix[channel][timeslot + 1] = (entry != null) ? entry : &quot; - &quot;; // Populate or denote empty
+         }
+     }
+     return dataMatrix;
+ </body>
+              </ownedBehavior>
+              <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_d87P1wnOEe-OhIVoF_QKXw" name="createHeader" specification="_d8UL1gnOEe-OhIVoF_QKXw">
+                <ownedParameter xmi:id="_d87P2AnOEe-OhIVoF_QKXw" type="_FEOlANkHEe62JKYDT7qmHQ" direction="return"/>
+                <language>java</language>
+                <body>Description headerInfo = new Description();
+     headerInfo.add(createName());
+     headerInfo.add(&quot;Scheduler Name: &quot; + warp.getSchedulerName());
+     headerInfo.add(&quot;numFaults: &quot; + warp.getNumFaults());
+     headerInfo.add(&quot;M: &quot; + warp.getMinPacketReceptionRate());
+     headerInfo.add(&quot;E2E: &quot; + warp.getE2e());
+     headerInfo.add(&quot;nChannels: &quot; + warp.getNumChannels());
+     return headerInfo;
+ </body>
+              </ownedBehavior>
+              <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_d87P2QnOEe-OhIVoF_QKXw" name="createName" specification="_d8Uy4wnOEe-OhIVoF_QKXw">
+                <ownedParameter xmi:id="_d87P2gnOEe-OhIVoF_QKXw" direction="return">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                </ownedParameter>
+                <language>java</language>
+                <body>return &quot;Channel Analysis Graph for &quot; + warp.getName();
+ </body>
+              </ownedBehavior>
+              <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_d8724AnOEe-OhIVoF_QKXw" name="createColumnHeader" specification="_d8Uy5AnOEe-OhIVoF_QKXw">
+                <ownedParameter xmi:id="_d8724QnOEe-OhIVoF_QKXw" direction="return">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                  <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_d8724gnOEe-OhIVoF_QKXw" value="*"/>
+                </ownedParameter>
+                <language>java</language>
+                <body>int slotCount = ca.getChannelAnalysisTable().getNumColumns();
+     List&lt;String> headers = new ArrayList&lt;>();
+     headers.add(&quot;Channel/Time Slot&quot;); // Initial header for channel/time slot column
+     for (int slot = 0; slot &lt; slotCount; slot++) {
+         headers.add(&quot;TimeSlot &quot; + slot); // Dynamically add time slot headers
+     }
+     return headers.toArray(new String[0]);
+ </body>
+              </ownedBehavior>
+              <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_d8724wnOEe-OhIVoF_QKXw" name="createFooter" specification="_d8VZ8gnOEe-OhIVoF_QKXw">
+                <ownedParameter xmi:id="_d8725AnOEe-OhIVoF_QKXw" type="_FEOlANkHEe62JKYDT7qmHQ" direction="return"/>
+                <language>java</language>
+                <body>Description footerDetails = new Description();
+     footerDetails.add(ca.isChannelConflict() ? &quot;Channel conflict detected&quot; : &quot;No channel conflicts detected&quot;);
+     return footerDetails;
+ </body>
+              </ownedBehavior>
+              <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_d8725QnOEe-OhIVoF_QKXw" name="displayVisualization" specification="_d8VZ9gnOEe-OhIVoF_QKXw">
+                <ownedParameter xmi:id="_d8725gnOEe-OhIVoF_QKXw" type="_FEoNoNkHEe62JKYDT7qmHQ" direction="return"/>
+                <language>java</language>
+                <body>return new GuiVisualization(createName(), createColumnHeader(), createVisualizationData());
+ </body>
               </ownedBehavior>
               <ownedOperation xmi:id="_FP0J8NkHEe62JKYDT7qmHQ" name="ChannelVisualization" visibility="package" method="_FT8cANkHEe62JKYDT7qmHQ">
                 <eAnnotations xmi:id="_FP0J8tkHEe62JKYDT7qmHQ" source="http://www.eclipse.org/uml2/2.0.0/UML">
                   <details xmi:id="_FP0J89kHEe62JKYDT7qmHQ" key="create"/>
                 </eAnnotations>
+                <ownedComment xmi:id="_d9AvYgnOEe-OhIVoF_QKXw">
+                  <body>Constructor initializes the ChannelVisualization with a specific WarpInterface.
+     * It retrieves channel analysis data from the interface and prepares it for visualization.
+     *
+     * @param warp the WarpInterface instance providing the necessary data.</body>
+                </ownedComment>
                 <ownedParameter xmi:id="_FP0J8dkHEe62JKYDT7qmHQ" name="warp" type="_FFyrQNkHEe62JKYDT7qmHQ"/>
                 <ownedParameter xmi:id="_FP0J9NkHEe62JKYDT7qmHQ" type="_FD4mwNkHEe62JKYDT7qmHQ" direction="return"/>
+              </ownedOperation>
+              <ownedOperation xmi:id="_d8UL0AnOEe-OhIVoF_QKXw" name="createVisualizationData" visibility="protected" method="_d87P1AnOEe-OhIVoF_QKXw">
+                <ownedParameter xmi:id="_d8UL0QnOEe-OhIVoF_QKXw" direction="return">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                  <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_d8UL0gnOEe-OhIVoF_QKXw" value="*"/>
+                </ownedParameter>
+              </ownedOperation>
+              <ownedOperation xmi:id="_d8UL1gnOEe-OhIVoF_QKXw" name="createHeader" visibility="protected" method="_d87P1wnOEe-OhIVoF_QKXw">
+                <ownedParameter xmi:id="_d8Uy4AnOEe-OhIVoF_QKXw" type="_FEOlANkHEe62JKYDT7qmHQ" direction="return"/>
+              </ownedOperation>
+              <ownedOperation xmi:id="_d8Uy4wnOEe-OhIVoF_QKXw" name="createName" visibility="private" method="_d87P2QnOEe-OhIVoF_QKXw">
+                <ownedComment xmi:id="_d9AvYwnOEe-OhIVoF_QKXw">
+                  <body>Creates a name for the visualization based on the warp instance's name.
+     *
+     * @return Name string.</body>
+                </ownedComment>
+                <ownedParameter xmi:id="_d8yF4AnOEe-OhIVoF_QKXw" direction="return">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                </ownedParameter>
+              </ownedOperation>
+              <ownedOperation xmi:id="_d8Uy5AnOEe-OhIVoF_QKXw" name="createColumnHeader" visibility="protected" method="_d8724AnOEe-OhIVoF_QKXw">
+                <ownedParameter xmi:id="_d8Uy5QnOEe-OhIVoF_QKXw" direction="return">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                  <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_d8Uy5gnOEe-OhIVoF_QKXw" value="*"/>
+                </ownedParameter>
+              </ownedOperation>
+              <ownedOperation xmi:id="_d8VZ8gnOEe-OhIVoF_QKXw" name="createFooter" visibility="protected" method="_d8724wnOEe-OhIVoF_QKXw">
+                <ownedParameter xmi:id="_d8VZ8wnOEe-OhIVoF_QKXw" type="_FEOlANkHEe62JKYDT7qmHQ" direction="return"/>
+              </ownedOperation>
+              <ownedOperation xmi:id="_d8VZ9gnOEe-OhIVoF_QKXw" name="displayVisualization" method="_d8725QnOEe-OhIVoF_QKXw">
+                <ownedParameter xmi:id="_d8VZ9wnOEe-OhIVoF_QKXw" type="_FEoNoNkHEe62JKYDT7qmHQ" direction="return"/>
               </ownedOperation>
             </packagedElement>
             <packagedElement xmi:type="uml:Class" xmi:id="_FD504NkHEe62JKYDT7qmHQ" name="Channels">
@@ -6062,7 +6329,7 @@ types of schedules.
               </ownedOperation>
             </packagedElement>
             <packagedElement xmi:type="uml:Interface" xmi:id="_FFo6QNkHEe62JKYDT7qmHQ" name="Visualization">
-              <ownedComment xmi:id="_FUvGMNkHEe62JKYDT7qmHQ">
+              <ownedComment xmi:id="_d9AvZAnOEe-OhIVoF_QKXw">
                 <body>@author sgoddard
 @version 1.4</body>
               </ownedComment>
@@ -6073,6 +6340,7 @@ types of schedules.
                 <ownedLiteral xmi:id="_FFphVdkHEe62JKYDT7qmHQ" name="LATENCY"/>
                 <ownedLiteral xmi:id="_FFphVtkHEe62JKYDT7qmHQ" name="LATENCY_REPORT"/>
                 <ownedLiteral xmi:id="_FFqIYNkHEe62JKYDT7qmHQ" name="DEADLINE_REPORT"/>
+                <ownedLiteral xmi:id="_d8WoEAnOEe-OhIVoF_QKXw" name="CONFLICT_REPORT"/>
                 <ownedLiteral xmi:id="_FFqIYdkHEe62JKYDT7qmHQ" name="CHANNEL"/>
               </nestedClassifier>
               <nestedClassifier xmi:type="uml:Enumeration" xmi:id="_FFqIYtkHEe62JKYDT7qmHQ" name="WorkLoadChoices">
@@ -6864,7 +7132,7 @@ coordinator
               </nestedClassifier>
             </packagedElement>
             <packagedElement xmi:type="uml:Class" xmi:id="_FF8cQNkHEe62JKYDT7qmHQ" name="WarpSystem">
-              <ownedComment xmi:id="_FUvGOdkHEe62JKYDT7qmHQ">
+              <ownedComment xmi:id="_d9BWcAnOEe-OhIVoF_QKXw">
                 <body>@author sgoddard
 @version 1.4</body>
               </ownedComment>
@@ -6891,7 +7159,9 @@ coordinator
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
                 </ownedParameter>
                 <ownedParameter xmi:id="_FUTBVdkHEe62JKYDT7qmHQ" name="choice" type="_FSRBANkHEe62JKYDT7qmHQ"/>
-                <ownedParameter xmi:id="_FUTBVtkHEe62JKYDT7qmHQ" type="_FF8cQNkHEe62JKYDT7qmHQ" direction="return"/>
+                <ownedParameter xmi:id="_FUTBVtkHEe62JKYDT7qmHQ" type="_FF8cQNkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
+                </ownedParameter>
                 <language>java</language>
                 <body>this.workLoad = workLoad;
  this.numChannels = numChannels;
@@ -6899,39 +7169,51 @@ coordinator
   </body>
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUTBV9kHEe62JKYDT7qmHQ" name="toWorkload" specification="_FF9DUNkHEe62JKYDT7qmHQ">
-                <ownedParameter xmi:id="_FUTBWNkHEe62JKYDT7qmHQ" type="_FGGNQNkHEe62JKYDT7qmHQ" direction="return"/>
+                <ownedParameter xmi:id="_FUTBWNkHEe62JKYDT7qmHQ" type="_FGGNQNkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
+                </ownedParameter>
                 <language>java</language>
                 <body>return workLoad;
   </body>
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUTBWdkHEe62JKYDT7qmHQ" name="toProgram" specification="_FF9qY9kHEe62JKYDT7qmHQ">
-                <ownedParameter xmi:id="_FUTBWtkHEe62JKYDT7qmHQ" type="_FG76wNkHEe62JKYDT7qmHQ" direction="return"/>
+                <ownedParameter xmi:id="_FUTBWtkHEe62JKYDT7qmHQ" type="_FG76wNkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
+                </ownedParameter>
                 <language>java</language>
                 <body>return program;
   </body>
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUToYNkHEe62JKYDT7qmHQ" name="toReliabilityAnalysis" specification="_FF-RctkHEe62JKYDT7qmHQ">
-                <ownedParameter xmi:id="_FUToYdkHEe62JKYDT7qmHQ" type="_FFS8ANkHEe62JKYDT7qmHQ" direction="return"/>
+                <ownedParameter xmi:id="_FUToYdkHEe62JKYDT7qmHQ" type="_FFS8ANkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
+                </ownedParameter>
                 <language>java</language>
                 <body>ra = new ReliabilityAnalysis(program);
  return ra;
   </body>
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUToYtkHEe62JKYDT7qmHQ" name="toSimulator" specification="_FF-4gNkHEe62JKYDT7qmHQ">
-                <ownedParameter xmi:id="_FUToY9kHEe62JKYDT7qmHQ" type="_FFg-c9kHEe62JKYDT7qmHQ" direction="return"/>
+                <ownedParameter xmi:id="_FUToY9kHEe62JKYDT7qmHQ" type="_FFg-c9kHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
+                </ownedParameter>
                 <language>java</language>
                 <body>return null;
   </body>
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUToZNkHEe62JKYDT7qmHQ" name="toLatencyAnalysis" specification="_FF_fkNkHEe62JKYDT7qmHQ">
-                <ownedParameter xmi:id="_FUToZdkHEe62JKYDT7qmHQ" type="_FEviYNkHEe62JKYDT7qmHQ" direction="return"/>
+                <ownedParameter xmi:id="_FUToZdkHEe62JKYDT7qmHQ" type="_FEviYNkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
+                </ownedParameter>
                 <language>java</language>
                 <body>la = new LatencyAnalysis(this);
  return la;
   </body>
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUToZtkHEe62JKYDT7qmHQ" name="toChannelAnalysis" specification="_FF_flNkHEe62JKYDT7qmHQ">
-                <ownedParameter xmi:id="_FUToZ9kHEe62JKYDT7qmHQ" type="_FD3YoNkHEe62JKYDT7qmHQ" direction="return"/>
+                <ownedParameter xmi:id="_FUToZ9kHEe62JKYDT7qmHQ" type="_FD3YoNkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
+                </ownedParameter>
                 <language>java</language>
                 <body>ca = new ChannelAnalysis(this);
  return ca;
@@ -6939,6 +7221,7 @@ coordinator
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUToaNkHEe62JKYDT7qmHQ" name="reliabilitiesMet" specification="_FGAGotkHEe62JKYDT7qmHQ">
                 <ownedParameter xmi:id="_FUToadkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
                 </ownedParameter>
                 <language>java</language>
@@ -6950,6 +7233,7 @@ coordinator
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUToatkHEe62JKYDT7qmHQ" name="deadlinesMet" specification="_FGAGp9kHEe62JKYDT7qmHQ">
                 <ownedParameter xmi:id="_FUToa9kHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
                 </ownedParameter>
                 <language>java</language>
@@ -6973,6 +7257,7 @@ coordinator
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUTocNkHEe62JKYDT7qmHQ" name="getNumFaults" specification="_FGAts9kHEe62JKYDT7qmHQ">
                 <ownedParameter xmi:id="_FUTocdkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
                 </ownedParameter>
                 <language>java</language>
@@ -6980,19 +7265,24 @@ coordinator
   </body>
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUUPcNkHEe62JKYDT7qmHQ" name="getMinPacketReceptionRate" specification="_FGBUwtkHEe62JKYDT7qmHQ">
-                <ownedParameter xmi:id="_FUUPcdkHEe62JKYDT7qmHQ" type="_FSH3ENkHEe62JKYDT7qmHQ" direction="return"/>
+                <ownedParameter xmi:id="_FUUPcdkHEe62JKYDT7qmHQ" type="_FSH3ENkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
+                </ownedParameter>
                 <language>java</language>
                 <body>return workLoad.getMinPacketReceptionRate();
   </body>
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUUPctkHEe62JKYDT7qmHQ" name="getE2e" specification="_FGBUxtkHEe62JKYDT7qmHQ">
-                <ownedParameter xmi:id="_FUUPc9kHEe62JKYDT7qmHQ" type="_FSH3ENkHEe62JKYDT7qmHQ" direction="return"/>
+                <ownedParameter xmi:id="_FUUPc9kHEe62JKYDT7qmHQ" type="_FSH3ENkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
+                </ownedParameter>
                 <language>java</language>
                 <body>return workLoad.getE2e();
   </body>
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUUPdNkHEe62JKYDT7qmHQ" name="getName" specification="_FGB709kHEe62JKYDT7qmHQ">
                 <ownedParameter xmi:id="_FUUPddkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <language>java</language>
@@ -7001,6 +7291,7 @@ coordinator
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUUPdtkHEe62JKYDT7qmHQ" name="getSchedulerName" specification="_FGCi5NkHEe62JKYDT7qmHQ">
                 <ownedParameter xmi:id="_FUUPd9kHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <language>java</language>
@@ -7009,6 +7300,7 @@ coordinator
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUUPeNkHEe62JKYDT7qmHQ" name="getNumTransmissions" specification="_FGDJ8tkHEe62JKYDT7qmHQ">
                 <ownedParameter xmi:id="_FUUPedkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
                 </ownedParameter>
                 <language>java</language>
@@ -7017,10 +7309,46 @@ coordinator
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUUPetkHEe62JKYDT7qmHQ" name="getOptimizationFlag" specification="_FGDJ99kHEe62JKYDT7qmHQ">
                 <ownedParameter xmi:id="_FUUPe9kHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
                 </ownedParameter>
                 <language>java</language>
                 <body>return program.getOptimizationFlag();
+  </body>
+              </ownedBehavior>
+              <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_d89FAAnOEe-OhIVoF_QKXw" name="main" specification="_d8zUAAnOEe-OhIVoF_QKXw">
+                <ownedParameter xmi:id="_d89FAQnOEe-OhIVoF_QKXw" name="args">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                  <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_d89FAgnOEe-OhIVoF_QKXw" value="*"/>
+                </ownedParameter>
+                <language>java</language>
+                <body>// Initialize necessary components
+   FileManager fileManager = new FileManager(); // Ensure this is properly implemented
+   WorkLoad workLoad = new WorkLoad(0.9, 0.99, &quot;ExampleX.txt&quot;); // Example parameters
+   Integer numChannels = 16; // Example channel number
+   ScheduleChoices scheduleChoice = ScheduleChoices.PRIORITY; // Example schedule choice
+
+   // Initialize the WarpSystem with the workload
+   WarpSystem warpSystem = new WarpSystem(workLoad, numChannels, scheduleChoice);
+
+   // Channel Analysis and Visualization
+   ChannelAnalysis channelAnalysis = warpSystem.toChannelAnalysis();
+   System.out.println(&quot;Channel conflicts detected: &quot; + channelAnalysis.isChannelConflict());
+
+   // Initialize visualization with proper FileManager
+   ChannelVisualization visualization = new ChannelVisualization(warpSystem);
+
+   // Optionally, generate visualization data (for testing or direct output)
+   String[][] visualizationData = visualization.createVisualizationData();
+   for (String[] row : visualizationData) {
+       for (String data : row) {
+           System.out.print(data + &quot;\t&quot;);
+       }
+       System.out.println();
+   }
+
+   // Create the visualization file
+   visualization.createVisualizationData(); // Ensure this method properly writes to a file
   </body>
               </ownedBehavior>
               <ownedOperation xmi:id="_FF9DUNkHEe62JKYDT7qmHQ" name="toWorkload" method="_FUTBV9kHEe62JKYDT7qmHQ">
@@ -7101,9 +7429,15 @@ coordinator
                 </ownedParameter>
                 <ownedParameter xmi:id="_FSSPI9kHEe62JKYDT7qmHQ" name="choice" type="_FSRBANkHEe62JKYDT7qmHQ"/>
               </ownedOperation>
+              <ownedOperation xmi:id="_d8zUAAnOEe-OhIVoF_QKXw" name="main" isStatic="true" method="_d89FAAnOEe-OhIVoF_QKXw">
+                <ownedParameter xmi:id="_d8z7EAnOEe-OhIVoF_QKXw" name="args">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                  <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_d8z7EQnOEe-OhIVoF_QKXw" value="*"/>
+                </ownedParameter>
+              </ownedOperation>
             </packagedElement>
             <packagedElement xmi:type="uml:Class" xmi:id="_FGGNQNkHEe62JKYDT7qmHQ" name="WorkLoad">
-              <ownedComment xmi:id="_FUvtQNkHEe62JKYDT7qmHQ">
+              <ownedComment xmi:id="_d9BWcQnOEe-OhIVoF_QKXw">
                 <body>Build the nodes and flows for the workload described in the workload description file, whose name
 is passed into the Constructor via the parameter inputFileName. Good default values for the
 constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second constructor is used.
@@ -7165,7 +7499,9 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
                 <ownedParameter xmi:id="_FUU2g9kHEe62JKYDT7qmHQ" name="inputFileName">
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
-                <ownedParameter xmi:id="_FUU2hNkHEe62JKYDT7qmHQ" type="_FGGNQNkHEe62JKYDT7qmHQ" direction="return"/>
+                <ownedParameter xmi:id="_FUU2hNkHEe62JKYDT7qmHQ" type="_FGGNQNkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
+                </ownedParameter>
                 <language>java</language>
                 <body>super(inputFileName);
  setDefaultParameters();
@@ -7187,7 +7523,9 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
                 <ownedParameter xmi:id="_FUU2idkHEe62JKYDT7qmHQ" name="inputFileName">
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
-                <ownedParameter xmi:id="_FUU2itkHEe62JKYDT7qmHQ" type="_FGGNQNkHEe62JKYDT7qmHQ" direction="return"/>
+                <ownedParameter xmi:id="_FUU2itkHEe62JKYDT7qmHQ" type="_FGGNQNkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
+                </ownedParameter>
                 <language>java</language>
                 <body>super(inputFileName);
  setDefaultParameters();
@@ -7214,13 +7552,16 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
   </body>
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUU2jNkHEe62JKYDT7qmHQ" name="getE2e" specification="_FGICcdkHEe62JKYDT7qmHQ">
-                <ownedParameter xmi:id="_FUU2jdkHEe62JKYDT7qmHQ" type="_FSH3ENkHEe62JKYDT7qmHQ" direction="return"/>
+                <ownedParameter xmi:id="_FUU2jdkHEe62JKYDT7qmHQ" type="_FSH3ENkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
+                </ownedParameter>
                 <language>java</language>
                 <body>return e2e;
   </body>
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUU2jtkHEe62JKYDT7qmHQ" name="getIntForFlowNames" specification="_FGIpgNkHEe62JKYDT7qmHQ">
                 <ownedParameter xmi:id="_FUU2j9kHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
                 </ownedParameter>
                 <language>java</language>
@@ -7229,6 +7570,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUU2kNkHEe62JKYDT7qmHQ" name="getName" specification="_FGIpgtkHEe62JKYDT7qmHQ">
                 <ownedParameter xmi:id="_FUU2kdkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <language>java</language>
@@ -7243,6 +7585,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUVdkNkHEe62JKYDT7qmHQ" name="getMaxPhase" specification="_FGIphNkHEe62JKYDT7qmHQ">
                 <ownedParameter xmi:id="_FUVdkdkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
                 </ownedParameter>
                 <language>java</language>
@@ -7252,6 +7595,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUVdktkHEe62JKYDT7qmHQ" name="getMinPeriod" specification="_FGJQkNkHEe62JKYDT7qmHQ">
                 <ownedParameter xmi:id="_FUVdk9kHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
                 </ownedParameter>
                 <language>java</language>
@@ -7299,6 +7643,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <ownedParameter xmi:id="_FUVdn9kHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
                 </ownedParameter>
                 <language>java</language>
@@ -7336,6 +7681,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUVdotkHEe62JKYDT7qmHQ" name="isIntForNodeNames" specification="_FGKesNkHEe62JKYDT7qmHQ">
                 <ownedParameter xmi:id="_FUVdo9kHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
                 </ownedParameter>
                 <language>java</language>
@@ -7345,6 +7691,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUWEoNkHEe62JKYDT7qmHQ" name="isIntForFlowNames" specification="_FGKestkHEe62JKYDT7qmHQ">
                 <ownedParameter xmi:id="_FUWEodkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
                 </ownedParameter>
                 <language>java</language>
@@ -7390,6 +7737,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <ownedParameter xmi:id="_FUWEqNkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
                 </ownedParameter>
                 <language>java</language>
@@ -7459,6 +7807,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <ownedParameter xmi:id="_FUWEt9kHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
                 </ownedParameter>
                 <language>java</language>
@@ -7471,6 +7820,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <ownedParameter xmi:id="_FUWrstkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
                 </ownedParameter>
                 <language>java</language>
@@ -7483,6 +7833,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <ownedParameter xmi:id="_FUWrtdkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
                 </ownedParameter>
                 <language>java</language>
@@ -7495,6 +7846,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <ownedParameter xmi:id="_FUWruNkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
                 </ownedParameter>
                 <language>java</language>
@@ -7507,6 +7859,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <ownedParameter xmi:id="_FUWru9kHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
                 </ownedParameter>
                 <language>java</language>
@@ -7519,6 +7872,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <ownedParameter xmi:id="_FUWrvtkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
                 </ownedParameter>
                 <language>java</language>
@@ -7601,6 +7955,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
                 </ownedParameter>
                 <ownedParameter xmi:id="_FUXSyNkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
                 </ownedParameter>
                 <language>java</language>
@@ -7618,6 +7973,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
                 </ownedParameter>
                 <ownedParameter xmi:id="_FUXSzNkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
                 </ownedParameter>
                 <language>java</language>
@@ -7687,7 +8043,9 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUXS0dkHEe62JKYDT7qmHQ" name="getFixedTxPerLinkAndTotalTxCost" specification="_FQ5IANkHEe62JKYDT7qmHQ">
                 <ownedParameter xmi:id="_FUXS0tkHEe62JKYDT7qmHQ" name="flow" type="_FEY9ENkHEe62JKYDT7qmHQ"/>
-                <ownedParameter xmi:id="_FUXS09kHEe62JKYDT7qmHQ" type="_FPrnENkHEe62JKYDT7qmHQ" direction="return"/>
+                <ownedParameter xmi:id="_FUXS09kHEe62JKYDT7qmHQ" type="_FPrnENkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
+                </ownedParameter>
                 <language>java</language>
                 <body>var nodesInFlow = flow.nodes;
  var nNodesInFlow = nodesInFlow.size();
@@ -7716,7 +8074,9 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
                 <ownedParameter xmi:id="_FUX51NkHEe62JKYDT7qmHQ" name="optimizationRequested">
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
                 </ownedParameter>
-                <ownedParameter xmi:id="_FUX51dkHEe62JKYDT7qmHQ" type="_FPrnENkHEe62JKYDT7qmHQ" direction="return"/>
+                <ownedParameter xmi:id="_FUX51dkHEe62JKYDT7qmHQ" type="_FPrnENkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
+                </ownedParameter>
                 <language>java</language>
                 <body>var nodesInFlow = flow.nodes;
  var nNodesInFlow = nodesInFlow.size(); // The last entry will contain the worst-case cost of
@@ -7874,6 +8234,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUX51tkHEe62JKYDT7qmHQ" name="getNodeNamesOrderedAlphabetically" specification="_FGPXMNkHEe62JKYDT7qmHQ">
                 <ownedParameter xmi:id="_FUX519kHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                   <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_FUX52NkHEe62JKYDT7qmHQ" value="*"/>
                 </ownedParameter>
@@ -7913,7 +8274,9 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
                 <ownedParameter xmi:id="_FUX52tkHEe62JKYDT7qmHQ" name="flowName">
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
-                <ownedParameter xmi:id="_FUX529kHEe62JKYDT7qmHQ" type="_FEY9ENkHEe62JKYDT7qmHQ" direction="return"/>
+                <ownedParameter xmi:id="_FUX529kHEe62JKYDT7qmHQ" type="_FEY9ENkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
+                </ownedParameter>
                 <language>java</language>
                 <body>var flow = flows.get(flowName); // get the requested flow node
  if (flow == null) {// return empty node if not found
@@ -7925,6 +8288,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUX53NkHEe62JKYDT7qmHQ" name="getFlowNames" specification="_FGP-QNkHEe62JKYDT7qmHQ">
                 <ownedParameter xmi:id="_FUX53dkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                   <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_FUX53tkHEe62JKYDT7qmHQ" value="*"/>
                 </ownedParameter>
@@ -7938,6 +8302,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <ownedParameter xmi:id="_FUX54dkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
                 </ownedParameter>
                 <language>java</language>
@@ -7954,6 +8319,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <ownedParameter xmi:id="_FUX55NkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                   <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_FUX55dkHEe62JKYDT7qmHQ" value="*"/>
                 </ownedParameter>
@@ -7979,6 +8345,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUX55tkHEe62JKYDT7qmHQ" name="getHyperPeriod" specification="_FGQlVdkHEe62JKYDT7qmHQ">
                 <ownedParameter xmi:id="_FUX559kHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
                 </ownedParameter>
                 <language>java</language>
@@ -7999,6 +8366,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <ownedParameter xmi:id="_FUX56tkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
                 </ownedParameter>
                 <language>java</language>
@@ -8014,6 +8382,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <ownedParameter xmi:id="_FUYg4tkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
                   <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_FUYg49kHEe62JKYDT7qmHQ" value="*"/>
                 </ownedParameter>
@@ -8038,6 +8407,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUYg59kHEe62JKYDT7qmHQ" name="maxFlowLength" specification="_FGRMZdkHEe62JKYDT7qmHQ">
                 <ownedParameter xmi:id="_FUYg6NkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
                 </ownedParameter>
                 <language>java</language>
@@ -8059,45 +8429,39 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
   	ArrayList&lt;String> order = null;
   	String[] nodes = null;
   	
-  	//create the arraylist of ordered flows
-  	workload.setFlowsInDMorder();
-  	order = workload.getFlowNamesInPriorityOrder();
+	/*
+	 * //create the arraylist of ordered flows workload.setFlowsInDMorder(); order =
+	 * workload.getFlowNamesInPriorityOrder();
+	 * 
+	 * //print out name of file System.out.println(name); //iterate thru each flow
+	 * for (String flowName : order) { //fill in the nodes array with the nodes for
+	 * the flow nodes = workload.getNodesInFlow(flowName); //print out the info for
+	 * the flow in line System.out.print(flowName + &quot; &quot; + &quot;(&quot; +
+	 * workload.getFlowPriority(flowName)+ &quot;, &quot; + workload.getFlowPeriod(flowName)
+	 * +&quot;, &quot; + workload.getFlowDeadline(flowName) + &quot;, &quot; +
+	 * workload.getFlowPhase(flowName) + &quot;) : &quot;);
+	 * 
+	 * 
+	 * //print out the nodes with -> in between the first and last nodes for(int i =
+	 * 0; i &lt; nodes.length; i++) { System.out.print(nodes[i]); if(i+1 !=
+	 * nodes.length) { System.out.print(&quot; -> &quot;); } //go to next line for next flow
+	 * else { System.out.println(); } } }
+	 */
   	
-  	//print out name of file
- 	System.out.println(name);
- 	//iterate thru each flow
-  	for (String flowName : order) {
-  		//fill in the nodes array with the nodes for the flow
-  		nodes = workload.getNodesInFlow(flowName);
-  		//print out the info for the flow in line
-     System.out.print(flowName + &quot; &quot; + &quot;(&quot; + workload.getFlowPriority(flowName)+ &quot;, &quot; + 
-  		workload.getFlowPeriod(flowName) +&quot;, &quot; + workload.getFlowDeadline(flowName) + &quot;, &quot; + 
-     workload.getFlowPhase(flowName) + &quot;) : &quot;);
-     
-     
-     //print out the nodes with -> in between the first and last nodes
-     for(int i = 0; i &lt; nodes.length; i++) {
-     	System.out.print(nodes[i]);
-     	if(i+1 != nodes.length) {
-     		System.out.print(&quot; -> &quot;);
-     	}
-     	//go to next line for next flow
-     	else {
-     		System.out.println();
-     	}
-     }
- }
+  	
+  	
+  	
   </body>
               </ownedBehavior>
               <ownedOperation xmi:id="_FGICcNkHEe62JKYDT7qmHQ" name="setDefaultParameters" visibility="private" method="_FUU2i9kHEe62JKYDT7qmHQ"/>
               <ownedOperation xmi:id="_FGICcdkHEe62JKYDT7qmHQ" name="getE2e" method="_FUU2jNkHEe62JKYDT7qmHQ">
-                <ownedComment xmi:id="_FUwUU9kHEe62JKYDT7qmHQ">
+                <ownedComment xmi:id="_d9BWdAnOEe-OhIVoF_QKXw">
                   <body>@return the e2e</body>
                 </ownedComment>
                 <ownedParameter xmi:id="_FSUraNkHEe62JKYDT7qmHQ" type="_FSH3ENkHEe62JKYDT7qmHQ" direction="return"/>
               </ownedOperation>
               <ownedOperation xmi:id="_FGIpgNkHEe62JKYDT7qmHQ" name="getIntForFlowNames" method="_FUU2jtkHEe62JKYDT7qmHQ">
-                <ownedComment xmi:id="_FUwUVNkHEe62JKYDT7qmHQ">
+                <ownedComment xmi:id="_d9BWdQnOEe-OhIVoF_QKXw">
                   <body>@return the intForFlowNames</body>
                 </ownedComment>
                 <ownedParameter xmi:id="_FGIpgdkHEe62JKYDT7qmHQ" direction="return">
@@ -8105,7 +8469,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
                 </ownedParameter>
               </ownedOperation>
               <ownedOperation xmi:id="_FGIpgtkHEe62JKYDT7qmHQ" name="getName" method="_FUU2kNkHEe62JKYDT7qmHQ">
-                <ownedComment xmi:id="_FUwUVdkHEe62JKYDT7qmHQ">
+                <ownedComment xmi:id="_d9BWdgnOEe-OhIVoF_QKXw">
                   <body>@return the name</body>
                 </ownedComment>
                 <ownedParameter xmi:id="_FGIpg9kHEe62JKYDT7qmHQ" direction="return">
@@ -8113,7 +8477,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
                 </ownedParameter>
               </ownedOperation>
               <ownedOperation xmi:id="_FGIphNkHEe62JKYDT7qmHQ" name="getMaxPhase" method="_FUVdkNkHEe62JKYDT7qmHQ">
-                <ownedComment xmi:id="_FUwUV9kHEe62JKYDT7qmHQ">
+                <ownedComment xmi:id="_d9BWeAnOEe-OhIVoF_QKXw">
                   <body>@return the maximum phase of all flows</body>
                 </ownedComment>
                 <ownedParameter xmi:id="_FGIphdkHEe62JKYDT7qmHQ" direction="return">
@@ -8121,7 +8485,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
                 </ownedParameter>
               </ownedOperation>
               <ownedOperation xmi:id="_FGJQkNkHEe62JKYDT7qmHQ" name="getMinPeriod" method="_FUVdktkHEe62JKYDT7qmHQ">
-                <ownedComment xmi:id="_FUwUWNkHEe62JKYDT7qmHQ">
+                <ownedComment xmi:id="_d9BWeQnOEe-OhIVoF_QKXw">
                   <body>@return the minimum period of all flows</body>
                 </ownedComment>
                 <ownedParameter xmi:id="_FGJQkdkHEe62JKYDT7qmHQ" direction="return">
@@ -8129,7 +8493,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
                 </ownedParameter>
               </ownedOperation>
               <ownedOperation xmi:id="_FGJQktkHEe62JKYDT7qmHQ" name="setIntForFlowNames" method="_FUVdltkHEe62JKYDT7qmHQ">
-                <ownedComment xmi:id="_FUwUWtkHEe62JKYDT7qmHQ">
+                <ownedComment xmi:id="_d9B9gQnOEe-OhIVoF_QKXw">
                   <body>@param intForFlowNames the intForFlowNames to set</body>
                 </ownedComment>
                 <ownedParameter xmi:id="_FGJQk9kHEe62JKYDT7qmHQ" name="intForFlowNames">
@@ -8137,7 +8501,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
                 </ownedParameter>
               </ownedOperation>
               <ownedOperation xmi:id="_FGJQlNkHEe62JKYDT7qmHQ" name="setName" method="_FUVdmNkHEe62JKYDT7qmHQ">
-                <ownedComment xmi:id="_FUwUW9kHEe62JKYDT7qmHQ">
+                <ownedComment xmi:id="_d9B9ggnOEe-OhIVoF_QKXw">
                   <body>@param name the name to set</body>
                 </ownedComment>
                 <ownedParameter xmi:id="_FGJQldkHEe62JKYDT7qmHQ" name="name">
@@ -8145,7 +8509,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
                 </ownedParameter>
               </ownedOperation>
               <ownedOperation xmi:id="_FGJ3oNkHEe62JKYDT7qmHQ" name="setNodeChannel" method="_FUVdmtkHEe62JKYDT7qmHQ">
-                <ownedComment xmi:id="_FUwUXNkHEe62JKYDT7qmHQ">
+                <ownedComment xmi:id="_d9B9gwnOEe-OhIVoF_QKXw">
                   <body>@param name the node whose channel is to be set
    * @param channel the channel to set</body>
                 </ownedComment>
@@ -8157,7 +8521,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
                 </ownedParameter>
               </ownedOperation>
               <ownedOperation xmi:id="_FGJ3o9kHEe62JKYDT7qmHQ" name="getNodeChannel" method="_FUVdndkHEe62JKYDT7qmHQ">
-                <ownedComment xmi:id="_FUwUXdkHEe62JKYDT7qmHQ">
+                <ownedComment xmi:id="_d9B9hAnOEe-OhIVoF_QKXw">
                   <body>@return the node channel</body>
                 </ownedComment>
                 <ownedParameter xmi:id="_FGJ3pNkHEe62JKYDT7qmHQ" name="name">
@@ -8191,7 +8555,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
                 </ownedParameter>
               </ownedOperation>
               <ownedOperation xmi:id="_FGKet9kHEe62JKYDT7qmHQ" name="getFlowPriority" method="_FUWEpdkHEe62JKYDT7qmHQ">
-                <ownedComment xmi:id="_FUwUXtkHEe62JKYDT7qmHQ">
+                <ownedComment xmi:id="_d9B9hQnOEe-OhIVoF_QKXw">
                   <body>Retrieves the priority of a specified node within a given flow.
    *
    * @param flowName The name of the flow in which the node's priority is to be determined.
@@ -8209,7 +8573,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
                 </ownedParameter>
               </ownedOperation>
               <ownedOperation xmi:id="_FGLFw9kHEe62JKYDT7qmHQ" name="setFlowPriority" method="_FUWEqdkHEe62JKYDT7qmHQ">
-                <ownedComment xmi:id="_FUw7YNkHEe62JKYDT7qmHQ">
+                <ownedComment xmi:id="_d9B9hgnOEe-OhIVoF_QKXw">
                   <body>Sets the priority of a specified flow.
    *
    * @param flowName The name of the flow for which the priority is to be set.
@@ -8255,7 +8619,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
                 </ownedParameter>
               </ownedOperation>
               <ownedOperation xmi:id="_FGMT4dkHEe62JKYDT7qmHQ" name="getFlowPriority" method="_FUWrsNkHEe62JKYDT7qmHQ">
-                <ownedComment xmi:id="_FUw7YdkHEe62JKYDT7qmHQ">
+                <ownedComment xmi:id="_d9B9hwnOEe-OhIVoF_QKXw">
                   <body>Retrieves the priority of a specified flow.
    *
    * @param flowName The name of the flow for which the priority is to be retrieved.
@@ -8277,7 +8641,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
                 </ownedParameter>
               </ownedOperation>
               <ownedOperation xmi:id="_FGM68NkHEe62JKYDT7qmHQ" name="getFlowDeadline" method="_FUWrttkHEe62JKYDT7qmHQ">
-                <ownedComment xmi:id="_FUw7YtkHEe62JKYDT7qmHQ">
+                <ownedComment xmi:id="_d9B9iAnOEe-OhIVoF_QKXw">
                   <body>Retrieves the deadline of a specified flow.
    *
    * @param flowName The name of the flow for which the deadline is to be retrieved.
@@ -8307,19 +8671,19 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
                 </ownedParameter>
               </ownedOperation>
               <ownedOperation xmi:id="_FGNiA9kHEe62JKYDT7qmHQ" name="setFlowsInPriorityOrder" method="_FUWrv9kHEe62JKYDT7qmHQ">
-                <ownedComment xmi:id="_FUw7Y9kHEe62JKYDT7qmHQ">
+                <ownedComment xmi:id="_d9B9iQnOEe-OhIVoF_QKXw">
                   <body>Sets the flows in priority order by first sorting by index, then sorting by primary key. 
    * Creates an array list with the names in requested order.</body>
                 </ownedComment>
               </ownedOperation>
               <ownedOperation xmi:id="_FGNiBNkHEe62JKYDT7qmHQ" name="setFlowsInDMorder" method="_FUXSwNkHEe62JKYDT7qmHQ">
-                <ownedComment xmi:id="_FUw7ZNkHEe62JKYDT7qmHQ">
+                <ownedComment xmi:id="_d9B9ignOEe-OhIVoF_QKXw">
                   <body>sorts the flows in deadline monotonic order.
    * creates an array list of the names in that order.</body>
                 </ownedComment>
               </ownedOperation>
               <ownedOperation xmi:id="_FGNiBdkHEe62JKYDT7qmHQ" name="setFlowsInRMorder" method="_FUXSwdkHEe62JKYDT7qmHQ">
-                <ownedComment xmi:id="_FUw7ZdkHEe62JKYDT7qmHQ">
+                <ownedComment xmi:id="_d9B9iwnOEe-OhIVoF_QKXw">
                   <body>sorts the flows in rate monotonic order.
    * creates an array list of the names in that order.</body>
                 </ownedComment>
@@ -8389,7 +8753,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
                 </ownedParameter>
               </ownedOperation>
               <ownedOperation xmi:id="_FGQlUNkHEe62JKYDT7qmHQ" name="getNodesInFlow" method="_FUX54tkHEe62JKYDT7qmHQ">
-                <ownedComment xmi:id="_FUw7ZtkHEe62JKYDT7qmHQ">
+                <ownedComment xmi:id="_d9B9jAnOEe-OhIVoF_QKXw">
                   <body>gets the nodes in the flow in the given order
    *
    * @param flowName The name of the flow to get nodes
@@ -8450,7 +8814,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
                 <eAnnotations xmi:id="_FSUEVNkHEe62JKYDT7qmHQ" source="http://www.eclipse.org/uml2/2.0.0/UML">
                   <details xmi:id="_FSUEVdkHEe62JKYDT7qmHQ" key="create"/>
                 </eAnnotations>
-                <ownedComment xmi:id="_FUwUUdkHEe62JKYDT7qmHQ">
+                <ownedComment xmi:id="_d9BWcgnOEe-OhIVoF_QKXw">
                   <body>Constructs a WorkLoad instance
    *
    * @param m minimum packet reception rate.
@@ -8468,7 +8832,7 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
                 <eAnnotations xmi:id="_FSUrZdkHEe62JKYDT7qmHQ" source="http://www.eclipse.org/uml2/2.0.0/UML">
                   <details xmi:id="_FSUrZtkHEe62JKYDT7qmHQ" key="create"/>
                 </eAnnotations>
-                <ownedComment xmi:id="_FUwUUtkHEe62JKYDT7qmHQ">
+                <ownedComment xmi:id="_d9BWcwnOEe-OhIVoF_QKXw">
                   <body>Constructs a WorkLoad instance
    *
    * @param m minimum packet reception rate.
@@ -8487,13 +8851,13 @@ constructors are m = 0.9, e2e = 0.99, and numFaults = 1 when the second construc
                 <ownedParameter xmi:id="_FSUrZ9kHEe62JKYDT7qmHQ" type="_FGGNQNkHEe62JKYDT7qmHQ" direction="return"/>
               </ownedOperation>
               <ownedOperation xmi:id="_FSVScNkHEe62JKYDT7qmHQ" name="setMinPacketReceptionRate" method="_FUU2ktkHEe62JKYDT7qmHQ">
-                <ownedComment xmi:id="_FUwUVtkHEe62JKYDT7qmHQ">
+                <ownedComment xmi:id="_d9BWdwnOEe-OhIVoF_QKXw">
                   <body>@param minPacketReceptionRate the minPacketReceptionRate to set</body>
                 </ownedComment>
                 <ownedParameter xmi:id="_FSVScdkHEe62JKYDT7qmHQ" name="minPacketReceptionRate" type="_FSH3ENkHEe62JKYDT7qmHQ"/>
               </ownedOperation>
               <ownedOperation xmi:id="_FSVSctkHEe62JKYDT7qmHQ" name="setE2e" method="_FUVdlNkHEe62JKYDT7qmHQ">
-                <ownedComment xmi:id="_FUwUWdkHEe62JKYDT7qmHQ">
+                <ownedComment xmi:id="_d9B9gAnOEe-OhIVoF_QKXw">
                   <body>@param e2e the e2e to set</body>
                 </ownedComment>
                 <ownedParameter xmi:id="_FSVSc9kHEe62JKYDT7qmHQ" name="e2e" type="_FSH3ENkHEe62JKYDT7qmHQ"/>
@@ -9230,8 +9594,9 @@ Description object.
               </ownedOperation>
             </packagedElement>
             <packagedElement xmi:type="uml:Class" xmi:id="_FGi5MNkHEe62JKYDT7qmHQ" name="VisualizationImplementation">
-              <ownedComment xmi:id="_FUyJidkHEe62JKYDT7qmHQ">
-                <body>implements the visualization aspects of the WARP system
+              <ownedComment xmi:id="_d9AvZQnOEe-OhIVoF_QKXw">
+                <body>This class implements the Visualization interface, creating visualizations 
+based on provided data.
 
 @author sgoddard
 @version 1.5</body>
@@ -9265,13 +9630,20 @@ Description object.
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <ownedParameter xmi:id="_FUbkNNkHEe62JKYDT7qmHQ" name="choice" type="_FSayANkHEe62JKYDT7qmHQ"/>
-                <ownedParameter xmi:id="_FUbkNdkHEe62JKYDT7qmHQ" type="_FGi5MNkHEe62JKYDT7qmHQ" direction="return"/>
+                <ownedParameter xmi:id="_FUbkNdkHEe62JKYDT7qmHQ" type="_FGi5MNkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
+                </ownedParameter>
                 <language>java</language>
-                <body>this.fm = new FileManager();
+                <body>// Initialize a FileManager to handle file opereations
+ this.fm = new FileManager();
+ // Store the provided WARP system for reference.
  this.warp = warp;
+ // Extract the input file name from the WARP system's workLoad.
  inputFileName = warp.toWorkload().getInputFileName();
+ // Create a template for creating visualization file names.
  this.fileNameTemplate = createFileNameTemplate(outputDirectory);
  visualizationObject = null;
+ // Initiate the visualization creation process based on the specified choice.
  createVisualization(choice);
   </body>
               </ownedBehavior>
@@ -9281,19 +9653,28 @@ Description object.
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <ownedParameter xmi:id="_FUbkOdkHEe62JKYDT7qmHQ" name="choice" type="_FSbZFdkHEe62JKYDT7qmHQ"/>
-                <ownedParameter xmi:id="_FUbkOtkHEe62JKYDT7qmHQ" type="_FGi5MNkHEe62JKYDT7qmHQ" direction="return"/>
+                <ownedParameter xmi:id="_FUbkOtkHEe62JKYDT7qmHQ" type="_FGi5MNkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
+                </ownedParameter>
                 <language>java</language>
-                <body>this.fm = new FileManager();
+                <body>// Initialize a FileManager to handle file opereations.
+ this.fm = new FileManager();
+ // Store the workLoad for reference.
  this.workLoad = workLoad;
+ // Extract the input file name from the workLoad.
  inputFileName = workLoad.getInputFileName();
+ // Create a template for creating visualization file names.
  this.fileNameTemplate = createFileNameTemplate(outputDirectory);
  visualizationObject = null;
+ // Initiate the visualization creation process based on the specified choice.
  createVisualization(choice);
   </body>
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUbkO9kHEe62JKYDT7qmHQ" name="toDisplay" specification="_FGkHUNkHEe62JKYDT7qmHQ">
                 <language>java</language>
                 <body>window = visualizationObject.displayVisualization();
+ 
+ // If a window object is returned (indicating a visual display), make it visible.
  if (window != null) {
    window.setVisible();
  }
@@ -9306,6 +9687,7 @@ Description object.
               </ownedBehavior>
               <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_FUcLQNkHEe62JKYDT7qmHQ" name="toString" specification="_FGkuY9kHEe62JKYDT7qmHQ">
                 <ownedParameter xmi:id="_FUcLQdkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <language>java</language>
@@ -9317,40 +9699,48 @@ Description object.
                 <language>java</language>
                 <body>switch (choice) { // select the requested visualization
    case SOURCE:
+ 	// Creates ProgramVisualization if source is selected.
      createVisualization(new ProgramVisualization(warp));
      break;
 
    case RELIABILITIES:
      // TODO Implement Reliability Analysis Visualization
+ 	// Creates a visualization for reliability analysis.
      createVisualization(new ReliabilityVisualization(warp));
      break;
 
    case SIMULATOR_INPUT:
      // TODO Implement Simulator Input Visualization
+ 	// Creates a visualization for simulator input.
      createVisualization(new NotImplentedVisualization(&quot;SimInputNotImplemented&quot;));
      break;
 
    case LATENCY:
      // TODO Implement Latency Analysis Visualization
+ 	// Creates a visualization latency analysis.
      createVisualization(new LatencyVisualization(warp));
      break;
 
    case CHANNEL:
      // TODO Implement Channel Analysis Visualization
+ 	// Creates a visualization for Channel analysis.
      createVisualization(new ChannelVisualization(warp));
      break;
 
    case LATENCY_REPORT:
+ 	// Creates a report visualization for latency analysis.
      createVisualization(new ReportVisualization(fm, warp,
          new LatencyAnalysis(warp).latencyReport(), &quot;Latency&quot;));
      break;
 
    case DEADLINE_REPORT:
+ 	// Creates a report visualization for deadline misses.
      createVisualization(
          new ReportVisualization(fm, warp, warp.toProgram().deadlineMisses(), &quot;DeadlineMisses&quot;));
      break;
 
    default:
+ 	// Creates a default visualization if none of the previous choices were selected.
      createVisualization(new NotImplentedVisualization(&quot;UnexpectedChoice&quot;));
      break;
  }
@@ -9362,18 +9752,22 @@ Description object.
                 <body>switch (choice) { // select the requested visualization
    case COMUNICATION_GRAPH:
      // createWarpVisualization();
+ 	// Creates communication graph if selected.
      createVisualization(new CommunicationGraph(fm, workLoad));
      break;
 
    case GRAPHVIZ:
+ 	// Creates GraphViz if selected.
      createVisualization(new GraphViz(fm, workLoad.toString()));
      break;
 
    case INPUT_GRAPH:
+ 	// Uses the workLoad as the visualization if input graph is selected.
      createVisualization(workLoad);
      break;
 
    default:
+ 	// Creates a default visualization if none of the previous choices were selected.
      createVisualization(new NotImplentedVisualization(&quot;UnexpectedChoice&quot;));
      break;
  }
@@ -9394,17 +9788,22 @@ Description object.
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <ownedParameter xmi:id="_FUcLStkHEe62JKYDT7qmHQ" direction="return">
+                  <name xsi:nil="true"/>
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
                 </ownedParameter>
                 <language>java</language>
                 <body>String fileNameTemplate;
+ // Get the base working directory from the FileManager.
  var workingDirectory = fm.getBaseDirectory();
+ // Create a new directory within the working directory if it doesn't exist.
  var newDirectory = fm.createDirectory(workingDirectory, outputDirectory);
  // Now create the fileNameTemplate using full output path and input filename
  if (inputFileName.contains(&quot;/&quot;)) {
+   // Extract the base file name if the input file path includes separators.
    var index = inputFileName.lastIndexOf(&quot;/&quot;) + 1;
    fileNameTemplate = newDirectory + File.separator + inputFileName.substring(index);
  } else {
+   // Append the input file name if there are no path separators.
    fileNameTemplate = newDirectory + File.separator + inputFileName;
  }
  return fileNameTemplate;
@@ -9418,11 +9817,11 @@ Description object.
                 </ownedParameter>
               </ownedOperation>
               <ownedOperation xmi:id="_FGlVcNkHEe62JKYDT7qmHQ" name="createFileNameTemplate" visibility="private" method="_FUcLSNkHEe62JKYDT7qmHQ">
-                <ownedComment xmi:id="_FUyJjtkHEe62JKYDT7qmHQ">
-                  <body>creates a template for file names. and directory
-   *
-   * @param outputDirectory The directory to output files
-   * @return The template string for file names</body>
+                <ownedComment xmi:id="_d9AvagnOEe-OhIVoF_QKXw">
+                  <body>Creates a template for constructing visualization file names.
+   * 
+   * @param outputDirectory The directory where visualizations will be saved.
+   * @return A String representing the path and file name for visualizations.</body>
                 </ownedComment>
                 <ownedParameter xmi:id="_FGlVcdkHEe62JKYDT7qmHQ" name="outputDirectory">
                   <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
@@ -9435,13 +9834,12 @@ Description object.
                 <eAnnotations xmi:id="_FSbZEtkHEe62JKYDT7qmHQ" source="http://www.eclipse.org/uml2/2.0.0/UML">
                   <details xmi:id="_FSbZE9kHEe62JKYDT7qmHQ" key="create"/>
                 </eAnnotations>
-                <ownedComment xmi:id="_FUyJitkHEe62JKYDT7qmHQ">
-                  <body>creates a VisualizationImplementation instance for visualizations based on user
-   * choice. outputs to directory
-   *
-   * @param warp The WARP interface to visualize
-   * @param outputDirectory The directory to output files 
-   * @param choice The specific system choice</body>
+                <ownedComment xmi:id="_d9AvZgnOEe-OhIVoF_QKXw">
+                  <body>Initializes a new VisualizationImplementation object.
+   * 
+   * @param warp The WARP system to be visualized.
+   * @param outputDirectory The directory where visualizations will be saved.
+   * @param choice The type of visualization to be used.</body>
                 </ownedComment>
                 <ownedParameter xmi:id="_FSayA9kHEe62JKYDT7qmHQ" name="warp" type="_FFyrQNkHEe62JKYDT7qmHQ"/>
                 <ownedParameter xmi:id="_FSbZENkHEe62JKYDT7qmHQ" name="outputDirectory">
@@ -9454,13 +9852,13 @@ Description object.
                 <eAnnotations xmi:id="_FScAJdkHEe62JKYDT7qmHQ" source="http://www.eclipse.org/uml2/2.0.0/UML">
                   <details xmi:id="_FScAJtkHEe62JKYDT7qmHQ" key="create"/>
                 </eAnnotations>
-                <ownedComment xmi:id="_FUyJi9kHEe62JKYDT7qmHQ">
-                  <body>creates a VisualizationImplementation instance for visualizations based on user
-   * choice. outputs to directory
-   *
-   * @param workLoad The workload to visualize
-   * @param outputDirectory The directory to output files 
-   * @param choice The specific system choice</body>
+                <ownedComment xmi:id="_d9AvZwnOEe-OhIVoF_QKXw">
+                  <body>Initializes a new VisualizationImplementation object which will visualize a workLoad 
+   * based on a specified choice.
+   * 
+   * @param workLoad The workLoad to be visualized.
+   * @param outputDirectory The directory where visualizations will be saved.
+   * @param choice The type of visualization to be used.</body>
                 </ownedComment>
                 <ownedParameter xmi:id="_FScAItkHEe62JKYDT7qmHQ" name="workLoad" type="_FGGNQNkHEe62JKYDT7qmHQ"/>
                 <ownedParameter xmi:id="_FScAI9kHEe62JKYDT7qmHQ" name="outputDirectory">
@@ -9470,18 +9868,18 @@ Description object.
                 <ownedParameter xmi:id="_FScAJ9kHEe62JKYDT7qmHQ" type="_FGi5MNkHEe62JKYDT7qmHQ" direction="return"/>
               </ownedOperation>
               <ownedOperation xmi:id="_FScnMNkHEe62JKYDT7qmHQ" name="createVisualization" visibility="private" method="_FUcLQtkHEe62JKYDT7qmHQ">
-                <ownedComment xmi:id="_FUyJjNkHEe62JKYDT7qmHQ">
-                  <body>Creates a visualization based on the choice
-   *
-   * @param choice the SystemChoice of visualization to create.</body>
+                <ownedComment xmi:id="_d9AvaAnOEe-OhIVoF_QKXw">
+                  <body>Creates a visualization based on the given system choice.
+   * 
+   * @param choice The type of visualization to be used.</body>
                 </ownedComment>
                 <ownedParameter xmi:id="_FScnMdkHEe62JKYDT7qmHQ" name="choice" type="_FSayANkHEe62JKYDT7qmHQ"/>
               </ownedOperation>
               <ownedOperation xmi:id="_FScnMtkHEe62JKYDT7qmHQ" name="createVisualization" visibility="private" method="_FUcLRNkHEe62JKYDT7qmHQ">
-                <ownedComment xmi:id="_FUyJjdkHEe62JKYDT7qmHQ">
-                  <body>Creates a visualization based on the choice
-   *
-   * @param choice the WorkLoadChoice of visualization to create.</body>
+                <ownedComment xmi:id="_d9AvaQnOEe-OhIVoF_QKXw">
+                  <body>Creates visualization based on the specified choice.
+   * 
+   * @param choice The type of visualization to be used.</body>
                 </ownedComment>
                 <ownedParameter xmi:id="_FScnM9kHEe62JKYDT7qmHQ" name="choice" type="_FSbZFdkHEe62JKYDT7qmHQ"/>
               </ownedOperation>
@@ -14467,6 +14865,7 @@ reports deadline misses.
   <UMLLabProfile:LegacyStyledElement xmi:id="_FTyrAtkHEe62JKYDT7qmHQ" base_Element="_FTyrAdkHEe62JKYDT7qmHQ"/>
   <uml:OpaqueBehavior xmi:id="_FUTBUNkHEe62JKYDT7qmHQ" name="getNumChannels" specification="_FTWmI9kHEe62JKYDT7qmHQ">
     <ownedParameter xmi:id="_FUTBUdkHEe62JKYDT7qmHQ" direction="return">
+      <name xsi:nil="true"/>
       <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
     </ownedParameter>
     <language>java</language>
@@ -14552,4 +14951,28 @@ reports deadline misses.
   <UMLLabProfile:Patch xmi:id="_Gp0p0NkHEe62JKYDT7qmHQ" base_Element="_FFo6QNkHEe62JKYDT7qmHQ" patchText="@@ -134,26 +134,24 @@&#xA; ystemChoices&#xA;-()&#xA;  %7B%0A    SOURC&#xA;@@ -269,18 +269,16 @@&#xA; dChoices&#xA;-()&#xA;  %7B%0A    I&#xA;" conflicting="false"/>
   <UMLLabProfile:Patch xmi:id="_Gp138NkHEe62JKYDT7qmHQ" base_Element="_FGcykNkHEe62JKYDT7qmHQ" patchText="@@ -3639,22 +3639,25 @@&#xA; elected%0A&#xA;-public&#xA;+  private&#xA;  static &#xA;" conflicting="false"/>
   <UMLLabProfile:Generics xmi:id="_68AOgOvjEe6clOp_Juj9Kw" genericsValue="String" base_Element="_67_AZOvjEe6clOp_Juj9Kw"/>
+  <UMLLabProfile:Array xmi:id="_d8RvkwnOEe-OhIVoF_QKXw" dimensions="2" base_Element="_d8RvkAnOEe-OhIVoF_QKXw"/>
+  <UMLLabProfile:Array xmi:id="_d8UL0wnOEe-OhIVoF_QKXw" dimensions="2" base_Element="_d8UL0AnOEe-OhIVoF_QKXw"/>
+  <UMLLabProfile:Annotations xmi:id="_d8UL1AnOEe-OhIVoF_QKXw" base_Element="_d8UL0AnOEe-OhIVoF_QKXw">
+    <annotations xmi:id="_d8UL1QnOEe-OhIVoF_QKXw" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_d8Uy4QnOEe-OhIVoF_QKXw" base_Element="_d8UL1gnOEe-OhIVoF_QKXw">
+    <annotations xmi:id="_d8Uy4gnOEe-OhIVoF_QKXw" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Array xmi:id="_d8Uy5wnOEe-OhIVoF_QKXw" base_Element="_d8Uy5AnOEe-OhIVoF_QKXw"/>
+  <UMLLabProfile:Annotations xmi:id="_d8VZ8AnOEe-OhIVoF_QKXw" base_Element="_d8Uy5AnOEe-OhIVoF_QKXw">
+    <annotations xmi:id="_d8VZ8QnOEe-OhIVoF_QKXw" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_d8VZ9AnOEe-OhIVoF_QKXw" base_Element="_d8VZ8gnOEe-OhIVoF_QKXw">
+    <annotations xmi:id="_d8VZ9QnOEe-OhIVoF_QKXw" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_d8WBAAnOEe-OhIVoF_QKXw" base_Element="_d8VZ9gnOEe-OhIVoF_QKXw">
+    <annotations xmi:id="_d8WBAQnOEe-OhIVoF_QKXw" name="Override"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_d8qKEAnOEe-OhIVoF_QKXw" base_Element="_d8UL0AnOEe-OhIVoF_QKXw"/>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_d8qKEQnOEe-OhIVoF_QKXw" base_Element="_d8UL1gnOEe-OhIVoF_QKXw"/>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_d8qKEgnOEe-OhIVoF_QKXw" base_Element="_d8Uy5AnOEe-OhIVoF_QKXw"/>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_d8qxIAnOEe-OhIVoF_QKXw" base_Element="_d8VZ8gnOEe-OhIVoF_QKXw"/>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_d8qxIQnOEe-OhIVoF_QKXw" base_Element="_d8VZ9gnOEe-OhIVoF_QKXw"/>
+  <UMLLabProfile:Array xmi:id="_d8xe1QnOEe-OhIVoF_QKXw" dimensions="2" base_Element="_d8xe0QnOEe-OhIVoF_QKXw"/>
 </xmi:XMI>

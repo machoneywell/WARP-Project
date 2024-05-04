@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<com.yattasolutions.uml.diagrams.classifier:ClassDiagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:com.yattasolutions.diagrams="http://ns.yatta-solutions.com/umllab/diagrams/1.1.0" xmlns:com.yattasolutions.uml.diagrams.classifier="http://ns.yatta-solutions.com/umllab/diagrams/classifier/1.1.0" xmi:id="_odMmEAnNEe-qP_urwk4Ayw">
+  <modelElement href="ChannelAnalysis.uml#_pmUxUAnNEe-qP_urwk4Ayw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_yaWywAnNEe-qP_urwk4Ayw" targetItem="_yalcSQnNEe-qP_urwk4Ayw" sourceItem="_yZJ44AnNEe-qP_urwk4Ayw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_yaXZ0QnNEe-qP_urwk4Ayw" targetItem="_yalcWwnNEe-qP_urwk4Ayw" sourceItem="_yaXZ0AnNEe-qP_urwk4Ayw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_yaYA4QnNEe-qP_urwk4Ayw" targetItem="_yalcYAnNEe-qP_urwk4Ayw" sourceItem="_yaYA4AnNEe-qP_urwk4Ayw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_yabrQQnNEe-qP_urwk4Ayw" targetItem="_yalcZQnNEe-qP_urwk4Ayw" sourceItem="_yabrQAnNEe-qP_urwk4Ayw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_yacSUQnNEe-qP_urwk4Ayw" targetItem="_yalcawnNEe-qP_urwk4Ayw" sourceItem="_yacSUAnNEe-qP_urwk4Ayw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_yac5YQnNEe-qP_urwk4Ayw" targetItem="_yalcegnNEe-qP_urwk4Ayw" sourceItem="_yac5YAnNEe-qP_urwk4Ayw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_yadgcQnNEe-qP_urwk4Ayw" targetItem="_yalcfwnNEe-qP_urwk4Ayw" sourceItem="_yadgcAnNEe-qP_urwk4Ayw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_yaeHgQnNEe-qP_urwk4Ayw" targetItem="_yalchAnNEe-qP_urwk4Ayw" sourceItem="_yaeHgAnNEe-qP_urwk4Ayw"/>
+  <edges xsi:type="com.yattasolutions.diagrams:ConnectionVisual" xmi:id="_yaeukQnNEe-qP_urwk4Ayw" targetItem="_yalcjQnNEe-qP_urwk4Ayw" sourceItem="_yaeukAnNEe-qP_urwk4Ayw"/>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_yakOIAnNEe-qP_urwk4Ayw" source="_yalcSQnNEe-qP_urwk4Ayw">
+    <modelElement href="ChannelAnalysis.uml#_qJjaNAnNEe-qP_urwk4Ayw"/>
+    <stereotypes xmi:id="_yakOIQnNEe-qP_urwk4Ayw" name="Reference">
+      <modelElement href="ChannelAnalysis.uml#_qJkBQAnNEe-qP_urwk4Ayw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_yakOIgnNEe-qP_urwk4Ayw" text=""/>
+    <sourceRole xmi:id="_yakOIwnNEe-qP_urwk4Ayw" aggregationKind="NONE" name="">
+      <modelElement href="ChannelAnalysis.uml#_qJjaNQnNEe-qP_urwk4Ayw"/>
+      <visibility xmi:id="_yakOJAnNEe-qP_urwk4Ayw" label="+"/>
+      <cardinality xmi:id="_yakOJQnNEe-qP_urwk4Ayw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_yakOJgnNEe-qP_urwk4Ayw" aggregationKind="NONE" name="program" navigable="true">
+      <modelElement href="ChannelAnalysis.uml#_qGiicAnNEe-qP_urwk4Ayw"/>
+      <visibility xmi:id="_yakOJwnNEe-qP_urwk4Ayw" label="-"/>
+      <cardinality xmi:id="_yakOKAnNEe-qP_urwk4Ayw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_yalcQAnNEe-qP_urwk4Ayw" source="_yalcSQnNEe-qP_urwk4Ayw">
+    <modelElement href="ChannelAnalysis.uml#_qJkBQQnNEe-qP_urwk4Ayw"/>
+    <stereotypes xmi:id="_yalcQQnNEe-qP_urwk4Ayw" name="Reference">
+      <modelElement href="ChannelAnalysis.uml#_qJkoUAnNEe-qP_urwk4Ayw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_yalcQgnNEe-qP_urwk4Ayw" text=""/>
+    <sourceRole xmi:id="_yalcQwnNEe-qP_urwk4Ayw" aggregationKind="NONE" name="">
+      <modelElement href="ChannelAnalysis.uml#_qJkBQgnNEe-qP_urwk4Ayw"/>
+      <visibility xmi:id="_yalcRAnNEe-qP_urwk4Ayw" label="+"/>
+      <cardinality xmi:id="_yalcRQnNEe-qP_urwk4Ayw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_yalcRgnNEe-qP_urwk4Ayw" aggregationKind="NONE" name="programTable" navigable="true">
+      <modelElement href="ChannelAnalysis.uml#_qGiicgnNEe-qP_urwk4Ayw"/>
+      <visibility xmi:id="_yalcRwnNEe-qP_urwk4Ayw" label="-"/>
+      <cardinality xmi:id="_yalcSAnNEe-qP_urwk4Ayw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_yZJ44AnNEe-qP_urwk4Ayw" sourceConnectionVisual="_yaWywAnNEe-qP_urwk4Ayw" text="Analyzes channel scheduling for a broadcast program.&#xA;Focuses on identify and reporting scheduling conflicts using program&#xA;data. This mainly helps in managing the scheduling of channels.&#xA;&#xA;@author sgoddard&#xA;@version 1.7&#xA; *" item="_yalcSQnNEe-qP_urwk4Ayw">
+    <modelElement href="ChannelAnalysis.uml#_qI-LZQnNEe-qP_urwk4Ayw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_yaXZ0AnNEe-qP_urwk4Ayw" sourceConnectionVisual="_yaXZ0QnNEe-qP_urwk4Ayw" text="Checks for the presence of channel conflicts.&#xA;     * &#xA;     * @return true if a conflict exists, otherwise false." item="_yalcWwnNEe-qP_urwk4Ayw">
+    <modelElement href="ChannelAnalysis.uml#_qI-LaAnNEe-qP_urwk4Ayw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_yaYA4AnNEe-qP_urwk4Ayw" sourceConnectionVisual="_yaYA4QnNEe-qP_urwk4Ayw" text="Creates and returns a table mapping the program's channels based on the schedule.&#xA;     * &#xA;     * @return A ProgramSchedule object that represents the channel analysis." item="_yalcYAnNEe-qP_urwk4Ayw">
+    <modelElement href="ChannelAnalysis.uml#_qI-LaQnNEe-qP_urwk4Ayw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_yabrQAnNEe-qP_urwk4Ayw" sourceConnectionVisual="_yabrQQnNEe-qP_urwk4Ayw" text="Generates a 2D array mapping of the program schedule to facilitate channel analysis.&#xA;     * &#xA;     * @return A 2D String array containing the channel and program data mappings." item="_yalcZQnNEe-qP_urwk4Ayw">
+    <modelElement href="ChannelAnalysis.uml#_qI-LagnNEe-qP_urwk4Ayw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_yacSUAnNEe-qP_urwk4Ayw" sourceConnectionVisual="_yacSUQnNEe-qP_urwk4Ayw" text="Processes an entry from the program table to extract and organize relevant data into the input array.&#xA;     * &#xA;     * @param entry The program table entry to process.&#xA;     * @param entryArray The array to populate with processed data.&#xA;     * @param row The current row being processed in the program table.&#xA;     * @param column The current column being processed in the program table." item="_yalcawnNEe-qP_urwk4Ayw">
+    <modelElement href="ChannelAnalysis.uml#_qI-LawnNEe-qP_urwk4Ayw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_yac5YAnNEe-qP_urwk4Ayw" sourceConnectionVisual="_yac5YQnNEe-qP_urwk4Ayw" text="Returns the number of rows (channels) in the program schedule.&#xA;     * &#xA;     * @return The number of channels in the program schedule." item="_yalcegnNEe-qP_urwk4Ayw">
+    <modelElement href="ChannelAnalysis.uml#_qI-ycAnNEe-qP_urwk4Ayw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_yadgcAnNEe-qP_urwk4Ayw" sourceConnectionVisual="_yadgcQnNEe-qP_urwk4Ayw" text="Retrieves and returns the channel analysis table.&#xA;     * &#xA;     * @return A ProgramSchedule object with the channel analysis data." item="_yalcfwnNEe-qP_urwk4Ayw">
+    <modelElement href="ChannelAnalysis.uml#_qI-ycQnNEe-qP_urwk4Ayw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_yaeHgAnNEe-qP_urwk4Ayw" sourceConnectionVisual="_yaeHgQnNEe-qP_urwk4Ayw" text="Constructs a ChannelAnalysis using a WarpInterface.&#xA;     * &#xA;     * @param warp The WarpInterface from which to construct the channel analysis." item="_yalchAnNEe-qP_urwk4Ayw">
+    <modelElement href="ChannelAnalysis.uml#_qI-LZgnNEe-qP_urwk4Ayw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.diagrams:CommentVisual" xmi:id="_yaeukAnNEe-qP_urwk4Ayw" sourceConnectionVisual="_yaeukQnNEe-qP_urwk4Ayw" text="Constructs a ChannelAnalysis using a Program, optionally initializing conflict detection.&#xA;     * &#xA;     * @param program The program from which to construct the channel analysis.&#xA;     * @param conflictExists Initial state of conflict detection (true if conflicts exist, false otherwise)." item="_yalcjQnNEe-qP_urwk4Ayw">
+    <modelElement href="ChannelAnalysis.uml#_qI-LZwnNEe-qP_urwk4Ayw"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_yalcSQnNEe-qP_urwk4Ayw" comments="_yZJ44AnNEe-qP_urwk4Ayw" targetConnectionVisual="_yaWywAnNEe-qP_urwk4Ayw" name="ChannelAnalysis" associationsOut="_yakOIAnNEe-qP_urwk4Ayw _yalcQAnNEe-qP_urwk4Ayw">
+    <modelElement href="ChannelAnalysis.uml#_psfDsAnNEe-qP_urwk4Ayw"/>
+    <visualProperties xmi:id="_yalcSgnNEe-qP_urwk4Ayw" position="11.0,31.0" size="-1.0,-1.0"/>
+    <visibility xmi:id="_yalcSwnNEe-qP_urwk4Ayw" label="+"/>
+    <attributes xmi:id="_yalcTAnNEe-qP_urwk4Ayw" name="program">
+      <modelElement href="ChannelAnalysis.uml#_qGiicAnNEe-qP_urwk4Ayw"/>
+      <stereotypes xmi:id="_yalcTQnNEe-qP_urwk4Ayw" name="LegacyStyledElement">
+        <modelElement href="ChannelAnalysis.uml#_qGiicQnNEe-qP_urwk4Ayw"/>
+      </stereotypes>
+      <visibility xmi:id="_yalcTgnNEe-qP_urwk4Ayw" label="-"/>
+      <cardinality xmi:id="_yalcTwnNEe-qP_urwk4Ayw" label="1" max="1" min="1"/>
+      <type xmi:id="_yalcUAnNEe-qP_urwk4Ayw" name="Program">
+        <modelElement href="ChannelAnalysis.uml#_py5NsAnNEe-qP_urwk4Ayw"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yalcUQnNEe-qP_urwk4Ayw" name="programTable">
+      <modelElement href="ChannelAnalysis.uml#_qGiicgnNEe-qP_urwk4Ayw"/>
+      <stereotypes xmi:id="_yalcUgnNEe-qP_urwk4Ayw" name="LegacyStyledElement">
+        <modelElement href="ChannelAnalysis.uml#_qGjJgAnNEe-qP_urwk4Ayw"/>
+      </stereotypes>
+      <visibility xmi:id="_yalcUwnNEe-qP_urwk4Ayw" label="-"/>
+      <cardinality xmi:id="_yalcVAnNEe-qP_urwk4Ayw" label="1" max="1" min="1"/>
+      <type xmi:id="_yalcVQnNEe-qP_urwk4Ayw" name="ProgramSchedule">
+        <modelElement href="ChannelAnalysis.uml#_pvPcwAnNEe-qP_urwk4Ayw"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_yalcVgnNEe-qP_urwk4Ayw" name="conflictExists">
+      <modelElement href="ChannelAnalysis.uml#_qGjJgQnNEe-qP_urwk4Ayw"/>
+      <stereotypes xmi:id="_yalcVwnNEe-qP_urwk4Ayw" name="LegacyStyledElement">
+        <modelElement href="ChannelAnalysis.uml#_qGjJggnNEe-qP_urwk4Ayw"/>
+      </stereotypes>
+      <visibility xmi:id="_yalcWAnNEe-qP_urwk4Ayw" label="-"/>
+      <cardinality xmi:id="_yalcWQnNEe-qP_urwk4Ayw" label="1" max="1" min="1"/>
+      <type xmi:id="_yalcWgnNEe-qP_urwk4Ayw" name="Boolean">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_yalcWwnNEe-qP_urwk4Ayw" comments="_yaXZ0AnNEe-qP_urwk4Ayw" targetConnectionVisual="_yaXZ0QnNEe-qP_urwk4Ayw" name="isChannelConflict">
+      <modelElement href="ChannelAnalysis.uml#_psgR0AnNEe-qP_urwk4Ayw"/>
+      <visibility xmi:id="_yalcXAnNEe-qP_urwk4Ayw" label="+"/>
+      <cardinality xmi:id="_yalcXQnNEe-qP_urwk4Ayw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yalcXgnNEe-qP_urwk4Ayw">
+        <modelElement href="ChannelAnalysis.uml#_psgR0QnNEe-qP_urwk4Ayw"/>
+        <type xmi:id="_yalcXwnNEe-qP_urwk4Ayw" name="Boolean">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_yalcYAnNEe-qP_urwk4Ayw" comments="_yaYA4AnNEe-qP_urwk4Ayw" targetConnectionVisual="_yaYA4QnNEe-qP_urwk4Ayw" name="createTable">
+      <modelElement href="ChannelAnalysis.uml#_psg44AnNEe-qP_urwk4Ayw"/>
+      <visibility xmi:id="_yalcYQnNEe-qP_urwk4Ayw" label="+"/>
+      <cardinality xmi:id="_yalcYgnNEe-qP_urwk4Ayw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yalcYwnNEe-qP_urwk4Ayw">
+        <modelElement href="ChannelAnalysis.uml#_qCqIBgnNEe-qP_urwk4Ayw"/>
+        <type xmi:id="_yalcZAnNEe-qP_urwk4Ayw" name="ProgramSchedule">
+          <modelElement href="ChannelAnalysis.uml#_pvPcwAnNEe-qP_urwk4Ayw"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_yalcZQnNEe-qP_urwk4Ayw" comments="_yabrQAnNEe-qP_urwk4Ayw" targetConnectionVisual="_yabrQQnNEe-qP_urwk4Ayw" name="mapData">
+      <modelElement href="ChannelAnalysis.uml#_psg44QnNEe-qP_urwk4Ayw"/>
+      <stereotypes xmi:id="_yalcZgnNEe-qP_urwk4Ayw" name="Array">
+        <modelElement href="ChannelAnalysis.uml#_pshf8AnNEe-qP_urwk4Ayw"/>
+      </stereotypes>
+      <visibility xmi:id="_yalcZwnNEe-qP_urwk4Ayw" label="+"/>
+      <cardinality xmi:id="_yalcaAnNEe-qP_urwk4Ayw" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_yalcaQnNEe-qP_urwk4Ayw">
+        <modelElement href="ChannelAnalysis.uml#_psg44gnNEe-qP_urwk4Ayw"/>
+        <type xmi:id="_yalcagnNEe-qP_urwk4Ayw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_yalcawnNEe-qP_urwk4Ayw" comments="_yacSUAnNEe-qP_urwk4Ayw" targetConnectionVisual="_yacSUQnNEe-qP_urwk4Ayw" name="processEntry">
+      <modelElement href="ChannelAnalysis.uml#_psiHAAnNEe-qP_urwk4Ayw"/>
+      <visibility xmi:id="_yalcbAnNEe-qP_urwk4Ayw" label="+"/>
+      <cardinality xmi:id="_yalcbQnNEe-qP_urwk4Ayw" label="1" max="1" min="1"/>
+      <parameters xmi:id="_yalcbgnNEe-qP_urwk4Ayw" name="entry">
+        <modelElement href="ChannelAnalysis.uml#_psiHAQnNEe-qP_urwk4Ayw"/>
+        <cardinality xmi:id="_yalcbwnNEe-qP_urwk4Ayw" label="1" max="1" min="1"/>
+        <type xmi:id="_yalccAnNEe-qP_urwk4Ayw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_yalccQnNEe-qP_urwk4Ayw" name="entryArray">
+        <modelElement href="ChannelAnalysis.uml#_psiHAgnNEe-qP_urwk4Ayw"/>
+        <cardinality xmi:id="_yalccgnNEe-qP_urwk4Ayw" label="1..*" max="-1" min="1"/>
+        <type xmi:id="_yalccwnNEe-qP_urwk4Ayw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_yalcdAnNEe-qP_urwk4Ayw" name="row">
+        <modelElement href="ChannelAnalysis.uml#_psiHAwnNEe-qP_urwk4Ayw"/>
+        <cardinality xmi:id="_yalcdQnNEe-qP_urwk4Ayw" label="1" max="1" min="1"/>
+        <type xmi:id="_yalcdgnNEe-qP_urwk4Ayw" name="int">
+          <modelElement href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_yalcdwnNEe-qP_urwk4Ayw" name="column">
+        <modelElement href="ChannelAnalysis.uml#_psiHBAnNEe-qP_urwk4Ayw"/>
+        <cardinality xmi:id="_yalceAnNEe-qP_urwk4Ayw" label="1" max="1" min="1"/>
+        <type xmi:id="_yalceQnNEe-qP_urwk4Ayw" name="int">
+          <modelElement href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_yalcegnNEe-qP_urwk4Ayw" comments="_yac5YAnNEe-qP_urwk4Ayw" targetConnectionVisual="_yac5YQnNEe-qP_urwk4Ayw" name="getNumRows">
+      <modelElement href="ChannelAnalysis.uml#_psiuEQnNEe-qP_urwk4Ayw"/>
+      <visibility xmi:id="_yalcewnNEe-qP_urwk4Ayw" label="+"/>
+      <cardinality xmi:id="_yalcfAnNEe-qP_urwk4Ayw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yalcfQnNEe-qP_urwk4Ayw">
+        <modelElement href="ChannelAnalysis.uml#_psiuEgnNEe-qP_urwk4Ayw"/>
+        <type xmi:id="_yalcfgnNEe-qP_urwk4Ayw" name="int">
+          <modelElement href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_yalcfwnNEe-qP_urwk4Ayw" comments="_yadgcAnNEe-qP_urwk4Ayw" targetConnectionVisual="_yadgcQnNEe-qP_urwk4Ayw" name="getChannelAnalysisTable">
+      <modelElement href="ChannelAnalysis.uml#_psiuEwnNEe-qP_urwk4Ayw"/>
+      <visibility xmi:id="_yalcgAnNEe-qP_urwk4Ayw" label="+"/>
+      <cardinality xmi:id="_yalcgQnNEe-qP_urwk4Ayw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yalcggnNEe-qP_urwk4Ayw">
+        <modelElement href="ChannelAnalysis.uml#_qCqIBwnNEe-qP_urwk4Ayw"/>
+        <type xmi:id="_yalcgwnNEe-qP_urwk4Ayw" name="ProgramSchedule">
+          <modelElement href="ChannelAnalysis.uml#_pvPcwAnNEe-qP_urwk4Ayw"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_yalchAnNEe-qP_urwk4Ayw" comments="_yaeHgAnNEe-qP_urwk4Ayw" targetConnectionVisual="_yaeHgQnNEe-qP_urwk4Ayw" name="ChannelAnalysis">
+      <modelElement href="ChannelAnalysis.uml#_qCpg8AnNEe-qP_urwk4Ayw"/>
+      <keywords xmi:id="_yalchQnNEe-qP_urwk4Ayw" keyword="create"/>
+      <visibility xmi:id="_yalchgnNEe-qP_urwk4Ayw" label="+"/>
+      <cardinality xmi:id="_yalchwnNEe-qP_urwk4Ayw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yalciAnNEe-qP_urwk4Ayw">
+        <modelElement href="ChannelAnalysis.uml#_qCpg9AnNEe-qP_urwk4Ayw"/>
+        <type xmi:id="_yalciQnNEe-qP_urwk4Ayw" name="ChannelAnalysis">
+          <modelElement href="ChannelAnalysis.uml#_psfDsAnNEe-qP_urwk4Ayw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yalcignNEe-qP_urwk4Ayw" name="warp">
+        <modelElement href="ChannelAnalysis.uml#_qCpg8QnNEe-qP_urwk4Ayw"/>
+        <cardinality xmi:id="_yalciwnNEe-qP_urwk4Ayw" label="1" max="1" min="1"/>
+        <type xmi:id="_yalcjAnNEe-qP_urwk4Ayw" name="WarpInterface">
+          <modelElement href="ChannelAnalysis.uml#_pxTSQAnNEe-qP_urwk4Ayw"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_yalcjQnNEe-qP_urwk4Ayw" comments="_yaeukAnNEe-qP_urwk4Ayw" targetConnectionVisual="_yaeukQnNEe-qP_urwk4Ayw" name="ChannelAnalysis">
+      <modelElement href="ChannelAnalysis.uml#_qCqIAAnNEe-qP_urwk4Ayw"/>
+      <keywords xmi:id="_yalcjgnNEe-qP_urwk4Ayw" keyword="create"/>
+      <visibility xmi:id="_yalcjwnNEe-qP_urwk4Ayw" label="+"/>
+      <cardinality xmi:id="_yalckAnNEe-qP_urwk4Ayw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_yalckQnNEe-qP_urwk4Ayw">
+        <modelElement href="ChannelAnalysis.uml#_qCqIBQnNEe-qP_urwk4Ayw"/>
+        <type xmi:id="_yalckgnNEe-qP_urwk4Ayw" name="ChannelAnalysis">
+          <modelElement href="ChannelAnalysis.uml#_psfDsAnNEe-qP_urwk4Ayw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_yalckwnNEe-qP_urwk4Ayw" name="program">
+        <modelElement href="ChannelAnalysis.uml#_qCqIAQnNEe-qP_urwk4Ayw"/>
+        <cardinality xmi:id="_yalclAnNEe-qP_urwk4Ayw" label="1" max="1" min="1"/>
+        <type xmi:id="_yalclQnNEe-qP_urwk4Ayw" name="Program">
+          <modelElement href="ChannelAnalysis.uml#_py5NsAnNEe-qP_urwk4Ayw"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_yalclgnNEe-qP_urwk4Ayw" name="conflictExists">
+        <modelElement href="ChannelAnalysis.uml#_qCqIAgnNEe-qP_urwk4Ayw"/>
+        <cardinality xmi:id="_yalclwnNEe-qP_urwk4Ayw" label="1" max="1" min="1"/>
+        <type xmi:id="_yalcmAnNEe-qP_urwk4Ayw" name="boolean">
+          <modelElement href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+</com.yattasolutions.uml.diagrams.classifier:ClassDiagram>
