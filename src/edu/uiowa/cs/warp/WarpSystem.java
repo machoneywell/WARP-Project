@@ -139,28 +139,34 @@ public class WarpSystem implements WarpInterface {
   //WIR dofk
   
   public static void main(String[] args) {
-	    // Initialize FileManager and other components if needed
-	    FileManager fileManager = new FileManager();
-	    String workLoadFileName = "ExampleX.txt"; 
-	    Integer numChannels = 10;
-	    ScheduleChoices scheduleChoice = ScheduleChoices.PRIORITY; 
+      // Initialize necessary components
+      FileManager fileManager = new FileManager(); // Ensure this is properly implemented
+      WorkLoad workLoad = new WorkLoad(0.9, 0.99, "ExampleX.txt"); // Example parameters
+      Integer numChannels = 16; // Example channel number
+      ScheduleChoices scheduleChoice = ScheduleChoices.PRIORITY; // Example schedule choice
 
-	    // Instantiate WorkLoad and WarpSystem
-	    WorkLoad workLoad = new WorkLoad(0.9, 0.99, workLoadFileName);
-	    WarpSystem warpSystem = new WarpSystem(workLoad, numChannels, scheduleChoice);
+      // Initialize the WarpSystem with the workload
+      WarpSystem warpSystem = new WarpSystem(workLoad, numChannels, scheduleChoice);
 
-	    // Perform channel analysis
-	    ChannelAnalysis ca = new ChannelAnalysis(warpSystem);
-	    if (ca.hasConflicts()) {
-	        System.out.println("Channel conflicts detected!");
-	    } else {
-	        System.out.println("No channel conflicts found.");
-	    }
+      // Channel Analysis and Visualization
+      ChannelAnalysis channelAnalysis = warpSystem.toChannelAnalysis();
+      System.out.println("Channel conflicts detected: " + channelAnalysis.isChannelConflict());
 
-	    // Generate and write the channel visualization
-	    ChannelVisualization channelVisualization = new ChannelVisualization(fileManager, warpSystem);
-	    channelVisualization.createVisualization();
-	}
+      // Initialize visualization with proper FileManager
+      ChannelVisualization visualization = new ChannelVisualization(warpSystem);
+
+      // Optionally, generate visualization data (for testing or direct output)
+      String[][] visualizationData = visualization.createVisualizationData();
+      for (String[] row : visualizationData) {
+          for (String data : row) {
+              System.out.print(data + "\t");
+          }
+          System.out.println();
+      }
+
+      // Create the visualization file
+      visualization.createVisualizationData(); // Ensure this method properly writes to a file
+  }
 
 
 }

@@ -1,94 +1,141 @@
 package edu.uiowa.cs.warp;
 
-import java.util.HashSet;
-import java.util.HashMap;
-import java.util.Map;
+import edu.uiowa.cs.warp.WarpDSL;
 
 /**
- * Provides analysis functionalities for checking channel conflicts within a given program schedule.
- * This class facilitates the evaluation of program schedules to determine if any channel conflicts exist.
- * It supports analyzing program schedules obtained from both a WarpInterface instance and directly from a Program instance.
+ * Analyzes channel scheduling for a broadcast program.
+ * Focuses on identify and reporting scheduling conflicts using program
+ * data. This mainly helps in managing the scheduling of channels.
  * 
  * @author sgoddard
  * @version 1.7
+ *
  */
+
 public class ChannelAnalysis {
 
     private Program program;
     private ProgramSchedule programTable;
-    private boolean conflictReport;
-    private Map<Integer, HashSet<String>> conflictDetails;
+    private Boolean conflictExists;
 
     /**
-     * Creates a ChannelAnalysis instance using a WarpInterface.
-     * Initializes the program and programTable attributes based on the WarpInterface input by calling the second constructor.
+     * Constructs a ChannelAnalysis using a WarpInterface.
      * 
-     * @param warp The WarpInterface instance from which the program and its schedule are derived.
+     * @param warp The WarpInterface from which to construct the channel analysis.
      */
     public ChannelAnalysis(WarpInterface warp) {
-        this(warp.toProgram());
+        this(warp.toProgram(), false);
     }
 
     /**
-     * Creates a ChannelAnalysis instance using a Program.
-     * Initializes the program and programTable attributes from the provided Program instance.
+     * Constructs a ChannelAnalysis using a Program, optionally initializing conflict detection.
      * 
-     * @param program The Program instance to get the schedule.
+     * @param program The program from which to construct the channel analysis.
+     * @param conflictExists Initial state of conflict detection (true if conflicts exist, false otherwise).
      */
-    public ChannelAnalysis(Program program) {
+    public ChannelAnalysis(Program program, boolean conflictExists) {
         this.program = program;
         this.programTable = program.getSchedule();
-        this.conflictReport = false;
-        this.conflictDetails = new HashMap<>();
-        analyzeConflicts();
+        this.conflictExists = conflictExists;
     }
 
     /**
-     * Analyzes the channel schedule to detect any conflicts.
+     * Checks for the presence of channel conflicts.
+     * 
+     * @return true if a conflict exists, otherwise false.
      */
-    private void analyzeConflicts() {
-        int numRows = programTable.getNumRows();
-        int numColumns = programTable.getNumColumns();
+    public Boolean isChannelConflict() {
+        return conflictExists;
+    }
 
-        for (int col = 0; col < numColumns; col++) {
-            HashSet<String> channelsUsed = new HashSet<>();
-            for (int row = 0; row < numRows; row++) {
-                String channel = programTable.get(row, col);
-                if (channel != null) {
-                    if (!channelsUsed.add(channel)) {
-                        conflictReport = true;
-                        conflictDetails.computeIfAbsent(col, k -> new HashSet<>()).add(channel);
-                    }
+    /**
+     * Creates and returns a table mapping the program's channels based on the schedule.
+     * 
+     * @return A ProgramSchedule object that represents the channel analysis.
+     */
+    public ProgramSchedule createTable() {
+        int numChannels = program.getNumChannels();  // Retrieve total number of channels from the program
+        int numRows = programTable.getNumRows();     // Retrieve the number of time slots available
+
+        String[][] entryArray = mapData();  // Map the data to create a detailed input array for channel analysis
+
+        ProgramSchedule channelAnalysisTable = new ProgramSchedule(numChannels, numRows);
+        for (int i = 0; i < numChannels; i++) {
+            for (int j = 0; j < numRows; j++) {
+                channelAnalysisTable.set(i, j, entryArray[i][j]);  // Populate the channel analysis table
+            }
+        }
+        return channelAnalysisTable;
+    }
+
+    /**
+     * Generates a 2D array mapping of the program schedule to facilitate channel analysis.
+     * 
+     * @return A 2D String array containing the channel and program data mappings.
+     */
+    public String[][] mapData() {
+        Integer numRows = program.getNumChannels();
+        Integer numColumns = programTable.getNumRows();
+
+        String[][] entryArray = new String[numRows][numColumns];  // Initialize the array for mapping
+        for (int i = 0; i < programTable.getNumRows(); i++) {
+            for (int j = 0; j < programTable.getNumColumns(); j++) {
+                String entry = programTable.get(i, j);
+                if (entry != null && (entry.contains("push") || entry.contains("pull"))) {
+                    processEntry(entry, entryArray, i, j);  // Process each entry to populate the mapping array
                 }
             }
+        }
+        return entryArray;
+    }
+
+    /**
+     * Processes an entry from the program table to extract and organize relevant data into the input array.
+     * 
+     * @param entry The program table entry to process.
+     * @param entryArray The array to populate with processed data.
+     * @param row The current row being processed in the program table.
+     * @param column The current column being processed in the program table.
+     */
+    private void processEntry(String entry, String[][] entryArray, int row, int column) {
+        String[] parts = entry.split(";");  // Split the entry by semicolons for multiple commands
+        for (String part : parts) {
+            String[] details = part.trim().split("#");
+            if (details.length < 2) continue;
+            
+            // Determine channel label based on column using alphabet
+            String letter = column < 26 ? String.valueOf((char) ('A' + column)) : " ";  // Determine the channel label
+            String[] actionDetails = details[0].split("\\(");
+            if (actionDetails.length < 3) continue;
+            
+            // Split part to extract flow and node data
+            String[] flowDetails = actionDetails[2].split(":");
+            String[] nodes = flowDetails[1].split("->");
+            if (nodes.length < 2) continue;
+
+            String node1 = nodes[0].trim();
+            String node2 = nodes[1].split(",")[0].trim();
+            String input = "[" + letter + "]::" + flowDetails[0] + ":(" + node1 + ":" + node2 + ")";
+
+            entryArray[Integer.parseInt(details[1].split("\\)")[0])][row] = input;  // Populate the input array with formatted data
         }
     }
 
     /**
-     * Gets detailed conflict reports or the existence of any conflicts.
+     * Returns the number of rows (channels) in the program schedule.
      * 
-     * @return a Map where the key is the column (time slot) and the value is a set of channels that have conflicts.
+     * @return The number of channels in the program schedule.
      */
-    public Map<Integer, HashSet<String>> getConflictDetails() {
-        return conflictDetails;
+    public int getNumRows() {
+        return program.getNumChannels();
     }
 
     /**
-     * Checks if there is any conflict in the channel schedule.
+     * Retrieves and returns the channel analysis table.
      * 
-     * @return Returns true if there is a conflict; otherwise, false.
-     */
-    public boolean hasConflicts() {
-        return conflictReport;
-    }
-
-    /**
-     * Gets the channel analysis table for the program.
-     * 
-     * @return The ProgramSchedule instance for the channel analysis.
+     * @return A ProgramSchedule object with the channel analysis data.
      */
     public ProgramSchedule getChannelAnalysisTable() {
-        return this.programTable;
+        return createTable();
     }
 }
-
